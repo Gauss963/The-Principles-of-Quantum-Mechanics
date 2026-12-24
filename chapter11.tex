@@ -1,0 +1,774 @@
+% Source PDF 267
+\chapter{Relativistic Theory of the Electron}
+\origpage{253}%
+\sect{66}{Relativistic treatment of a particle}
+\lead{The} theory we have been building up so far is essentially a non-relativistic one. We have been working all the time with one particular Lorentz frame of reference and have set up the theory as an analogue of the classical non-relativistic dynamics. Let us now try to make the theory invariant under Lorentz transformations, so that it conforms to the special principle of relativity. This is necessary in order that the theory may apply to high-speed particles. There is no need to make the theory conform to general relativity, since general relativity is required only when one is dealing with gravitation, and gravitational forces are quite unimportant in atomic phenomena.
+
+Let us see how the basic ideas of quantum theory can be adapted to the relativistic point of view that the four dimensions of space-time should be treated on the same footing. The general principle of superposition of states, as given in Chapter I, is a relativistic principle, since it applies to `states' with the relativistic space-time meaning. However, the general concept of an observable does not fit in, since an observable may involve physical things at widely separated points at one instant of time. In consequence, if one works with a general representation referring to any complete set of commuting observables, the theory cannot display the symmetry between space and time required by relativity. In relativistic quantum mechanics one must be content with having one representation which displays this symmetry. One then has the freedom to transform to another representation referring to a special Lorentz frame of reference if it is useful for a particular calculation.
+
+For the problem of a single particle, in order to display the symmetry between space and time we must use the Schrödinger representation. Let us put $x_1$, $x_2$, $x_3$ for $x$, $y$, $z$, and $x_0$ for $ct$. The time-dependent wave function then appears as $\psi(x_0x_1x_2x_3)$ and provides us with a basis for treating the four $x$'s on the same footing.
+
+We shall use relativistic notation, writing the four $x$'s as $x_{\mu}$ ($\mu = 0$, $1$, $2$,~$3$). Any space-time vector with four components which transform under Lorentz transformations like the four elements $dx_{\mu}$ will be written like $a_{\mu}$ with a lower Greek suffix. We may raise the
+% Source PDF 268
+\origpage{254}%
+suffix according to the rules
+\begin{equation}
+a^0 = a_0,\ a^1 = -a_1,\ a^2 = -a_2,\ a^3 = -a_3.
+\eqn{1}
+\end{equation}
+The $a_{\mu}$ are called the contravariant components of the vector $a$, and the $a^{\mu}$ the covariant components. Two vectors $a_{\mu}$ and $b_{\mu}$ have a Lorentz-invariant scalar product
+\[
+a_0b_0-a_1b_1-a_2b_2-a_3b_3 = a^{\mu}b_{\mu} = a_{\mu}b^{\mu},
+\]
+a summation being implied over a repeated letter suffix. The fundamental tensor $g^{\mu\nu}$ is defined by
+\begin{equation}
+\begin{braced}
+g^{00} = 1, \qquad g^{11} = g^{22} = g^{33} = -1, \\
+g^{\mu\nu} = 0 \quad \text{for } \mu \neq \nu.
+\end{braced}
+\eqn{2}
+\end{equation}
+With its help the rules \er{1} connecting covariant and contravariant components may be written
+\[
+a^{\mu} = g^{\mu\nu}a_{\nu}.
+\]
+
+In the Schrödinger representation the momentum, whose components will now be written $p_1$, $p_2$, $p_3$ instead of $p_x$, $p_y$, $p_z$, is equal to the operator
+\begin{equation}
+p_r = -i\hbar\,\partial/\partial x_r \quad (r = 1, 2, 3).
+\eqn{3}
+\end{equation}
+Now the four operators $\partial/\partial x_{\mu}$ form the covariant components of a 4-vector whose contravariant components are written $\partial/\partial x^{\mu}$. So to bring \er{3} into a relativistic theory, we must first write it with its suffixes balanced,
+\[
+p_r = i\hbar\,\partial/\partial x^r,
+\]
+and then extend it to the complete 4-vector equation
+\begin{equation}
+p_{\mu} = i\hbar\,\partial/\partial x^{\mu}.
+\eqn{4}
+\end{equation}
+
+We thus have to introduce a new dynamical variable $p_0$, equal to the operator $i\hbar\,\partial/\partial x_0$. Since it forms a 4-vector when combined with the momenta $p_r$, it must have the physical meaning of the energy of the particle divided by $c$. We can proceed to develop the theory treating the four $p$'s on the same footing, like the four $x$'s.
+
+In the theory of the electron that will be developed here we shall have to introduce a further degree of freedom describing an internal motion of the electron. The wave function will thus have to involve a further variable besides the four $x$'s.
+
+\sect{67}{The wave equation for the electron}
+Let us consider first the case of the motion of an electron in the absence of an electromagnetic field, so that the problem is simply
+% Source PDF 269
+\origpage{255}%
+that of the free particle, as dealt with in \sr{30}, with the possible addition of internal degrees of freedom. The relativistic Hamiltonian provided by classical mechanics for this system is given by equation \er[V]{23} of \sr{30}, and leads to the wave equation
+\begin{equation}
+\{p_0-(m^2c^2+p_1^2+p_2^2+p_3^2)^{\half}\}\psi = 0,
+\eqn{5}
+\end{equation}
+where the $p$'s are interpreted as operators in accordance with \er{4}. Equation \er{5}, although it takes into account the relation between energy and momentum required by relativity, is yet unsatisfactory from the point of view of relativistic theory, because it is very unsymmetrical between $p_0$ and the other $p$'s, so much so that one cannot generalize it in a relativistic way to the case when there is a field present. We must therefore look for a new wave equation.
+
+If we multiply the wave equation \er{5} on the left by the operator $\{p_0+(m^2c^2+p_1^2+p_2^2+p_3^2)^{\half}\}$, we obtain the equation
+\begin{equation}
+\{p_0^2-m^2c^2-p_1^2-p_2^2-p_3^2\}\psi = 0,
+\eqn{6}
+\end{equation}
+which is of a relativistically invariant form and may therefore more conveniently be taken as the basis of a relativistic theory. Equation \er{6} is not completely equivalent to equation \er{5} since, although every solution of \er{5} is also a solution of \er{6}, the converse is not true. Only those solutions of \er{6} belonging to positive values for $p_0$ are also solutions of \er{5}.
+
+The wave equation \er{6} is not of the form required by the general laws of the quantum theory on account of its being quadratic in $p_0$. In \sr{27} we deduced from quite general arguments that the wave equation must be linear in the operator $\partial/\partial t$ or $p_0$, like equation \er[V]{7} of that section. We therefore seek a wave equation that is linear in $p_0$ and that is roughly equivalent to \er{6}. In order that this wave equation shall transform in a simple way under a Lorentz transformation, we try to arrange that it shall be rational and linear in $p_1$, $p_2$, and $p_3$ as well as in $p_0$, and thus of the form
+\begin{equation}
+\{p_0-\alpha_1p_1-\alpha_2p_2-\alpha_3p_3-\beta\}\psi = 0,
+\eqn{7}
+\end{equation}
+where the $\alpha$'s and $\beta$ are independent of the $p$'s. Since we are considering the case of no field, all points in space-time must be equivalent, so that the operator in the wave equation must not involve the $x$'s. Thus the $\alpha$'s and $\beta$ must also be independent of the $x$'s, so that they must commute with the $p$'s and the $x$'s. They therefore describe some new degree of freedom, belonging to some internal motion in
+% Source PDF 270
+\origpage{256}%
+the electron. We shall see later that they bring in the spin of the electron.
+
+Multiplying \er{7} by the operator $\{p_0+\alpha_1p_1+\alpha_2p_2+\alpha_3p_3+\beta\}$ on the left, we obtain
+\[
+\Bigl\{p_0^2-\sum_{123}\,[\alpha_1^2p_1^2+(\alpha_1\alpha_2+\alpha_2\alpha_1)p_1p_2+(\alpha_1\beta+\beta\alpha_1)p_1]-\beta^2\Bigr\}\psi = 0,
+\]
+where $\sum\limits_{123}$ refers to cyclic permutations of the suffixes 1, 2, 3. This is the same as \er{6} if the $\alpha$'s and $\beta$ satisfy the relations
+\begin{alignat*}{2}
+\alpha_1^2 &= 1, &\qquad \alpha_1\alpha_2+\alpha_2\alpha_1 &= 0, \\
+\beta^2 &= m^2c^2, &\qquad \alpha_1\beta+\beta\alpha_1 &= 0,
+\end{alignat*}
+together with the relations obtained from these by permuting the suffixes 1, 2, 3. If we write
+\[
+\beta = \alpha_m mc,
+\]
+these relations may be summed up in the single one,
+\begin{equation}
+\alpha_a\alpha_b+\alpha_b\alpha_a = 2\delta_{ab} \quad (a, b = 1, 2, 3, \text{ or } m).
+\eqn{8}
+\end{equation}
+The four $\alpha$'s all anticommute with one another and the square of each is unity.
+
+Thus by giving suitable properties to the $\alpha$'s and $\beta$ we can make the wave equation \er{7} equivalent to \er{6}, in so far as the motion of the electron as a whole is concerned. We may now assume \er{7} is the correct relativistic wave equation for the motion of an electron in the absence of a field. This gives rise to one difficulty, however, owing to the fact that \er{7}, like \er{6}, is not exactly equivalent to \er{5}, but allows solutions corresponding to negative as well as positive values of $p_0$. The former do not, of course, correspond to any actually observable motion of an electron. For the present we shall consider only the positive-energy solutions and shall leave the discussion of the negative-energy ones to \sr{73}.
+
+We can easily obtain a representation of the four $\alpha$'s. They have similar algebraic properties to the $\sigma$'s introduced in \sr{37}, which $\sigma$'s can be represented by matrices with two rows and columns. So long as we keep to matrices with two rows and columns we cannot get a representation of more than three anticommuting quantities, and we have to go to four rows and columns to get a representation of the four anticommuting $\alpha$'s. It is convenient first to express the $\alpha$'s in terms of the $\sigma$'s and also of a second similar set of three anticommuting variables whose squares are unity, $\rho_1$, $\rho_2$, $\rho_3$ say, that are
+% Source PDF 271
+\origpage{257}%
+independent of and commute with the $\sigma$'s. We may take, amongst other possibilities,
+\begin{equation}
+\alpha_1 = \rho_1\sigma_1, \qquad \alpha_2 = \rho_1\sigma_2, \qquad \alpha_3 = \rho_1\sigma_3, \qquad \alpha_m = \rho_3,
+\eqn{9}
+\end{equation}
+and the $\alpha$'s will then satisfy all the relations \er{8}, as may easily be verified. If we now take a representation with $\rho_3$ and $\sigma_3$ diagonal, we shall get the following scheme of matrices:
+\begin{alignat*}{3}
+\sigma_1 &= \begin{pmatrix} 0 & 1 & 0 & 0 \\ 1 & 0 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix} &\quad
+\sigma_2 &= \begin{pmatrix} 0 & -i & 0 & 0 \\ i & 0 & 0 & 0 \\ 0 & 0 & 0 & -i \\ 0 & 0 & i & 0 \end{pmatrix} &\quad
+\sigma_3 &= \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix} \\[1ex]
+\rho_1 &= \begin{pmatrix} 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \\ 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \end{pmatrix} &\quad
+\rho_2 &= \begin{pmatrix} 0 & 0 & -i & 0 \\ 0 & 0 & 0 & -i \\ i & 0 & 0 & 0 \\ 0 & i & 0 & 0 \end{pmatrix} &\quad
+\rho_3 &= \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}.
+\end{alignat*}
+It should be noted that the $\rho$'s and $\sigma$'s are all Hermitian, which makes the $\alpha$'s also Hermitian.
+
+Corresponding to the four rows and columns, the wave function $\psi$ must contain a variable that takes on four values, in order that the matrices shall be capable of being multiplied into it. Alternatively, we may look upon the wave function as having four components, each a function only of the four $x$'s. We saw in \sr{37} that the spin of the electron requires the wave function to have two components. The fact that our present theory gives four is due to our wave equation \er{7} having twice as many solutions as it ought to have, half of them corresponding to states of negative energy.
+
+With the help of \er{9}, the wave equation \er{7} may be written with three-dimensional vector notation
+\begin{equation}
+\{p_0-\rho_1(\bvec{\sigma},\vect{p})-\rho_3mc\}\psi = 0.
+\eqn{10}
+\end{equation}
+To generalize this equation to the case when there is an electromagnetic field present, we follow the classical rule of replacing $p_0$ and $\vect{p}$ by $p_0+e/c\,.\,A_0$ and $\vect{p}+e/c\,.\,\vect{A}$, $A_0$ and $\vect{A}$ being the scalar and vector potentials of the field at the place where the electron is. This gives us the equation
+\begin{equation}
+\left\{p_0+\frac{e}{c}A_0-\rho_1\left(\bvec{\sigma},\vect{p}+\frac{e}{c}\vect{A}\right)-\rho_3mc\right\}\psi = 0,
+\eqn{11}
+\end{equation}
+which is the fundamental wave equation of the relativistic theory of the electron.
+% Source PDF 272
+\origpage{258}%
+
+The four components of $\psi$ in \er{10} or \er{11} should be pictured as written one below another, so as to form a single-column matrix. The square matrices $\rho$ and $\sigma$ then get multiplied into the single-column matrix $\psi$ according to matrix multiplication, the product being in each case another single-column matrix. The conjugate imaginary wave function that represents a bra should be pictured as having its four components written one beside another, so as to form a single-row matrix, which can be multiplied from the right by a square matrix $\rho$ or $\sigma$ to give another single-row matrix. We denote this conjugate imaginary wave function pictured as a single-row matrix by $\cc{\psi}{}^{\dagger}$, using the symbol $^{\dagger}$ to denote the transpose of any matrix, i.e.\ the result of interchanging the rows and columns. Then the conjugate imaginary of equation \er{11} reads
+\begin{equation}
+\cc{\psi}{}^{\dagger}\left\{p_0+\frac{e}{c}A_0-\rho_1\left(\bvec{\sigma},\vect{p}+\frac{e}{c}\vect{A}\right)-\rho_3mc\right\} = 0,
+\eqn{12}
+\end{equation}
+in which the operators $p$ operate to the left. An operator of differentiation operating to the left must be interpreted according to \er[IV]{24} of \sr{22}.
+
+\sect{68}{Invariance under a Lorentz transformation}
+Before proceeding to discuss the physical consequences of the wave equation \er{11} or \er{12}, we shall first verify that our theory really is invariant under a Lorentz transformation, or, stated more accurately, that the physical results the theory leads to are independent of the Lorentz frame of reference used. This is not by any means obvious from the form of the wave equation \er{11}. We have to verify that, if we write down the wave equation in a different Lorentz frame, the solutions of the new wave equation may be put into one--one correspondence with those of the original one in such a way that corresponding solutions may be assumed to represent the same state. For either Lorentz frame, the square of the modulus of the wave function, summed over the four components, should give the probability per unit volume of the electron being at a certain place in that Lorentz frame. We may call this the \emph{probability density}. Its values, calculated in different Lorentz frames for wave functions representing the same state, should be connected like the time components in these frames of some 4-vector. Further, the 4-dimensional divergence of this 4-vector should vanish, signifying conservation of the electron, or that the electron cannot appear or disappear in any volume without passing through the boundary.
+% Source PDF 273
+\origpage{259}%
+
+For brevity it is convenient to introduce the symbol $\alpha_0 = 1$ and to suppose that the suffixes of the four $\alpha_{\mu}$ ($\mu = 0$, $1$, $2$,~$3$) can be raised in accordance with the rules \er{1}, even though these four $\alpha$'s do not form the components of a 4-vector. We can now write the wave equation \er{11}
+\begin{equation}
+\{\alpha^{\mu}(p_{\mu}+e/c\,.\,A_{\mu})-\alpha_mmc\}\psi = 0.
+\eqn{13}
+\end{equation}
+The four $\alpha^{\mu}$ satisfy
+\begin{equation}
+\alpha^{\mu}\alpha_m\alpha^{\nu}+\alpha^{\nu}\alpha_m\alpha^{\mu} = 2g^{\mu\nu}\alpha_m
+\eqn{14}
+\end{equation}
+with $g^{\mu\nu}$ defined by \er{2}, as one can verify by taking separately the cases when $\mu$ and $\nu$ are both 0, when one of them is 0, and when neither of them is 0.
+
+Let us apply an infinitesimal Lorentz transformation and distinguish quantities referring to the new frame of reference by a star. The components of the 4-vector $p_{\mu}$ will transform according to equations of the type
+\begin{equation}
+p_{\mu}^{*} = p_{\mu}+a_{\mu}{}^{\nu}p_{\nu},
+\eqn{15}
+\end{equation}
+where the $a_{\mu}{}^{\nu}$ are small numbers of the first order. We shall neglect quantities that are quadratic in the $a$'s and thus of the second order. The condition for a Lorentz transformation is that
+\[
+p_{\mu}^{*}p^{\mu*} = p_{\mu}p^{\mu},
+\]
+which gives
+\[
+a_{\mu}{}^{\nu}p_{\nu}p^{\mu}+p_{\mu}a^{\mu\nu}p_{\nu} = 0,
+\]
+leading to
+\begin{equation}
+a^{\mu\nu}+a^{\nu\mu} = 0.
+\eqn{16}
+\end{equation}
+The components of $A_{\mu}$ will transform according to the same law, so we have
+\[
+p_{\mu}+e/c\,.\,A_{\mu} = p_{\mu}^{*}+e/c\,.\,A_{\mu}^{*}-a_{\mu}{}^{\nu}(p_{\nu}^{*}+e/c\,.\,A_{\nu}^{*}).
+\]
+Thus the wave equation \er{13} becomes
+\begin{equation}
+\{(\alpha^{\mu}-\alpha^{\lambda}a_{\lambda}{}^{\mu})(p_{\mu}^{*}+e/c\,.\,A_{\mu}^{*})-\alpha_mmc\}\psi = 0.
+\eqn{17}
+\end{equation}
+
+Define
+\begin{equation}
+M = \tfrac14a_{\rho\sigma}\alpha^{\rho}\alpha_m\alpha^{\sigma}.
+\eqn{18}
+\end{equation}
+Then from \er{14}
+\begin{align*}
+\alpha^{\mu}\alpha_mM-M\alpha_m\alpha^{\mu}
+&= \tfrac14a_{\rho\sigma}\{(\alpha^{\mu}\alpha_m\alpha^{\rho}+\alpha^{\rho}\alpha_m\alpha^{\mu})\alpha_m\alpha^{\sigma}-\alpha^{\rho}\alpha_m(\alpha^{\mu}\alpha_m\alpha^{\sigma}+\alpha^{\sigma}\alpha_m\alpha^{\mu})\} \\
+&= \tfrac12a_{\rho\sigma}(g^{\mu\rho}\alpha^{\sigma}-\alpha^{\rho}g^{\mu\sigma}) \\
+&= -a_{\rho}{}^{\mu}\alpha^{\rho}
+\end{align*}
+with the help of \er{16}, and hence
+\begin{equation}
+\alpha^{\mu}(1+\alpha_mM) = (1+M\alpha_m)(\alpha^{\mu}-a_{\rho}{}^{\mu}\alpha^{\rho}).
+\eqn{19}
+\end{equation}
+Thus, multiplying \er{17} by $(1+M\alpha_m)$ on the left, we get
+\[
+\{\alpha^{\mu}(1+\alpha_mM)(p_{\mu}^{*}+e/c\,.\,A_{\mu}^{*})-(\alpha_m+M)mc\}\psi = 0.
+\]
+% Source PDF 274
+\origpage{260}%
+So if we put
+\begin{equation}
+(1+\alpha_mM)\psi = \psi^{*},
+\eqn{20}
+\end{equation}
+we get
+\begin{equation}
+\{\alpha^{\mu}(p_{\mu}^{*}+e/c\,.\,A_{\mu}^{*})-\alpha_mmc\}\psi^{*} = 0.
+\eqn{21}
+\end{equation}
+This is of the same form as \er{13} with the starred variables $p_{\mu}^{*}$, $A_{\mu}^{*}$, $\psi^{*}$, and shows that \er{13} is invariant under an infinitesimal Lorentz transformation, provided $\psi$ is subjected to the right transformation, given by \er{20}. A finite Lorentz transformation can be built up from infinitesimal ones, so under a finite Lorentz transformation the wave equation \er{13} is also invariant. Note that the matrices $\alpha^{\mu}$ do not get altered at all.
+
+The invariance proved above means that the solutions $\psi$ of the original wave equation \er{13} are in one--one correspondence with the solutions $\psi^{*}$ of the new wave equation \er{21}, corresponding solutions being connected by \er{20}. We assume that corresponding solutions represent the same physical state. We must now verify that the physical interpretations of corresponding solutions, referred to their respective Lorentz frames of reference, are in agreement. This requires that $\cc{\psi}{}^{\dagger}\psi$ should give the probability density referred to the original frame and $\cc{\psi}{}^{*\dagger}\psi^{*}$ the probability density referred to the new frame. Let us examine the relationship between these quantities. $\cc{\psi}{}^{\dagger}\psi$ is the same as $\cc{\psi}{}^{\dagger}\alpha^0\psi$ and forms one of the four quantities $\cc{\psi}{}^{\dagger}\alpha^{\mu}\psi$, which should be treated together.
+
+Equations \er{18} and \er{16} show that $M$ is pure imaginary. Thus the conjugate imaginary of equation \er{20} is
+\[
+\cc{\psi}{}^{*\dagger} = \cc{\psi}{}^{\dagger}(1-M\alpha_m).
+\]
+Hence
+\begin{align*}
+\cc{\psi}{}^{*\dagger}\alpha^{\mu}\psi^{*} &= \cc{\psi}{}^{\dagger}(1-M\alpha_m)\alpha^{\mu}(1+\alpha_mM)\psi \\
+&= \cc{\psi}{}^{\dagger}(1-M\alpha_m)(1+M\alpha_m)(\alpha^{\mu}-a_{\nu}{}^{\mu}\alpha^{\nu})\psi
+\end{align*}
+from \er{19}. This reduces to
+\begin{align*}
+\cc{\psi}{}^{*\dagger}\alpha^{\mu}\psi^{*} &= \cc{\psi}{}^{\dagger}(\alpha^{\mu}-a_{\nu}{}^{\mu}\alpha^{\nu})\psi \\
+&= \cc{\psi}{}^{\dagger}\alpha^{\mu}\psi+a^{\mu}{}_{\nu}\cc{\psi}{}^{\dagger}\alpha^{\nu}\psi
+\end{align*}
+with the help of \er{16}. If we lower the suffix $\mu$ here, we get an equation of the same form as \er{15}, which shows that the four quantities $\cc{\psi}{}^{\dagger}\alpha_{\mu}\psi$ transform like the contravariant components of a 4-vector. Thus $\cc{\psi}{}^{\dagger}\psi$ transforms like the time component of a 4-vector, which is the correct transformation law for a probability density. The space components of the 4-vector, namely $\cc{\psi}{}^{\dagger}\alpha_r\psi$, if multiplied by $c$, give the probability current, or the probability of the electron crossing unit area per unit time.
+% Source PDF 275
+\origpage{261}%
+
+It should be noted that $\cc{\psi}{}^{\dagger}\alpha_m\psi$ is invariant, since
+\begin{align*}
+\cc{\psi}{}^{*\dagger}\alpha_m\psi^{*} &= \cc{\psi}{}^{\dagger}(1-M\alpha_m)\alpha_m(1+\alpha_mM)\psi \\
+&= \cc{\psi}{}^{\dagger}\alpha_m\psi.
+\end{align*}
+
+We must verify finally the conservation law, that the divergence
+\begin{equation}
+\pd{}{x_{\mu}}(\cc{\psi}{}^{\dagger}\alpha_{\mu}\psi)
+\eqn{22}
+\end{equation}
+vanishes. To prove this, multiply equation \er{13} by $\cc{\psi}{}^{\dagger}$ on the left. The result is
+\[
+\cc{\psi}{}^{\dagger}\alpha^{\mu}\left(i\hbar\pd{\psi}{x^{\mu}}+\frac{e}{c}A_{\mu}\psi\right)-\cc{\psi}{}^{\dagger}\alpha_mmc\psi = 0.
+\]
+The conjugate imaginary equation is
+\[
+\left(-i\hbar\pd{\cc{\psi}{}^{\dagger}}{x^{\mu}}+\cc{\psi}{}^{\dagger}\frac{e}{c}A_{\mu}\right)\alpha^{\mu}\psi-\cc{\psi}{}^{\dagger}\alpha_mmc\psi = 0.
+\]
+Subtracting and dividing by $i\hbar$, we get
+\[
+\cc{\psi}{}^{\dagger}\alpha^{\mu}\pd{\psi}{x^{\mu}}+\pd{\cc{\psi}{}^{\dagger}}{x^{\mu}}\alpha^{\mu}\psi = 0,
+\]
+which just expresses the vanishing of \er{22}. In this way we complete the proof that our theory gives consistent results in whichever frame of reference it is applied.
+
+\sect{69}{The motion of a free electron}
+It is of interest to consider the motion of a free electron in the Heisenberg picture according to the above theory and to study the Heisenberg equations of motion. These equations of motion can be integrated exactly, as was first done by Schrödinger.{\renewcommand{\thefootnote}{\ensuremath{\ddagger}}\fn{Schrödinger, \emph{Sitzungsb.\ d.\ Berlin.\ Akad.}, 1930, p.~418.}} For brevity we shall omit the suffix $t$ which the notation of \sr{28} requires to be inserted in dynamical variables that vary with time in the Heisenberg picture.
+
+As Hamiltonian we must take the expression which we get as equal to $cp_0$ when we put the operator on $\psi$ in \er{10} equal to zero, i.e.
+\begin{equation}
+H = c\rho_1(\bvec{\sigma},\vect{p})+\rho_3mc^2 = c(\bvec{\alpha},\vect{p})+\rho_3mc^2.
+\eqn{23}
+\end{equation}
+We see at once that the momentum commutes with $H$ and is thus a constant of the motion. Further, the $x_1$-component of the velocity is
+\begin{equation}
+\dot{x}_1 = [x_1,H] = c\alpha_1.
+\eqn{24}
+\end{equation}
+This result is rather surprising, as it means an altogether different
+% Source PDF 276
+\origpage{262}%
+relation between velocity and momentum from what one has in classical mechanics. It is connected, however, with the expression $\cc{\psi}{}^{\dagger}c\alpha_1\psi$ for a component of the probability current. The $\dot{x}_1$ given by \er{24} has as eigenvalues $\pm c$, corresponding to the eigenvalues $\pm 1$ of $\alpha_1$. As $\dot{x}_2$ and $\dot{x}_3$ are similar, we can conclude that \emph{a measurement of a component of the velocity of a free electron is certain to lead to the result $\pm c$}. This conclusion is easily seen to hold also when there is a field present.
+
+Since electrons are observed in practice to have velocities considerably less than that of light, it would seem that we have here a contradiction with experiment. The contradiction is not real, though, since the theoretical velocity in the above conclusion is the velocity at one instant of time while observed velocities are always average velocities through appreciable time intervals. We shall find upon further examination of the equations of motion that the velocity is not at all constant, but oscillates rapidly about a mean value which agrees with the observed value.
+
+It may easily be verified that a measurement of a component of the velocity must lead to the result $\pm c$ in a relativistic theory, simply from an elementary application of the principle of uncertainty of \sr{24}. To measure the velocity we must measure the position at two slightly different times and then divide the change of position by the time interval. (It will not do to measure the momentum and apply a formula, as the ordinary connexion between velocity and momentum is not valid.) In order that our measured velocity may approximate to the instantaneous velocity, the time interval between the two measurements of position must be very short and hence these measurements must be very accurate. The great accuracy with which the position of the electron is known during the time-interval must give rise, according to the principle of uncertainty, to an almost complete indeterminacy in its momentum. This means that almost all values of the momentum are equally probable, so that the momentum is almost certain to be infinite. An infinite value for a component of momentum corresponds to the value $\pm c$ for the corresponding component of velocity.
+
+Let us now examine how the velocity of the electron varies with time. We have
+\[
+i\hbar\dot{\alpha}_1 = \alpha_1H-H\alpha_1.
+\]
+Now since $\alpha_1$ anticommutes with all the terms in $H$ except $c\alpha_1p_1$,
+\[
+\alpha_1H+H\alpha_1 = \alpha_1c\alpha_1p_1+c\alpha_1p_1\alpha_1 = 2cp_1,
+\]
+% Source PDF 277
+\origpage{263}%
+and hence
+\begin{equation}
+\left.\begin{aligned}
+i\hbar\dot{\alpha}_1 &= 2\alpha_1H-2cp_1, \\
+&= -2H\alpha_1+2cp_1.
+\end{aligned}\;\right\}
+\eqn{25}
+\end{equation}
+Since $H$ and $p_1$ are constants, it follows from the first of equations \er{25} that
+\begin{equation}
+i\hbar\ddot{\alpha}_1 = 2\dot{\alpha}_1H.
+\eqn{26}
+\end{equation}
+This differential equation in $\dot{\alpha}_1$ can be integrated immediately, the result being
+\begin{equation}
+\dot{\alpha}_1 = \dot{\alpha}_1^0e^{-2iHt/\hbar},
+\eqn{27}
+\end{equation}
+where $\dot{\alpha}_1^0$ is a constant, equal to the value of $\dot{\alpha}_1$ when $t = 0$. The factor $e^{-2iHt/\hbar}$ must be put to the right of the factor $\dot{\alpha}_1^0$ in \er{27} on account of the $H$ occurring to the right of the $\dot{\alpha}_1$ in \er{26}. The second of equations \er{25} leads in the same way to the result
+\[
+\dot{\alpha}_1 = e^{2iHt/\hbar}\dot{\alpha}_1^0.
+\]
+We can now easily complete the integration of the equation of motion for $x_1$. From \er{27} and the first of equations \er{25}
+\begin{equation}
+\alpha_1 = \tfrac12i\hbar\dot{\alpha}_1^0e^{-2iHt/\hbar}H^{-1}+cp_1H^{-1},
+\eqn{28}
+\end{equation}
+and hence the time-integral of equation \er{24} is
+\begin{equation}
+x_1 = -\tfrac14c\hbar^2\dot{\alpha}_1^0e^{-2iHt/\hbar}H^{-2}+c^2p_1H^{-1}t+a_1,
+\eqn{29}
+\end{equation}
+$a_1$ being a constant.
+
+From \er{28} we see that the $x_1$ component of velocity, $c\alpha_1$, consists of two parts, a constant part $c^2p_1H^{-1}$, connected with the momentum by the classical relativistic formula, and an oscillatory part
+\[
+\tfrac12ic\hbar\dot{\alpha}_1^0e^{-2iHt/\hbar}H^{-1},
+\]
+whose frequency is high, being $2H/h$, which is at least $2mc^2/h$. Only the constant part would be observed in a practical measurement of velocity, such a measurement giving the average velocity through a time-interval much larger than $h/2mc^2$. The oscillatory part secures that the instantaneous value of $\dot{x}_1$ shall have the eigenvalues $\pm c$. The oscillatory part of $x_1$ is small, being, according to \er{29},
+\[
+-\tfrac14c\hbar^2\dot{\alpha}_1^0e^{-2iHt/\hbar}H^{-2} = \tfrac12ic\hbar(\alpha_1-cp_1H^{-1})H^{-1},
+\]
+which is of the order of magnitude $\hbar/mc$, since $(\alpha_1-cp_1H^{-1})$ is of the order of magnitude unity.
+
+\sect{70}{Existence of the spin}
+In \sr{67} we saw that the correct wave equation for the electron in the absence of an electromagnetic field, namely equation \er{7} or \er{10}, is equivalent to the wave equation \er{6} which is suggested from analogy
+% Source PDF 278
+\origpage{264}%
+with the classical theory. This equivalence no longer holds when there is a field. The wave equation to be expected from analogy with the classical theory in this case is
+\begin{equation}
+\left\{\left(p_0+\frac{e}{c}A_0\right)^2-\left(\vect{p}+\frac{e}{c}\vect{A}\right)^2-m^2c^2\right\}\psi = 0,
+\eqn{30}
+\end{equation}
+in which the operator is just the classical relativistic Hamiltonian. If we multiply \er{11} by some factor on the left to make it resemble \er{30} as closely as possible, namely the factor
+\[
+p_0+\frac{e}{c}A_0+\rho_1\left(\bvec{\sigma},\vect{p}+\frac{e}{c}\vect{A}\right)+\rho_3mc,
+\]
+we get
+\begin{multline}
+\left\{\left(p_0+\frac{e}{c}A_0\right)^2-\left(\bvec{\sigma},\vect{p}+\frac{e}{c}\vect{A}\right)^2-m^2c^2-\rho_1\left[\left(p_0+\frac{e}{c}A_0\right)\left(\bvec{\sigma},\vect{p}+\frac{e}{c}\vect{A}\right)\right.\right. \\
+\left.\left.{}-\left(\bvec{\sigma},\vect{p}+\frac{e}{c}\vect{A}\right)\left(p_0+\frac{e}{c}A_0\right)\right]\right\}\psi = 0.
+\eqn{31}
+\end{multline}
+
+We now use the general formula that, if $\vect{B}$ and $\vect{C}$ are any two three-dimensional vectors that commute with $\bvec{\sigma}$,
+\[
+(\bvec{\sigma},\vect{B})(\bvec{\sigma},\vect{C}) = \sum_{123}\,\{\sigma_1^2B_1C_1+\sigma_1\sigma_2B_1C_2+\sigma_2\sigma_1B_2C_1\},
+\]
+the summation referring to cyclic permutations of the suffixes 1, 2, 3, or
+\begin{align}
+(\bvec{\sigma},\vect{B})(\bvec{\sigma},\vect{C}) &= (\vect{B},\vect{C})+i\sum_{123}\sigma_3(B_1C_2-B_2C_1) \notag \\
+&= (\vect{B},\vect{C})+i(\bvec{\sigma},\vect{B}\times\vect{C}).
+\eqn{32}
+\end{align}
+Taking $\vect{B} = \vect{C} = \vect{p}+e/c\,.\,\vect{A}$, we find, since
+\begin{align*}
+\left(\vect{p}+\frac{e}{c}\vect{A}\right)\times\left(\vect{p}+\frac{e}{c}\vect{A}\right) &= \frac{e}{c}\{\vect{p}\times\vect{A}+\vect{A}\times\vect{p}\} \\
+&= -i\hbar e/c\,.\curl\vect{A} = -i\hbar e/c\,.\,\bvec{\mathcal{H}},
+\end{align*}
+where $\bvec{\mathcal{H}}$ is the magnetic field, that
+\begin{equation}
+\left(\bvec{\sigma},\vect{p}+\frac{e}{c}\vect{A}\right)^2 = \left(\vect{p}+\frac{e}{c}\vect{A}\right)^2+\frac{\hbar e}{c}(\bvec{\sigma},\bvec{\mathcal{H}}).
+\eqn{33}
+\end{equation}
+Also we have
+\begin{align*}
+\left(p_0+\frac{e}{c}A_0\right)&\left(\bvec{\sigma},\vect{p}+\frac{e}{c}\vect{A}\right)-\left(\bvec{\sigma},\vect{p}+\frac{e}{c}\vect{A}\right)\left(p_0+\frac{e}{c}A_0\right) \\
+&= \frac{e}{c}(\bvec{\sigma},p_0\vect{A}-\vect{A}p_0+A_0\vect{p}-\vect{p}A_0) \\
+&= \frac{i\hbar e}{c}\left(\bvec{\sigma},\frac1c\pd{\vect{A}}{t}+\grad A_0\right) = -i\frac{\hbar e}{c}(\bvec{\sigma},\bvec{\mathcal{E}}),
+\end{align*}
+% Source PDF 279
+\origpage{265}%
+where $\bvec{\mathcal{E}}$ is the electric field. Thus \er{31} becomes
+\begin{equation}
+\left\{\left(p_0+\frac{e}{c}A_0\right)^2-\left(\vect{p}+\frac{e}{c}\vect{A}\right)^2-m^2c^2-\frac{\hbar e}{c}(\bvec{\sigma},\bvec{\mathcal{H}})+i\rho_1\frac{\hbar e}{c}(\bvec{\sigma},\bvec{\mathcal{E}})\right\}\psi = 0.
+\eqn{34}
+\end{equation}
+This equation differs from \er{30} through having two extra terms in the operator. These extra terms involve some new physical effects, but since they are not real they do not lend themselves very directly to physical interpretation.
+
+To get an understanding of the physical features involved in the difference between \er{34} and \er{30} it is better to work with the Heisenberg picture, this picture being always the more suitable one for comparisons between classical and quantum mechanics. The Heisenberg equations of motion are determined by the Hamiltonian
+\begin{equation}
+H = -eA_0+c\rho_1\left(\bvec{\sigma},\vect{p}+\frac{e}{c}\vect{A}\right)+\rho_3mc^2,
+\eqn{35}
+\end{equation}
+the generalization of \er{23} to the case when there is a field. Equation \er{35} gives
+\begin{align}
+\left(\frac{H}{c}+\frac{e}{c}A_0\right)^2 &= \left\{\rho_1\left(\bvec{\sigma},\vect{p}+\frac{e}{c}\vect{A}\right)+\rho_3mc\right\}^2 \notag \\
+&= \left(\bvec{\sigma},\vect{p}+\frac{e}{c}\vect{A}\right)^2+m^2c^2 \notag \\
+&= \left(\vect{p}+\frac{e}{c}\vect{A}\right)^2+m^2c^2+\frac{\hbar e}{c}(\bvec{\sigma},\bvec{\mathcal{H}})
+\eqn{36}
+\end{align}
+with the help of \er{33}. We have here the real part of the extra terms in \er{34} appearing without the pure imaginary part. For an electron moving slowly (i.e.\ with small momentum), we may expect the Heisenberg equations of motion to be determined by a Hamiltonian of the form $mc^2+H_1$, where $H_1$ is small compared with $mc^2$. Putting $mc^2+H_1$ for $H$ in \er{36} and neglecting $H_1^2$ and other terms involving $c^{-2}$, we get, on dividing by $2m$,
+\begin{equation}
+H_1+eA_0 = \frac{1}{2m}\left(\vect{p}+\frac{e}{c}\vect{A}\right)^2+\frac{\hbar e}{2mc}(\bvec{\sigma},\bvec{\mathcal{H}}).
+\eqn{37}
+\end{equation}
+
+The Hamiltonian $H_1$ given by \er{37} is the same as the classical Hamiltonian for a slow electron, except for the last term
+\[
+\frac{\hbar e}{2mc}(\bvec{\sigma},\bvec{\mathcal{H}}).
+\]
+This term may be considered as an additional potential energy
+% Source PDF 280
+\origpage{266}%
+which a slow electron has in the quantum theory and may be interpreted as arising from \emph{the electron having a magnetic moment} $-\hbar e/2mc\,.\,\bvec{\sigma}$. This magnetic moment is the one assumed in \S\S\,41 and~47 for dealing with the Zeeman effect and is in agreement with experiment.
+
+The spin angular momentum does not give rise to any potential energy and therefore does not appear in the result of the preceding calculation. The simplest way of showing the existence of the spin angular momentum is to take the case of the motion of a free electron or an electron in a central field of force and determine the angular momentum integrals. This means working with the Hamiltonian \er{23}, or with the Hamiltonian \er{35} with $\vect{A} = 0$ and $A_0$ a function of the radius $r$, i.e.
+\begin{equation}
+H = -eA_0(r)+c\rho_1(\bvec{\sigma},\vect{p})+\rho_3mc^2,
+\eqn{38}
+\end{equation}
+and obtaining the Heisenberg equations of motion for the angular momentum. With either Hamiltonian we find for the rate of change of the $x_1$-component of orbital angular momentum, $m_1 = x_2p_3-x_3p_2$, with the help of commutation relations proved in \sr{35},
+\begin{align*}
+i\hbar\dot{m}_1 &= m_1H-Hm_1 \\
+&= c\rho_1\{m_1(\bvec{\sigma},\vect{p})-(\bvec{\sigma},\vect{p})m_1\} \\
+&= c\rho_1(\bvec{\sigma},m_1\vect{p}-\vect{p}m_1) \\
+&= i\hbar c\rho_1\{\sigma_2p_3-\sigma_3p_2\}.
+\end{align*}
+Thus $\dot{m}_1 \neq 0$ and the orbital angular momentum is not a constant of the motion. This result is to be expected from the integrated equation of motion \er{29}, the oscillatory part of the motion here displayed giving rise to an oscillatory term in the angular momentum.
+
+We have further
+\begin{align*}
+i\hbar\dot{\sigma}_1 &= \sigma_1H-H\sigma_1 \\
+&= c\rho_1\{\sigma_1(\bvec{\sigma},\vect{p})-(\bvec{\sigma},\vect{p})\sigma_1\} \\
+&= c\rho_1(\sigma_1\bvec{\sigma}-\bvec{\sigma}\sigma_1,\vect{p}) \\
+&= 2ic\rho_1\{\sigma_3p_2-\sigma_2p_3\}
+\end{align*}
+with the help of equations \er[VI]{51} of \sr{37}. Hence
+\[
+\dot{m}_1+\tfrac12\hbar\dot{\sigma}_1 = 0,
+\]
+so that the vector $\vect{m}+\half\hbar\bvec{\sigma}$ is a constant of the motion. This result one can interpret by saying \emph{the electron has a spin angular momentum} $\half\hbar\bvec{\sigma}$, which must be added to the orbital angular momentum $\vect{m}$ before one gets a constant of the motion. The spin angular momentum
+% Source PDF 281
+\origpage{267}%
+could alternatively be obtained from the rotation operators for states of spin in accordance with the general method of \sr{35}.
+
+The same vector $\bvec{\sigma}$ fixes the directions of both the spin magnetic moment and the spin angular momentum. If an electron in a certain state of spin has a spin angular momentum of $\half\hbar$ in a particular direction, it will have a magnetic moment $-e\hbar/2mc$ in the same direction.
+
+We were led to the value $\half\hbar$ for the spin of the electron by an argument depending simply on general principles of quantum theory and relativity. One could apply the same argument to other kinds of elementary particle and one would be led to the same conclusion, that the spin angular momentum is half a quantum. This would be satisfactory for the proton and the neutron, but there are some kinds of elementary particle (e.g.\ the photon and certain kinds of meson) whose spins are known experimentally to be different from $\half\hbar$, so we have a discrepancy between our theory and experiment.
+
+The answer is to be found in a hidden assumption in our work. Our argument is valid only provided the position of the particle is an observable. If this assumption holds, the particle must have a spin angular momentum of half a quantum. For those particles that have a different spin the assumption must be false and any dynamical variables $x_1$, $x_2$, $x_3$ that may be introduced to describe the position of the particle cannot be observables in accordance with our general theory. For such particles there is no true Schrödinger representation. One might be able to introduce a quasi wave function involving the dynamical variables $x_1$, $x_2$, $x_3$, but it would not have the correct physical interpretation of a wave function---that the square of its modulus gives the probability density. For such particles there is still a momentum representation, which is sufficient for practical purposes.
+
+\sect{71}{Transition to polar variables}
+For the further study of the motion of an electron in a central field of force with the Hamiltonian \er{38}, it is convenient to make a transformation to polar coordinates, as was done in \sr{38} in the non-relativistic case. We can introduce $r$ and $p_r$ as before, but instead of $k$, the magnitude of the orbital angular momentum $\vect{m}$, which is no longer a constant of the motion, we must now use the magnitude of the total angular momentum $\vect{M} = \vect{m}+\half\hbar\bvec{\sigma}$. Let us put
+\begin{equation}
+j^2\hbar^2 = M_1^2+M_2^2+M_3^2+\tfrac14\hbar^2.
+\eqn{39}
+\end{equation}
+% Source PDF 282
+\origpage{268}%
+The eigenvalues of $m_3$ are integral multiples of $\hbar$, those of $\half\hbar\sigma_3$ are $\pm\half\hbar$, and hence those of $M_3$ must be half odd integral multiples of $\hbar$. It follows from the theory of \sr{36} that the eigenvalues of $|j|$ must be integers greater than zero.
+
+If in formula \er{32} we take $\vect{B} = \vect{C} = \vect{m}$, we get
+\begin{align*}
+(\bvec{\sigma},\vect{m})^2 &= \vect{m}^2+i(\bvec{\sigma},\vect{m}\times\vect{m}) \\
+&= \vect{m}^2-\hbar(\bvec{\sigma},\vect{m}) \\
+&= (\vect{m}+\tfrac12\hbar\bvec{\sigma})^2-2\hbar(\bvec{\sigma},\vect{m})-\tfrac34\hbar^2.
+\end{align*}
+Hence
+\[
+\{(\bvec{\sigma},\vect{m})+\hbar\}^2 = \vect{M}^2+\tfrac14\hbar^2.
+\]
+Thus $(\bvec{\sigma},\vect{m})+\hbar$ is a quantity whose square is $\vect{M}^2+\tfrac14\hbar^2$ and we could, consistently with equation \er{39}, define $j\hbar$ as $(\bvec{\sigma},\vect{m})+\hbar$. This would not be the most convenient definition for $j$, however, since we would like to have $j$ a constant of the motion and $(\bvec{\sigma},\vect{m})+\hbar$ is not constant. We have, in fact, from applications of \er{32},
+\[
+(\bvec{\sigma},\vect{m})(\bvec{\sigma},\vect{p}) = i(\bvec{\sigma},\vect{m}\times\vect{p})
+\]
+and
+\[
+(\bvec{\sigma},\vect{p})(\bvec{\sigma},\vect{m}) = i(\bvec{\sigma},\vect{p}\times\vect{m}),
+\]
+so that
+\begin{align*}
+(\bvec{\sigma},\vect{m})(\bvec{\sigma},\vect{p})+(\bvec{\sigma},\vect{p})(\bvec{\sigma},\vect{m}) &= i\sum_{123}\sigma_1\{m_2p_3-m_3p_2+p_2m_3-p_3m_2\} \\
+&= i\sum_{123}\sigma_1\,.\,2i\hbar p_1 = -2\hbar(\bvec{\sigma},\vect{p}),
+\end{align*}
+or
+\[
+\{(\bvec{\sigma},\vect{m})+\hbar\}(\bvec{\sigma},\vect{p})+(\bvec{\sigma},\vect{p})\{(\bvec{\sigma},\vect{m})+\hbar\} = 0.
+\]
+Thus $(\bvec{\sigma},\vect{m})+\hbar$ anticommutes with one of the terms in the expression \er{38} for $H$, namely the term $c\rho_1(\bvec{\sigma},\vect{p})$, and commutes with the other two. It follows that $\rho_3\{(\bvec{\sigma},\vect{m})+\hbar\}$ commutes with all the three terms in $H$ and is a constant of the motion. But the square of $\rho_3\{(\bvec{\sigma},\vect{m})+\hbar\}$ is also $\vect{M}^2+\tfrac14\hbar^2$. We can therefore take
+\begin{equation}
+j\hbar = \rho_3\{(\bvec{\sigma},\vect{m})+\hbar\},
+\eqn{40}
+\end{equation}
+which gives us a convenient rational definition for $j$ which is consistent with \er{39} and makes $j$ a constant of the motion. The eigenvalues of this $j$ are all positive and negative integers, excluding zero.
+
+By a further application of \er{32}, we get
+\begin{align}
+(\bvec{\sigma},\vect{x})(\bvec{\sigma},\vect{p}) &= (\vect{x},\vect{p})+i(\bvec{\sigma},\vect{m}) \notag \\
+&= rp_r+i\rho_3j\hbar-i\hbar,
+\eqn{41}
+\end{align}
+with the help of \er{40} and also of equation \er[VI]{58} of \sr{38}. We introduce the linear operator $\epsilon$ defined by
+\begin{equation}
+r\epsilon = \rho_1(\bvec{\sigma},\vect{x}).
+\eqn{42}
+\end{equation}
+% Source PDF 283
+\origpage{269}%
+Since $r$ commutes with $\rho_1$ and with $(\bvec{\sigma},\vect{x})$, it must commute with $\epsilon$. We thus have
+\[
+r^2\epsilon^2 = [\rho_1(\bvec{\sigma},\vect{x})]^2 = (\bvec{\sigma},\vect{x})^2 = \vect{x}^2 = r^2,
+\]
+or
+\[
+\epsilon^2 = 1.
+\]
+Now $\rho_1(\bvec{\sigma},\vect{p})$ commutes with $j$, and since there is symmetry between $\vect{x}$ and $\vect{p}$ so far as angular momentum is concerned, $\rho_1(\bvec{\sigma},\vect{x})$ must also commute with $j$. Hence $\epsilon$ commutes with $j$. Further, $\epsilon$ must commute with $p_r$, since we have
+\[
+(\bvec{\sigma},\vect{x})(\vect{x},\vect{p})-(\vect{x},\vect{p})(\bvec{\sigma},\vect{x}) = \bigl(\bvec{\sigma},\vect{x}(\vect{x},\vect{p})-(\vect{x},\vect{p})\vect{x}\bigr) = i\hbar(\bvec{\sigma},\vect{x}),
+\]
+which gives
+\[
+r\epsilon rp_r-rp_rr\epsilon = i\hbar r\epsilon,
+\]
+or
+\[
+r^2\epsilon p_r-r^2p_r\epsilon = 0.
+\]
+
+From \er{41} and \er{42} we obtain
+\[
+r\epsilon\rho_1(\bvec{\sigma},\vect{p}) = rp_r+i\rho_3j\hbar-i\hbar,
+\]
+or
+\[
+\rho_1(\bvec{\sigma},\vect{p}) = \epsilon(p_r-i\hbar/r)+i\epsilon\rho_3j\hbar/r.
+\]
+Thus \er{38} becomes
+\[
+H/c = -e/c\,.\,A_0+\epsilon(p_r-i\hbar/r)+i\epsilon\rho_3j\hbar/r+\rho_3mc.
+\]
+This gives our Hamiltonian expressed in terms of polar variables. It should be noticed that $\epsilon$ and $\rho_3$ commute with all the other variables occurring in $H$ and anticommute with one another. This means that we can take a representation with $\rho_3$ diagonal in which $\epsilon$ and $\rho_3$ are represented respectively by the matrices
+\begin{equation}
+\begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \qquad \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}.
+\eqn{43}
+\end{equation}
+If $r$ is also diagonal in the representation, the representative $\braket{r'\rho_3'}{}$ of a ket will have two components, $\braket{r',1}{} = \psi_a(r')$ and $\braket{r',-1}{} = \psi_b(r')$ say, referring to the two rows and columns of the matrices \er{43}.
+
+\shorthead{Fine-structure of the energy-levels of hydrogen}
+\sect{72}{The fine-structure of the energy-levels of hydrogen}
+We shall now take the case of the hydrogen atom, for which $A_0 = e/r$, and work out its energy-levels, given by the eigenvalues $H'$ of $H$. The equation $(H'-H)\ket{} = 0$ which defines these eigenvalues, when written in terms of representatives in the representation discussed
+% Source PDF 284
+\origpage{270}%
+above with $\epsilon$ and $\rho_3$ represented by the matrices \er{43}, gives the equations
+\begin{gather*}
+\left(\frac{H'}{c}+\frac{e^2}{cr}\right)\psi_a+\hbar\left(\pd{}{r}+\frac1r\right)\psi_b+\frac{j\hbar}{r}\psi_b-mc\psi_a = 0, \\
+\left(\frac{H'}{c}+\frac{e^2}{cr}\right)\psi_b-\hbar\left(\pd{}{r}+\frac1r\right)\psi_a+\frac{j\hbar}{r}\psi_a+mc\psi_b = 0.
+\end{gather*}
+If we put
+\begin{equation}
+\frac{\hbar}{mc-H'/c} = a_1, \qquad \frac{\hbar}{mc+H'/c} = a_2,
+\eqn{44}
+\end{equation}
+these equations reduce to
+\begin{equation}
+\begin{braced}
+\left(\frac{1}{a_1}-\frac{\alpha}{r}\right)\psi_a-\left(\pd{}{r}+\frac{j+1}{r}\right)\psi_b = 0, \\
+\left(\frac{1}{a_2}+\frac{\alpha}{r}\right)\psi_b-\left(\pd{}{r}-\frac{j-1}{r}\right)\psi_a = 0,
+\end{braced}
+\eqn{45}
+\end{equation}
+where $\alpha = e^2/\hbar c$, which is a small number. We shall solve these equations by a similar method to that used for equation \er[VI]{73} in \sr{39}.
+
+Put
+\begin{equation}
+\psi_a = r^{-1}e^{-r/a}f, \qquad \psi_b = r^{-1}e^{-r/a}g,
+\eqn{46}
+\end{equation}
+introducing two new functions, $f$ and $g$, of $r$, where
+\begin{equation}
+a = (a_1a_2)^{\half} = \hbar(m^2c^2-H'^2/c^2)^{-\half}.
+\eqn{47}
+\end{equation}
+Equations \er{45} become
+\begin{equation}
+\begin{braced}
+\left(\frac{1}{a_1}-\frac{\alpha}{r}\right)f-\left(\pd{}{r}-\frac1a+\frac{j}{r}\right)g = 0, \\
+\left(\frac{1}{a_2}+\frac{\alpha}{r}\right)g-\left(\pd{}{r}-\frac1a-\frac{j}{r}\right)f = 0.
+\end{braced}
+\eqn{48}
+\end{equation}
+We now try for a solution in which $f$ and $g$ are in the form of power series,
+\begin{equation}
+f = \sum_s c_sr^s, \qquad g = \sum_s c_s'r^s,
+\eqn{49}
+\end{equation}
+in which consecutive values of $s$ differ by unity though these values need not be integers. Substituting these expressions for $f$ and $g$ in \er{48} and picking out coefficients of $r^{s-1}$, we obtain
+\begin{equation}
+\begin{braced}
+c_{s-1}/a_1-\alpha c_s-(s+j)c_s'+c_{s-1}'/a = 0, \\
+c_{s-1}'/a_2+\alpha c_s'-(s-j)c_s+c_{s-1}/a = 0.
+\end{braced}
+\eqn{50}
+\end{equation}
+By multiplying the first of these equations by $a$ and the second by $a_2$ and subtracting, we eliminate both $c_{s-1}$ and $c_{s-1}'$, since from \er{47} $a/a_1 = a_2/a$. We are left with
+\begin{equation}
+[a\alpha-a_2(s-j)]c_s+[a_2\alpha+a(s+j)]c_s' = 0,
+\eqn{51}
+\end{equation}
+% Source PDF 285
+\origpage{271}%
+a relation which shows the connexion between the primed and unprimed $c$'s.
+
+The boundary condition at $r = 0$ requires that $r\psi_a$ and $r\psi_b \to 0$ as $r \to 0$, so from \er{46} $f$ and $g \to 0$ as $r \to 0$. Thus the series \er{49} must terminate on the side of small $s$. If $s_0$ is the minimum value of $s$ for which $c_s$ and $c_s'$ do not both vanish, we obtain from \er{50}, by putting $s = s_0$ and $c_{s_0-1} = c_{s_0-1}' = 0$,
+\begin{equation}
+\begin{braced}
+\alpha c_{s_0}+(s_0+j)c_{s_0}' = 0, \\
+\alpha c_{s_0}'-(s_0-j)c_{s_0} = 0,
+\end{braced}
+\eqn{52}
+\end{equation}
+which give
+\[
+\alpha^2 = -s_0^2+j^2.
+\]
+Since the boundary condition requires that the minimum value of $s$ shall be greater than zero, we must take
+\[
+s_0 = +\surd(j^2-\alpha^2).
+\]
+
+To investigate the convergence of the series \er{49} we shall determine the ratio $c_s/c_{s-1}$ for large $s$. Equation \er{51} and the second of equations \er{50} give approximately, when $s$ is large,
+\[
+a_2c_s = ac_s'
+\]
+and
+\[
+sc_s = c_{s-1}/a+c_{s-1}'/a_2.
+\]
+Hence
+\[
+c_s/c_{s-1} = 2/as.
+\]
+The series \er{49} will therefore converge like
+\[
+\sum_s \frac{1}{s!}\left(\frac{2r}{a}\right)^s,
+\]
+or $e^{2r/a}$. This result is similar to that obtained in \sr{39} and allows us to infer, as in \sr{39}, that all values of $H'$ are permissible for which $a$ is pure imaginary, i.e.\ from \er{47}, for which $H' > mc^2$, while for $H' < mc^2$ we take $a$ to be positive and then find that only those values of $H'$ are permissible for which the series \er{49} terminate on the side of large $s$.
+
+If the series \er{49} terminate with the terms $c_s$ and $c_s'$, so that $c_{s+1} = c_{s+1}' = 0$, we obtain from \er{50} with $s+1$ substituted for $s$
+\begin{equation}
+\begin{braced}
+c_s/a_1+c_s'/a = 0, \\
+c_s'/a_2+c_s/a = 0.
+\end{braced}
+\eqn{53}
+\end{equation}
+These two equations are equivalent on account of \er{47}. When combined with \er{51}, they give
+\[
+a_1[a\alpha-a_2(s-j)] = a[a_2\alpha+a(s+j)],
+\]
+% Source PDF 286
+\origpage{272}%
+which reduces to
+\[
+2a_1a_2s = a(a_1-a_2)\alpha,
+\]
+or
+\[
+\frac{s}{a} = \frac12\left(\frac{1}{a_2}-\frac{1}{a_1}\right)\alpha = \frac{H'}{c\hbar}\alpha,
+\]
+with the help of \er{44}. Squaring and using \er{47}, we obtain
+\[
+s^2(m^2c^2-H'^2/c^2) = \alpha^2H'^2/c^2.
+\]
+Hence
+\[
+\frac{H'}{mc^2} = \left(1+\frac{\alpha^2}{s^2}\right)^{-\half}.
+\]
+The $s$ here, which specifies the last term in the series, must be greater than $s_0$ by some integer not less than zero. Calling this integer $n$, we have
+\[
+s = n+\surd(j^2-\alpha^2)
+\]
+and thus
+\begin{equation}
+\frac{H'}{mc^2} = \left\{1+\frac{\alpha^2}{\{n+\surd(j^2-\alpha^2)\}^2}\right\}^{-\half}.
+\eqn{54}
+\end{equation}
+
+This formula gives the discrete energy-levels of the hydrogen spectrum and was first obtained by Sommerfeld working with Bohr's orbit theory. There are two quantum numbers $n$ and $j$ involved, but owing to $\alpha^2$ being very small the energy depends almost entirely on $n+|j|$. Values of $n$ and $|j|$ that give the same $n+|j|$ give rise to a set of energy-levels lying very close to one another, and to the energy-level given by the non-relativistic formula \er[VI]{80} of \sr{39} with $s = n+|j|$, apart from the constant term $mc^2$.
+
+We used equations \er{53} by combining them with \er{51}, but this does not make full use of \er{53} since the coefficients of $c_s$ and $c_s'$ in \er{51} may both vanish. In this case we get, multiplying the first coefficient by $a_1$ and the second by $a$ and adding,
+\[
+a(a_1+a_2)\alpha+2a_1a_2j = 0.
+\]
+Thus $j$ must be negative in this case. With the help of \er{44} and \er{47} we get further
+\[
+-\frac{2j}{\alpha} = \frac{a}{a_2}+\frac{a}{a_1} = \frac{2mca}{\hbar} = \frac{2mc}{(m^2c^2-H'^2/c^2)^{\half}},
+\]
+or
+\[
+\frac{H'^2}{m^2c^4} = 1-\frac{\alpha^2}{j^2}.
+\]
+Since $H'$ must be positive, this leads to
+\begin{equation}
+\frac{H'}{mc^2} = \frac{\surd(j^2-\alpha^2)}{|j|},
+\eqn{55}
+\end{equation}
+which is the value of $H'$ given by \er{54} when $n = 0$. The case $n = 0$
+% Source PDF 287
+\origpage{273}%
+with $j$ negative thus needs further investigation to see whether the conditions \er{53} are then fulfilled.
+
+With $n = 0$, the maximum value of $s$ is the same as the minimum, so equations \er{53} with $s_0$ substituted for $s$ should agree with \er{52}. Now \er{55} gives, from \er{44} and \er{47},
+\[
+\frac{1}{a_1} = \frac{mc}{\hbar}\left(1-\frac{\surd(j^2-\alpha^2)}{|j|}\right), \qquad \frac1a = \frac{mc}{\hbar}\frac{\alpha}{|j|},
+\]
+so the first of equations \er{53} with $s_0$ substituted for $s$ gives
+\[
+c_{s_0}\{|j|-\surd(j^2-\alpha^2)\}+c_{s_0}'\alpha = 0.
+\]
+This agrees with the second of equations \er{52} only if $j$ is positive. We can conclude that, for $n = 0$, $j$ must be a positive integer, while for the other values of $n$ all non-zero integral values of $j$ are allowed.
+
+\sect{73}{Theory of the positron}
+It has been mentioned in \sr{67} that the wave equation for the electron admits of twice as many solutions as it ought to, half of them referring to states with negative values for the kinetic energy $cp_0+eA_0$. This difficulty was introduced as soon as we passed from equation \er{5} to equation \er{6} and is inherent in any relativistic theory. It occurs also in classical relativistic theory, but is not then serious since, owing to the continuity in the variation of all classical dynamical variables, if the kinetic energy $cp_0+eA_0$ is initially positive (when it must be greater than or equal to $mc^2$), it cannot subsequently be negative (when it would have to be less than or equal to $-mc^2$). In the quantum theory, however, discontinuous transitions may take place, so that if the electron is initially in a state of positive kinetic energy it may make a transition to a state of negative kinetic energy. It is therefore no longer permissible simply to ignore the negative-energy states, as one can do in the classical theory.
+
+Let us examine the negative-energy solutions of the equation
+\begin{equation}
+\left\{\left(p_0+\frac{e}{c}A_0\right)-\alpha_1\left(p_1+\frac{e}{c}A_1\right)-\alpha_2\left(p_2+\frac{e}{c}A_2\right)-\alpha_3\left(p_3+\frac{e}{c}A_3\right)-\alpha_mmc\right\}\psi = 0
+\eqn{56}
+\end{equation}
+a little more closely. For this purpose it is convenient to use a representation of the $\alpha$'s in which all the elements of the matrices representing $\alpha_1$, $\alpha_2$, and $\alpha_3$ are real and all those of the matrix representing
+% Source PDF 288
+\origpage{274}%
+$\alpha_m$ are pure imaginary or zero. Such a representation may be obtained, for instance, from that of \sr{67} by interchanging the expressions for $\alpha_2$ and $\alpha_m$ in \er{9}. If equation \er{56} is expressed as a matrix equation in this representation and we put $-i$ for $i$ all through it, we get, remembering the $i$ in \er{4},
+\begin{multline}
+\left\{\left(-p_0+\frac{e}{c}A_0\right)-\alpha_1\left(-p_1+\frac{e}{c}A_1\right)\right. \\
+\left.{}-\alpha_2\left(-p_2+\frac{e}{c}A_2\right)-\alpha_3\left(-p_3+\frac{e}{c}A_3\right)+\alpha_mmc\right\}\cc{\psi} = 0.
+\eqn{57}
+\end{multline}
+Thus each solution $\psi$ of the wave equation \er{56} has for its conjugate complex $\cc{\psi}$ a solution of the wave equation \er{57}. Further, if the solution $\psi$ of \er{56} belongs to a negative value for $cp_0+eA_0$, the corresponding solution $\cc{\psi}$ of \er{57} will belong to a positive value for $cp_0-eA_0$. But the operator in \er{57} is just what one would get if one substituted $-e$ for $e$ in the operator in \er{56}. It follows that each negative-energy solution of \er{56} is the conjugate complex of a positive-energy solution of the wave equation obtained from \er{56} by substitution of $-e$ for $e$, which solution represents an electron of charge $+e$ (instead of $-e$, as we had up to the present) moving through the given electromagnetic field. Thus the unwanted solutions of \er{56} are connected with the motion of an electron with a charge $+e$. (It is not possible, of course, with an arbitrary electromagnetic field, to separate the solutions of \er{56} definitely into those referring to positive and those referring to negative values for $cp_0+eA_0$, as such a separation would imply that transitions from one kind to the other do not occur. The preceding discussion is therefore only a rough one, applying to the case when such a separation is approximately possible.)
+
+In this way we are led to infer that the negative-energy solutions of \er{56} refer to the motion of a new kind of particle having the mass of an electron and the opposite charge. Such particles have been observed experimentally and are called \emph{positrons}. We cannot, however, simply assert that the negative-energy solutions represent positrons, as this would make the dynamical relations all wrong. For instance, it is certainly not true that a positron has a negative kinetic energy. We must therefore establish the theory of the positrons on a somewhat different footing. We assume that \emph{nearly all the negative-energy states are occupied}, with one electron in each state in accordance with the exclusion principle of Pauli. An unoccupied negative-energy
+% Source PDF 289
+\origpage{275}%
+state will now appear as something with a positive energy, since to make it disappear, i.e.\ to fill it up, we should have to add to it an electron with negative energy. We assume that \emph{these unoccupied negative-energy states are the positrons.}
+
+These assumptions require there to be a distribution of electrons of infinite density everywhere in the world. A perfect vacuum is a region where all the states of positive energy are unoccupied and all those of negative energy are occupied. In a perfect vacuum Maxwell's equation
+\[
+\div\bvec{\mathcal{E}} = 0
+\]
+must, of course, be valid. This means that the infinite distribution of negative-energy electrons does not contribute to the electric field. Only departures from the distribution in a vacuum will contribute to the electric density $j_0$ in Maxwell's equation
+\begin{equation}
+\div\bvec{\mathcal{E}} = 4\pi j_0.
+\eqn{58}
+\end{equation}
+Thus there will be a contribution $-e$ for each occupied state of positive energy and a contribution $+e$ for each unoccupied state of negative energy.
+
+The exclusion principle will operate to prevent a positive-energy electron ordinarily from making transitions to states of negative energy. It will still be possible, however, for such an electron to drop into an unoccupied state of negative energy. In this case we should have an electron and positron disappearing simultaneously, their energy being emitted in the form of radiation. The converse process would consist in the creation of an electron and a positron from electromagnetic radiation.
+
+From the symmetry between occupied and unoccupied fermion states discussed at the end of \sr{65}, the present theory is essentially symmetrical between the electrons and the positrons. We should have an equivalent theory if we supposed the positrons to be the basic particles, described by wave equations of the form \er{11} with $-e$ for $e$, and then supposed that nearly all the states of negative energy for the positrons are filled up, a hole in the distribution of negative-energy positrons being then interpreted as an ordinary electron. The theory could be developed consistently with the hypothesis that all the laws of physics are symmetrical between positive and negative electric charge.

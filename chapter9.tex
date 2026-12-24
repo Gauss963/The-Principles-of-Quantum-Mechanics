@@ -1,0 +1,386 @@
+% Source PDF 221
+\chapter{Systems Containing Several Similar Particles}
+\origpage{207}%
+\sect{54}{Symmetrical and antisymmetrical states}
+\lead{If} a system in atomic physics contains a number of particles of the same kind, e.g.\ a number of electrons, the particles are absolutely indistinguishable one from another. No observable change is made when two of them are interchanged. This circumstance gives rise to some curious phenomena in quantum mechanics having no analogue in the classical theory, which arise from the fact that in quantum mechanics a transition may occur resulting in merely the interchange of two similar particles, which transition then could not be detected by any observational means. A satisfactory theory ought, of course, to count two observationally indistinguishable states as the same state and to deny that any transition does occur when two similar particles exchange places. We shall find that it is possible to reformulate the theory so that this is so.
+
+Suppose we have a system containing $n$ similar particles. We may take as our dynamical variables a set of variables $\xi_1$ describing the first particle, the corresponding set $\xi_2$ describing the second particle, and so on up to the set $\xi_n$ describing the $n$th particle. We shall then have the $\xi_r$'s commuting with the $\xi_s$'s for $r \neq s$. (We may require certain extra variables, describing what the system consists of in addition to the $n$ similar particles, but it is not necessary to mention these explicitly in the present chapter.) The Hamiltonian describing the motion of the system will now be expressible as a function of the $\xi_1, \xi_2,\dots, \xi_n$. The fact that the particles are similar requires that \emph{the Hamiltonian shall be a symmetrical function of the $\xi_1, \xi_2,\dots, \xi_n$}, i.e.\ it shall remain unchanged when the sets of variables $\xi_r$ are interchanged or permuted in any way. This condition must hold, no matter what perturbations are applied to the system. In fact, any quantity of physical significance must be a symmetrical function of the $\xi$'s.
+
+Let $\ket{a_1}$, $\ket{b_1}$,\dots\ be kets for the first particle considered as a dynamical system by itself. There will be corresponding kets $\ket{a_2}$, $\ket{b_2}$,\dots\ for the second particle by itself, and so on. We can get a ket for the assembly by taking the product of kets for each particle by itself, for example
+\begin{equation}
+\ket{a_1}\ket{b_2}\ket{c_3}\dots\ket{g_n} = \ket{a_1b_2c_3\dots g_n}
+\eqn{1}
+\end{equation}
+% Source PDF 222
+\origpage{208}%
+say, according to the notation of \er[III]{65} of \sr{20}. The ket \er{1} corresponds to a special kind of state for the assembly, which may be described by saying that each particle is in its own state, corresponding to its own factor on the left-hand side of \er{1}. The general ket for the assembly is of the form of a sum or integral of kets like \er{1}, and corresponds to a state for the assembly for which one cannot say that each particle is in its own state, but only that each particle is partly in several states, in a way which is correlated with the other particles being partly in several states. If the kets $\ket{a_1}$, $\ket{b_1}$,\dots\ are a set of basic kets for the first particle by itself, the kets $\ket{a_2}$, $\ket{b_2}$,\dots\ will be a set of basic kets for the second particle by itself, and so on, and the kets \er{1} will be a set of basic kets for the assembly. We call the representation provided by such basic kets for the assembly a \emph{symmetrical representation}, as it treats all the particles on the same footing.
+
+In \er{1} we may interchange the kets for the first two particles and get another ket for the assembly, namely
+\[
+\ket{b_1}\ket{a_2}\ket{c_3}\dots\ket{g_n} = \ket{b_1a_2c_3\dots g_n}.
+\]
+More generally, we may interchange the role of the first two particles in any ket for the assembly and get another ket for the assembly. The process of interchanging the first two particles is an operator which can be applied to kets for the assembly, and is evidently a linear operator, of the type dealt with in \sr{7}. Similarly, the process of interchanging any pair of particles is a linear operator, and by repeated applications of such interchanges we get any permutation of the particles appearing as a linear operator which can be applied to kets for the assembly. A permutation is called an \emph{even permutation} or an \emph{odd permutation} according to whether it can be built up from an even or an odd number of interchanges.
+
+A ket for the assembly $\ket{X}$ is called \emph{symmetrical} if it is unchanged by any permutation, i.e.\ if
+\begin{equation}
+P\ket{X} = \ket{X}
+\eqn{2}
+\end{equation}
+for any permutation $P$. It is called \emph{antisymmetrical} if it is unchanged by any even permutation and has its sign changed by any odd permutation, i.e.\ if
+\begin{equation}
+P\ket{X} = \pm\ket{X},
+\eqn{3}
+\end{equation}
+the $+$ or $-$ sign being taken according to whether $P$ is even or odd. The state corresponding to a symmetrical ket is called a \emph{symmetrical state}, and the state corresponding to an antisymmetrical ket is called an \emph{antisymmetrical state}. In a symmetrical representation, the representative
+% Source PDF 223
+\origpage{209}%
+of a symmetrical ket is a symmetrical function of the variables referring to the various particles and the representative of an antisymmetrical ket is an antisymmetrical function.
+
+In the Schrödinger picture, the ket corresponding to a state of the assembly will vary with time according to Schrödinger's equation of motion. If it is initially symmetrical it must always remain symmetrical, since, owing to the Hamiltonian being symmetrical, there is nothing to disturb the symmetry. Similarly if the ket is initially antisymmetrical it must always remain antisymmetrical. Thus \emph{a state which is initially symmetrical always remains symmetrical and a state which is initially antisymmetrical always remains antisymmetrical.} In consequence, it may be that for a particular kind of particle only symmetrical states occur in nature, or only antisymmetrical states occur in nature. If either of these possibilities held, it would lead to certain special phenomena for the particles in question.
+
+Let us suppose first that only antisymmetrical states occur in nature. The ket \er{1} is not antisymmetrical and so does not correspond to a state occurring in nature. From \er{1} we can in general form an antisymmetrical ket by applying all possible permutations to it and adding the results, with the coefficient $-1$ inserted before those terms arising from an odd permutation, so as to get
+\begin{equation}
+\sum_P \pm P\ket{a_1b_2c_3\dots g_n},
+\eqn{4}
+\end{equation}
+the $+$ or $-$ sign being taken according to whether $P$ is even or odd. The ket \er{4} may be written as a determinant
+\begin{equation}
+\begin{vmatrix}
+\;\ket{a_1} & \ket{a_2} & \ket{a_3} & \;.\; & \;.\; & \;.\; & \ket{a_n}\;{}\\
+\;\ket{b_1} & \ket{b_2} & \ket{b_3} & . & . & . & \ket{b_n}\;{}\\
+\;\ket{c_1} & \ket{c_2} & \ket{c_3} & . & . & . & \ket{c_n}\;{}\\
+. & . & . & . & . & . & .\\
+. & . & . & . & . & . & .\\
+. & . & . & . & . & . & .\\
+\;\ket{g_1} & \ket{g_2} & \ket{g_3} & . & . & . & \ket{g_n}\;{}
+\end{vmatrix}
+\eqn{5}
+\end{equation}
+and its representative in a symmetrical representation is a determinant. The ket \er{4} or \er{5} is not the general antisymmetrical ket, but is a specially simple one. It corresponds to a state for the assembly for which one can say that certain particle-states, namely the states $a, b, c,\dots, g$, are occupied, but one cannot say which particle is in which state, each particle being equally likely to be in any state. If
+% Source PDF 224
+\origpage{210}%
+two of the particle-states $a, b, c,\dots, g$ are the same, the ket \er{4} or \er{5} vanishes and does not correspond to any state for the assembly. Thus \emph{two particles cannot occupy the same state}. More generally, \emph{the occupied states must be all independent}, otherwise \er{4} or \er{5} vanishes. This is an important characteristic of particles for which only antisymmetrical states occur in nature. It leads to a special statistics, which was first studied by Fermi, so we shall call particles for which only antisymmetrical states occur in nature \emph{fermions}.
+
+Let us suppose now that only symmetrical states occur in nature. The ket \er{1} is not symmetrical, except in the special case when all the particle-states $a, b, c,\dots, g$ are the same, but we can always obtain a symmetrical ket from it by applying all possible permutations to it and adding the results, so as to get
+\begin{equation}
+\sum_P P\ket{a_1b_2c_3\dots g_n}.
+\eqn{6}
+\end{equation}
+The ket \er{6} is not the general symmetrical ket, but is a specially simple one. It corresponds to a state for the assembly for which one can say that certain particle-states are occupied, namely the states $a, b, c,\dots, g$, without being able to say which particle is in which state. It is now possible for two or more of the states $a, b, c,\dots, g$ to be the same, so that two or more particles can be in the same state. In spite of this, the statistics of the particles is not the same as the usual statistics of the classical theory. The new statistics was first studied by Bose, so we shall call particles for which only symmetrical states occur in nature \emph{bosons}.
+
+We can see the difference of Bose statistics from the usual statistics by considering a special case---that of only two particles and only two independent states $a$ and $b$ for a particle. According to classical mechanics, if the assembly of two particles is in thermodynamic equilibrium at a high temperature, each particle will be equally likely to be in either state. There is thus a probability $\frac14$ of both particles being in state $a$, a probability $\frac14$ of both particles being in state $b$, and a probability $\half$ of one particle being in each state. In the quantum theory there are three independent symmetrical states for the pair of particles, corresponding to the symmetrical kets $\ket{a_1}\ket{a_2}$, $\ket{b_1}\ket{b_2}$, and $\ket{a_1}\ket{b_2}+\ket{a_2}\ket{b_1}$, and describable as both particles in state $a$, both particles in state $b$, and one particle in each state respectively. For thermodynamic equilibrium at a high temperature these three states are equally probable, as was shown in \sr{33}, so that
+% Source PDF 225
+\origpage{211}%
+there is a probability $\frac13$ of both particles being in state $a$, a probability $\frac13$ of both particles being in state $b$, and a probability $\frac13$ of one particle being in each state. Thus \emph{with Bose statistics the probability of two particles being in the same state is greater than with classical statistics.} Bose statistics differ from classical statistics in the opposite direction to Fermi statistics, for which the probability of two particles being in the same state is zero.
+
+In building up a theory of atoms on the lines mentioned at the beginning of \sr{38}, to get agreement with experiment one must assume that two electrons are never in the same state. This rule is known as \emph{Pauli's exclusion principle}. It shows us that \emph{electrons are fermions.} Planck's law of radiation shows us that \emph{photons are bosons}, as only the Bose statistics for photons will lead to Planck's law. Similarly, for each of the other kinds of particle known in physics, there is experimental evidence to show either that they are fermions, or that they are bosons. Protons, neutrons, positrons are fermions, $\alpha$-particles are bosons. It appears that all particles occurring in nature are either fermions or bosons, and thus only antisymmetrical or symmetrical states for an assembly of similar particles are met with in practice. Other more complicated kinds of symmetry are possible mathematically, but do not apply to any known particles. With a theory which allows only antisymmetrical or only symmetrical states for a particular kind of particle, one cannot make a distinction between two states which differ only through a permutation of the particles, so that the transitions mentioned at the beginning of this section disappear.
+
+\sect{55}{Permutations as dynamical variables}
+We shall now build up a general theory for a system containing $n$ similar particles when states with any kind of symmetry properties are allowed, i.e.\ when there is no restriction to only symmetrical or only antisymmetrical states. The general state now will not be symmetrical or antisymmetrical, nor will it be expressible linearly in terms of symmetrical and antisymmetrical states when $n > 2$. This theory will not apply directly to any particles occurring in nature, but all the same it is useful for setting up an approximate treatment for an assembly of electrons, as will be shown in \sr{58}.
+
+We have seen that each permutation $P$ of the $n$ particles is a linear operator which can be applied to any ket for the assembly. Hence we can regard $P$ as a dynamical variable in our system of $n$ particles.
+% Source PDF 226
+\origpage{212}%
+There are $n!$ permutations, each of which can be regarded as a dynamical variable. One of them, $P_1$ say, is the identical permutation, which is equal to unity. The product of any two permutations is a third permutation and hence any function of the permutations is reducible to a linear function of them. Any permutation $P$ has a reciprocal $P^{-1}$ satisfying
+\[
+PP^{-1} = P^{-1}P = P_1 = 1.
+\]
+
+A permutation $P$ can be applied to a bra $\bra{X}$ for the assembly, to give another bra, which we shall denote for the present by $P\bra{X}$. If $P$ is applied to both factors of the product $\braket{X}{Y}$, the product must be unchanged, since it is just a number, independent of any order of the particles. Thus
+\[
+(P\bra{X})P\ket{Y} = \braket{X}{Y}
+\]
+showing that
+\begin{equation}
+P\bra{X} = \bra{X}P^{-1}
+\eqn{7}
+\end{equation}
+Now $P\bra{X}$ is the conjugate imaginary of $P\ket{X}$ and is thus equal to $\bra{X}\cc{P}$, and hence from \er{7}
+\begin{equation}
+\cc{P} = P^{-1}.
+\eqn{8}
+\end{equation}
+Thus a permutation is not in general a real dynamical variable, its conjugate complex being equal to its reciprocal.
+
+Any permutation of the numbers $1, 2, 3,\dots, n$ may be expressed in the cyclic notation, e.g.\ with $n = 8$
+\begin{equation}
+P_a = (143)(27)(58)(6),
+\eqn{9}
+\end{equation}
+in which each number is to be replaced by the succeeding number in a bracket, unless it is the last in a bracket, when it is to be replaced by the first in that bracket. Thus $P_a$ changes the numbers 12345678 into 47138625. The type of any permutation is specified by the partition of the number $n$ which is provided by the number of numbers in each of the brackets. Thus the type of $P_a$ is specified by the partition $8 = 3+2+2+1$. Permutations of the same type, i.e.\ corresponding to the same partition, we shall call \emph{similar}. Thus, for example, $P_a$ in \er{9} is similar to
+\begin{equation}
+P_b = (871)(35)(46)(2).
+\eqn{10}
+\end{equation}
+The whole of the $n!$ possible permutations may be divided into sets of similar permutations, each such set being called a \emph{class}. The permutation $P_1 = 1$ forms a class by itself. Any permutation is similar to its reciprocal.
+
+% Source PDF 227
+\origpage{213}%
+When two permutations $P_a$ and $P_b$ are similar, either of them $P_b$ may be obtained by making a certain permutation $P_x$ in the other $P_a$. Thus, in our example \er{9}, \er{10} we can take $P_x$ to be the permutation that changes 14327586 into 87135462, i.e.\ the permutation
+\[
+P_x = (18623)(475).
+\]
+Different ways of writing $P_a$ and $P_b$ in the cyclic notation would lead to different $P_x$'s. Any of these $P_x$'s applied to the product $P_a\ket{X}$ would change it into $P_b\,.\,P_x\ket{X}$, i.e.\
+\[
+P_xP_a\ket{X} = P_bP_x\ket{X}.
+\]
+Hence
+\begin{equation}
+P_b = P_xP_aP_x^{-1},
+\eqn{11}
+\end{equation}
+which expresses the condition for $P_a$ and $P_b$ to be similar as an algebraic equation. The existence of any $P_x$ satisfying \er{11} is sufficient to show that $P_a$ and $P_b$ are similar.
+
+\sect{56}{Permutations as constants of the motion}
+Any symmetrical function $V$ of the dynamical variables of all the particles is unchanged by the application of any permutation $P$, so $P$ applied to the product $V\ket{X}$ affects only the factor $\ket{X}$, thus
+\[
+PV\ket{X} = VP\ket{X}.
+\]
+Hence
+\begin{equation}
+PV = VP,
+\eqn{12}
+\end{equation}
+showing that \emph{a symmetrical function of the dynamical variables commutes with every permutation}. The Hamiltonian is a symmetrical function of the dynamical variables and thus commutes with every permutation. It follows that \emph{each permutation is a constant of the motion}. This holds even if the Hamiltonian is not constant. If $\ket{Xt}$ is any solution of Schrödinger's equation of motion, $P\ket{Xt}$ is another.
+
+In dealing with any system in quantum mechanics, when we have found a constant of the motion $\alpha$, we know that if for any state of motion, $\alpha$ initially has the numerical value $\alpha'$, then it always has this value, so that we can assign different numbers $\alpha'$ to the different states and so obtain a classification of the states. The procedure is not so straightforward, however, when we have several constants of the motion $\alpha$ which do not commute (as is the case with our permutations $P$), since we cannot in general assign numerical values for all the $\alpha$'s simultaneously to any state. Let us first take the case of a system whose Hamiltonian does not involve the time explicitly. The existence of constants of the motion $\alpha$ which do not commute is then a sign that the system is degenerate. This is because, for a
+% Source PDF 228
+\origpage{214}%
+non-degenerate system, the Hamiltonian $H$ by itself forms a complete set of commuting observables and hence, from Theorem 2 of \sr{19}, each of the $\alpha$'s is a function of $H$ and therefore commutes with any other $\alpha$.
+
+We must now look for a function $\beta$ of the $\alpha$'s which has one and the same numerical value $\beta'$ for all those states belonging to one energy-level $H'$, so that we can use $\beta$ for classifying the energy-levels of the system. We can express the condition for $\beta$ by saying that it must be a function of $H$ and must therefore commute with every dynamical variable that commutes with $H$, i.e.\ with every constant of the motion. If the $\alpha$'s are the only constants of the motion, or if they are a set that commute with all other independent constants of the motion, our problem reduces to finding a function $\beta$ of the $\alpha$'s which commutes with all the $\alpha$'s. We can then assign a numerical value $\beta'$ for $\beta$ to each energy-level of the system. If we can find several such functions $\beta$, they must all commute with each other, so that we can give them all numerical values simultaneously. We obtain thus a classification of the energy-levels. When the Hamiltonian involves the time explicitly one cannot talk about energy-levels, but the $\beta$'s will still give a useful classification of the states.
+
+We follow this method in dealing with our permutations $P$. We must find a function $\chi$ of the $P$'s such that $P\chi P^{-1} = \chi$ for every $P$. It is evident that a possible $\chi$ is $\sum P_c$, the sum of all the permutations in a certain class $c$, i.e.\ the sum of a set of similar permutations, since $\sum PP_cP^{-1}$ must consist of the same permutations summed in a different order. There will be one such $\chi$ for each class. Further, there can be no other independent $\chi$, since an arbitrary function of the $P$'s can be expressed as a linear function of them with numerical coefficients, and it will not then commute with every $P$ unless the coefficients of similar $P$'s are always the same. We thus obtain all the $\chi$'s that can be used for classifying the states. It is convenient to define each $\chi$ as an average instead of a sum, thus
+\[
+\chi_c = n_c^{-1}\sum P_c,
+\]
+where $n_c$ is the number of $P$'s in the class $c$. An alternative expression for $\chi_c$ is
+\begin{equation}
+\chi_c = n!^{-1}\sum_P PP_cP^{-1},
+\eqn{13}
+\end{equation}
+the sum being extended over all the $n!$ permutations $P$, it being easy to verify that this sum contains each member of the class $c$ the same number of times. For each permutation $P$ there is one $\chi$, $\chi(P)$ say,
+% Source PDF 229
+\origpage{215}%
+equal to the average of all permutations similar to $P$. One of the $\chi$'s is $\chi(P_1) = 1$.
+
+The constants of the motion $\chi_1, \chi_2,\dots, \chi_m$ obtained in this way will each have a definite numerical value for every stationary state of the system, in the case when the Hamiltonian does not involve the time explicitly, and also in the general case can be used for classifying the states, there being one set of states for every permissible set of numerical values $\chi_1', \chi_2',\dots, \chi_m'$ for the $\chi$'s. Since the $\chi$'s are always constants of the motion, these sets of states will be \emph{exclusive}, i.e.\ transitions will never take place from a state in one set to a state in another.
+
+The permissible sets of values $\chi'$ that one can give to the $\chi$'s are limited by the fact that there exist algebraic relations between the $\chi$'s. The product of any two $\chi$'s, $\chi_p\chi_q$, is of course expressible as a linear function of the $P$'s, and since it commutes with every $P$ it must be expressible as a linear function of the $\chi$'s, thus
+\begin{equation}
+\chi_p\chi_q = a_1\chi_1+a_2\chi_2+\ldots+a_m\chi_m,
+\eqn{14}
+\end{equation}
+where the $a$'s are numbers. Any numerical values $\chi'$ that one gives to the $\chi$'s must be eigenvalues of the $\chi$'s and must satisfy these same algebraic equations. For every solution $\chi'$ of these equations there is one exclusive set of states. One solution is evidently $\chi_p' = 1$ for every $\chi_p$, giving the set of symmetrical states. A second obvious solution, giving the set of antisymmetrical states, is $\chi_p' = \pm1$, the $+$ or $-$ sign being taken according to whether the permutations in the class $p$ are even or odd. The other solutions may be worked out in any special case by ordinary algebraic methods, as the coefficients $a$ in \er{14} may be obtained directly by a consideration of the types of permutation to which the $\chi$'s concerned refer. Any solution is, apart from a certain factor, what is called in group theory a \emph{character} of the group of permutations. The $\chi$'s are all real dynamical variables, since each $P$ and its conjugate complex $P^{-1}$ are similar and will occur added together in the definition of any $\chi$, so that the $\chi'$'s must be all real numbers.
+
+The number of possible solutions of the equations \er{14} may easily be determined, since it must equal the number of different eigenvalues of an arbitrary function $B$ of the $\chi$'s. We can express $B$ as a linear function of the $\chi$'s with the help of equations \er{14}; thus
+\begin{equation}
+B = b_1\chi_1+b_2\chi_2+\ldots+b_m\chi_m.
+\eqn{15}
+\end{equation}
+% Source PDF 230
+\origpage{216}%
+Similarly, we can express each of the quantities $B^2$, $B^3$,\dots, $B^m$ as a linear function of the $\chi$'s. From the $m$ equations thus obtained, together with the equation $\chi(P_1) = 1$, we can eliminate the $m$ unknowns $\chi_1$, $\chi_2$,\dots, $\chi_m$, obtaining as result an algebraic equation of degree $m$ for $B$,
+\[
+B^m+c_1B^{m-1}+c_2B^{m-2}+\ldots+c_m = 0.
+\]
+The $m$ solutions of this equation give the $m$ possible eigenvalues for $B$, each of which will, according to \er{15}, be a linear function of $b_1$, $b_2$,\dots, $b_m$ whose coefficients are a permissible set of values $\chi_1'$, $\chi_2'$,\dots, $\chi_m'$. The sets of values $\chi'$ thus obtained must be all different, since if there were fewer than $m$ different permissible sets of values $\chi'$ for the $\chi$'s, there would exist a linear function of the $\chi$'s every one of whose eigenvalues vanishes, which would mean that the linear function itself vanishes and the $\chi$'s are not linearly independent. Thus the number of permissible sets of numerical values for the $\chi$'s is just equal to $m$, which is the number of classes of permutations or the number of partitions of $n$. This number is therefore the number of exclusive sets of states.
+
+All dynamical variables of physical importance and all observable quantities are symmetrical between the particles and thus commute with all the $P$'s. Thus the only functions of the $P$'s of physical importance are the $\chi$'s. The states corresponding to $\ket{\chi'}$ and to $f(P)\ket{\chi'}$, where $\ket{\chi'}$ is any eigenket of the $\chi$'s belonging to the eigenvalues $\chi'$ and $f(P)$ is any function of the $P$'s such that $f(P)\ket{\chi'} \neq 0$, are observationally indistinguishable and are thus physically equivalent. There is a definite number, $n(\chi')$ say, of independent kets which can be formed by multiplying $\ket{\chi'}$ by functions of the $P$'s, which number depends only on the $\chi'$'s. It is the number of rows and columns in a matrix representation of the $P$'s in which each $\chi$ is equal to $\chi'$. If $\ket{\chi'}$ corresponds to a stationary state, $n(\chi')$ will be its degree of degeneracy (so far as concerns degeneracy caused by the symmetry between the particles). This degeneracy cannot be removed by any perturbation that is symmetrical between the particles.
+
+\sect{57}{Determination of the energy-levels}
+Let us apply the perturbation method of \sr{43} and make a first-order calculation of the energy-levels in the case when the Hamiltonian does not involve the time explicitly. We suppose that for our unperturbed stationary states of the assembly each of the similar particles has its own individual state. With $n$ particles, we shall have $n$ of
+% Source PDF 231
+\origpage{217}%
+these states, corresponding to kets $\ket{\alpha^1}$, $\ket{\alpha^2}$,\dots, $\ket{\alpha^n}$ say, which we assume for the present to be all orthogonal. The ket for the assembly is then
+\begin{equation}
+\ket{X} = \ket{\alpha_1^1}\ket{\alpha_2^2}\dots\ket{\alpha_n^n},
+\eqn{16}
+\end{equation}
+like \er{1} with $\alpha^1$, $\alpha^2$,\dots\ instead of $a$, $b$,\dots. If we apply any permutation $P$ to it we get another ket
+\begin{equation}
+P\ket{X} = \ket{\alpha_r^1}\ket{\alpha_s^2}\dots\ket{\alpha_z^n}
+\eqn{17}
+\end{equation}
+say, $r$, $s$,\dots, $z$ being some permutation of the numbers $1$, $2$,\dots, $n$, corresponding to another stationary state of the assembly with the same energy. There are thus altogether $n!$ unperturbed states with this energy, if we assume there are no other causes of degeneracy. According to the method of \sr{43} when the unperturbed system is degenerate, we must consider those elements of the matrix representing the perturbing energy $V$ that refer to two states with the same energy, i.e.\ those of the type $\me{X}{P_aVP_b}{X}$. These will form a matrix with $n!$ rows and columns, whose eigenvalues are the first-order corrections in the energy-levels.
+
+We must now introduce another kind of permutation operator which can be applied to kets of the form \er{17}, namely a permutation which acts on the indices of the $\alpha$'s. We denote such a permutation operator by $P^\alpha$. The essential difference between the $P$'s and the $P^\alpha$'s may be seen in the following way. Let us consider a permutation in the general sense, say that consisting of the interchange of 2 and 3. This may be interpreted either as the interchange of the objects 2 and 3 or as the interchange of the objects in the places 2 and 3, these two operations producing in general quite different results. The first of these interpretations is the one that gives the operators $P$, the objects concerned being the similar particles. A permutation $P$ can be applied to an arbitrary ket for the assembly. A permutation with the second interpretation has a meaning, however, only when applied to a ket of the form \er{17}, for which each of the particles is in a `place' specified by an $\alpha$, or to a sum of kets of the form \er{17}. A permutation $P$ may be considered as an ordinary dynamical variable. A permutation $P^\alpha$ may be considered as a dynamical variable in a restricted sense, valid when one is dealing only with states obtainable by superposition of the various states \er{17}. This is the case for our present perturbation problem.
+
+We can form algebraic functions of the $P^\alpha$ which will be other operators applicable to kets of the form \er{17}. In particular we can
+% Source PDF 232
+\origpage{218}%
+form $\chi(P_c^\alpha)$, the average of all $P^\alpha$'s in a certain class $c$. This must equal $\chi(P_c)$, the average of the permutation operators $P$ in the same class, since the total set of all permutations in a given class must evidently be the same whether the permutations are applied to the particles or to the places the particles are in. Any $P$ commutes with any $P^\alpha$, i.e.\
+\begin{equation}
+P_aP_b^\alpha = P_b^\alpha P_a.
+\eqn{18}
+\end{equation}
+
+By labelling the $\alpha$'s by the same numbers $1, 2, 3,\dots, n$ which label the particles, we set up a one-one correspondence between the $\alpha$'s and the particles, so that given any permutation $P_a$ applying to the particles, we can give a meaning to the same permutation $P_a^\alpha$ applying to the $\alpha$'s. This meaning is such that, for the ket $\ket{X}$ given by \er{16},
+\begin{equation}
+P_a^\alpha P_a\ket{X} = \ket{X}.
+\eqn{19}
+\end{equation}
+Since the various kets $\ket{\alpha^1}$, $\ket{\alpha^2}$,\dots\ are orthogonal, $\ket{X}$ and $P\ket{X}$ are orthogonal unless $P = 1$. It follows that, for any coefficients $c_P$,
+\begin{equation}
+\sum_P c_P\me{X}{P^\alpha P_a}{X} = c_{P_a},
+\eqn{20}
+\end{equation}
+provided $\ket{X}$ is normalized, the summation being over all the $n!$ permutations $P$ or $P^\alpha$, with $P_a$ fixed. Now define $V_P$ by
+\begin{equation}
+V_P = \me{X}{VP}{X}.
+\eqn{21}
+\end{equation}
+We then have, for any two permutations $P_x$ and $P_y$,
+\begin{align*}
+\me{X}{P_xVP_y}{X} &= \me{X}{VP_xP_y}{X} = V_{P_xP_y}\\
+&= \sum_P V_P\me{X}{P^\alpha P_xP_y}{X}
+\end{align*}
+with the help of \er{20}. From \er{18} this gives
+\begin{equation}
+\me{X}{P_xVP_y}{X} = \sum_P V_P\me{X}{P_xP^\alpha P_y}{X}.
+\eqn{22}
+\end{equation}
+We may write this result as
+\begin{equation}
+V \approx \sum_P V_PP^\alpha,
+\eqn{23}
+\end{equation}
+where the sign $\approx$ means an equation in a restricted sense, the operators on the two sides being equal so long as they are used only with kets of the form $P\ket{X}$ and their conjugate imaginary bras.
+
+The formula \er{23} shows that the perturbing energy $V$ is equal, in the restricted sense, to a linear function of the permutation operators $P^\alpha$ with coefficients $V_P$ given by \er{21}. The restricted sense is adequate for the calculation of the first-order correction in the energy-levels, as this calculation involves only those matrix elements of $V$ given by
+% Source PDF 233
+\origpage{219}%
+\er{22}. The formula \er{23} is a very convenient one because the expression on its right-hand side is easily handled.
+
+As an example of an application of \er{23} we shall determine the average energy of all those states, arising from the unperturbed state \er{16}, that belong to one exclusive set. This requires us to calculate the average eigenvalue of $V$ for those states \er{17} for which the $\chi$'s have specified numerical values $\chi'$. Now the average eigenvalue of $P_a^\alpha$ for any of these states equals that of $P^\alpha P_a^\alpha(P^\alpha)^{-1}$ for arbitrary $P^\alpha$ and thus equals that of $n!^{-1}\sum\limits_{P^\alpha} P^\alpha P_a^\alpha(P^\alpha)^{-1}$, which is $\chi'(P_a^\alpha)$ or $\chi'(P_a)$. Hence the average eigenvalue of $V$ is $\sum\limits_P V_P\chi'(P)$. A similar method could be used for calculating the average eigenvalue of any function of $V$, it being necessary only to replace each $P^\alpha$ by $\chi'(P)$ to perform the averaging.
+
+The number of energy-levels in an exclusive set $\chi = \chi'$ that arise from a given state of the unperturbed system is equal to the number of eigenvalues of the right-hand side of \er{23} that are consistent with the equations $\chi = \chi'$. This number is the number $n(\chi')$ introduced at the end of the preceding section, and is thus just the degree of degeneracy of the states in this set.
+
+We have assumed that the individual kets $\ket{\alpha^1}$, $\ket{\alpha^2}$,\dots\ which determine the unperturbed state according to \er{16} are all orthogonal. The theory can easily be extended to the case when some of these kets are equal, any two that are not equal being still restricted to be orthogonal. We now have some permutations $P^\alpha$ such that $P^\alpha\ket{X} = \ket{X}$, namely those permutations which involve only interchanges of equal $\alpha$'s. Equation \er{20} will now hold if the summation is extended only over those $P$'s which make $P^\alpha\ket{X}$ different. With this change in the meaning of $\sum\limits_P$, all the previous equations still hold, including the result \er{23}. For the present $\ket{X}$ there will be restrictions on the possible numerical values of the $\chi$'s, e.g.\ they cannot have those values corresponding to $\ket{X}$ being antisymmetrical.
+
+\sect{58}{Application to electrons}
+Let us consider the case when the similar particles are electrons. This requires, according to Pauli's exclusion principle discussed in \sr{54}, that we take into account only the antisymmetrical states. It is now necessary to make explicit reference to the fact that electrons have spins, which show themselves through an angular momentum
+% Source PDF 234
+\origpage{220}%
+and a magnetic moment. The effect of the spin on the motion of an electron in an electromagnetic field is not very great. There are additional forces on the electron due to its magnetic moment, requiring additional terms in the Hamiltonian. The spin angular momentum does not have any direct action on the motion, but it comes into play when there are forces tending to rotate the magnetic moment, since the magnetic moment and angular momentum are constrained to be always in the same direction. In the absence of a strong magnetic field these effects are all small, of the same order of magnitude as the corrections required by relativistic mechanics, and there would be no point in taking them into account in a non-relativistic theory. The importance of the spin lies not in these small effects on the motion of the electron, but in the fact that it gives two internal states to the electron, corresponding to the two possible values of the spin component in any assigned direction, which causes a doubling in the number of independent states of an electron. This fact has far-reaching consequences when combined with Pauli's exclusion principle.
+
+In dealing with an assembly of electrons we have two kinds of dynamical variables. The first kind, which we may call the \emph{orbital variables}, consists of the coordinates $x$, $y$, $z$ of all the electrons and their conjugate momenta $p_x$, $p_y$, $p_z$. The second kind consists of the spin variables, the variables $\sigma_x$, $\sigma_y$, $\sigma_z$, as introduced in \sr{37}, for all the electrons. These two kinds of variables belong to different degrees of freedom. According to \S\S\,20 and~21, a ket fixing the state of the whole system may be of the form $\ket{A}\ket{B}$, where $\ket{A}$ is a ket referring to the orbital variables alone and $\ket{B}$ is a ket referring to the spin variables alone, and the general ket fixing a state of the whole system is a sum or integral of kets of this form. This way of looking at things enables us to introduce two kinds of permutation operators, the first kind, $P^x$ say, applying to the orbital variables only and operating only on the factor $\ket{A}$ and the second kind, $P^\sigma$ say, applying only to the spin variables and operating only on the factor $\ket{B}$. The $P^x$'s and $P^\sigma$'s can each be applied to any ket for the whole system, not merely to certain special kets, like the $P^\alpha$'s of the preceding section. The permutations $P$ that we have had up to the present apply to all the dynamical variables of the particles concerned, so for electrons they will apply to both the orbital and the spin variables. This means that each $P_a$ equals the product
+\begin{equation}
+P_a = P_a^xP_a^\sigma.
+\eqn{24}
+\end{equation}
+
+% Source PDF 235
+\origpage{221}%
+We can now see the need for taking the spin variables into account when applying Pauli's exclusion principle, even if we neglect the spin forces in the Hamiltonian. For any state occurring in nature each $P_a$ must have the value $\pm1$, according to whether it is an even or an odd permutation, so from \er{24}
+\begin{equation}
+P_a^xP_a^\sigma = \pm1.
+\eqn{25}
+\end{equation}
+
+The theory of the three preceding sections would become trivial if applied directly to electrons, for which each $P_a = \pm1$. We may, however, apply it to the $P^x$ permutations of electrons. The $P^\sigma$'s are constants of the motion if we neglect the terms in the Hamiltonian that arise from the spin forces, since this neglect results in the Hamiltonian not involving the spin dynamical variables $\bvec{\sigma}$ at all. The $P^x$'s must then also be constants of the motion. We can now introduce new $\chi$'s, equal to the average of all of the $P^x$'s in each class, and assert that for any permissible set of numerical values $\chi'$ for these $\chi$'s there will be one exclusive set of states. Thus there exist exclusive sets of states for systems containing many electrons even when we restrict ourselves to a consideration of only those states that satisfy Pauli's principle. The exclusiveness of the sets of states is now, of course, only approximate, since the $\chi$'s are constants only so long as we neglect the spin forces. There will actually be a small probability for a transition from a state in one set to a state in another.
+
+Equation \er{25} gives us a simple connexion between the $P^x$'s and $P^\sigma$'s, which means that instead of studying the dynamical variables $P^x$ we can get all the results we want, e.g.\ the characters $\chi'$, by studying the dynamical variables $P^\sigma$. The $P^\sigma$'s are much easier to study on account of there being only two independent states of spin for each electron. This fact results in there being fewer characters $\chi'$ for the group of permutations of the $\sigma$-variables than for the group of general permutations, since it prevents a ket in the spin variables from being antisymmetrical in more than two of them.
+
+The study of the $P^\sigma$'s is made specially easy by the fact that we can express them as algebraic functions of the dynamical variables $\bvec{\sigma}$. Consider the quantity
+\[
+O_{12} = \half\{1+\sigma_{x1}\sigma_{x2}+\sigma_{y1}\sigma_{y2}+\sigma_{z1}\sigma_{z2}\} = \half\{1+(\bvec{\sigma}_1,\bvec{\sigma}_2)\}.
+\]
+With the help of equations \er[VI]{50} and \er[VI]{51} of \sr{37} we find readily that
+\begin{equation}
+(\bvec{\sigma}_1,\bvec{\sigma}_2)^2 = (\sigma_{x1}\sigma_{x2}+\sigma_{y1}\sigma_{y2}+\sigma_{z1}\sigma_{z2})^2 = 3-2(\bvec{\sigma}_1,\bvec{\sigma}_2),
+\eqn{26}
+\end{equation}
+and hence that
+\begin{equation}
+O_{12}^2 = \tfrac14\{1+2(\bvec{\sigma}_1,\bvec{\sigma}_2)+(\bvec{\sigma}_1,\bvec{\sigma}_2)^2\} = 1.
+\eqn{27}
+\end{equation}
+% Source PDF 236
+\origpage{222}%
+Again, we find
+\begin{align*}
+O_{12}\sigma_{x1} &= \half\{\sigma_{x1}+\sigma_{x2}-i\sigma_{z1}\sigma_{y2}+i\sigma_{y1}\sigma_{z2}\},\\
+\sigma_{x2}O_{12} &= \half\{\sigma_{x2}+\sigma_{x1}+i\sigma_{y1}\sigma_{z2}-i\sigma_{z1}\sigma_{y2}\}
+\end{align*}
+and hence
+\[
+O_{12}\sigma_{x1} = \sigma_{x2}O_{12}.
+\]
+Similar relations hold for $\sigma_{y1}$ and $\sigma_{z1}$ so that we have
+\[
+O_{12}\bvec{\sigma}_1 = \bvec{\sigma}_2O_{12}
+\]
+or
+\[
+O_{12}\bvec{\sigma}_1O_{12}^{-1} = \bvec{\sigma}_2.
+\]
+From this we can obtain with the help of \er{27}
+\[
+O_{12}\bvec{\sigma}_2O_{12}^{-1} = \bvec{\sigma}_1.
+\]
+These commutation relations for $O_{12}$ with $\bvec{\sigma}_1$ and $\bvec{\sigma}_2$ are precisely the same as those for $P_{12}^\sigma$, the permutation consisting of the interchange of the spin variables of electrons 1 and 2. Thus we can put
+\[
+O_{12} = cP_{12}^\sigma,
+\]
+where $c$ is a number. Equation \er{27} shows that $c = \pm1$. To determine which of these values for $c$ is the correct one, we observe that the eigenvalues of $P_{12}^\sigma$ are $1$, $1$, $1$, $-1$, corresponding to the fact that there exist three independent symmetrical and one antisymmetrical state in the spin variables of two electrons, namely, with the notation of \sr{37}, the states represented by the three symmetrical functions $f_\alpha(\sigma_{z1}')f_\alpha(\sigma_{z2}')$, $f_\beta(\sigma_{z1}')f_\beta(\sigma_{z2}')$, $f_\alpha(\sigma_{z1}')f_\beta(\sigma_{z2}')+f_\beta(\sigma_{z1}')f_\alpha(\sigma_{z2}')$, and the one antisymmetrical function $f_\alpha(\sigma_{z1}')f_\beta(\sigma_{z2}')-f_\beta(\sigma_{z1}')f_\alpha(\sigma_{z2}')$. Thus the mean of the eigenvalues of $P_{12}^\sigma$ is $\half$. Now the mean of the eigenvalues of $(\bvec{\sigma}_1,\bvec{\sigma}_2)$ is evidently zero and hence the mean of the eigenvalues of $O_{12}$ is $\half$. Thus we must have $c = +1$, and so we can put
+\begin{equation}
+P_{12}^\sigma = \half\{1+(\bvec{\sigma}_1,\bvec{\sigma}_2)\}.
+\eqn{28}
+\end{equation}
+
+In this way any permutation $P^\sigma$ consisting simply of an interchange can be expressed as an algebraic function of the $\bvec{\sigma}$'s. Any other permutation $P^\sigma$ can be expressed as a product of interchanges and can therefore also be expressed as a function of the $\bvec{\sigma}$'s. With the help of \er{25} we can now express the $P^x$'s as algebraic functions of the $\bvec{\sigma}$'s and eliminate the $P^\sigma$'s from the discussion. We have, since the $-$ sign must be taken in \er{25} when the permutations are interchanges and since the square of an interchange is unity,
+\begin{equation}
+P_{12}^x = -\half\{1+(\bvec{\sigma}_1,\bvec{\sigma}_2)\}.
+\eqn{29}
+\end{equation}
+
+The formula \er{29} may conveniently be used for the evaluation of
+% Source PDF 237
+\origpage{223}%
+the characters $\chi'$ which define the exclusive sets of states. We have, for example, for the permutations consisting of interchanges,
+\[
+\chi_{12} = \chi(P_{12}^x) = -\frac12\left\{1+\frac{2}{n(n-1)}\sum_{r<t}(\bvec{\sigma}_r,\bvec{\sigma}_t)\right\}.
+\]
+If we introduce the dynamical variable $s$ to describe the magnitude of the total spin angular momentum, $\half\sum\limits_r\bvec{\sigma}_r$ in units of $\hbar$, through the formula
+\[
+s(s+1) = \Bigl(\half\sum_r\bvec{\sigma}_r, \half\sum_t\bvec{\sigma}_t\Bigr),
+\]
+in agreement with \er[VI]{39} of \sr{36}, we have
+\begin{align*}
+2\sum_{r<t}(\bvec{\sigma}_r,\bvec{\sigma}_t) &= \Bigl(\sum_r\bvec{\sigma}_r, \sum_t\bvec{\sigma}_t\Bigr)-\sum_r(\bvec{\sigma}_r,\bvec{\sigma}_r)\\
+&= 4s(s+1)-3n.
+\end{align*}
+Hence
+\begin{equation}
+\chi_{12} = -\frac12\left\{1+\frac{4s(s+1)-3n}{n(n-1)}\right\} = -\frac{n(n-4)+4s(s+1)}{2n(n-1)}.
+\eqn{30}
+\end{equation}
+
+Thus $\chi_{12}$ is expressible as a function of the dynamical variable $s$ and of $n$ the number of electrons. Any of the other $\chi$'s could be evaluated on similar lines and would have to be a function of $s$ and $n$ only, since there are no other symmetrical functions of all the $\bvec{\sigma}$ dynamical variables which could be involved. There is therefore one set of numerical values $\chi'$ for the $\chi$'s, and thus one exclusive set of states, for each eigenvalue $s'$ of $s$. The eigenvalues of $s$ are
+\[
+\half n,\quad \half n-1,\quad \half n-2,\quad \dots,
+\]
+the series terminating with $0$ or $\half$.
+
+We see in this way that each of the stationary states of a system with several electrons is an eigenstate of $s$, the magnitude in units of $\hbar$ of the total spin angular momentum $\half\sum\limits_r\bvec{\sigma}_r$, belonging to a definite eigenvalue $s'$. For any given $s'$ there will be $2s'+1$ possible values for a component of the total spin vector in any direction and these will correspond to $2s'+1$ independent stationary states with the same energy. When we do not neglect the forces due to the spin magnetic moments these $2s'+1$ states will in general be split up into $2s'+1$ states with slightly different energies, and will thus form a multiplet of multiplicity $2s'+1$. Transitions in which $s'$ changes, i.e.\ transitions from one multiplicity to another, cannot occur when the spin forces are neglected and will have only a small probability of occurrence when the spin forces are not neglected.
+
+% Source PDF 238
+\origpage{224}%
+We can determine the energy-levels of a system with several electrons to the first approximation by applying the theory of the preceding section with the kets $\ket{\alpha^r}$ referring only to the orbital variables and using formula \er{23}. If we consider only the Coulomb forces between the electrons, then the interaction energy $V$ will consist of a sum of parts each referring to only two electrons, which will result in all the matrix elements $V_P$ vanishing except those for which $P^x$ is the identical permutation or is simply an interchange of two electrons. Thus \er{23} will reduce to
+\begin{equation}
+V \approx V_1+\sum_{r<s}V_{rs}P_{rs}^\alpha,
+\eqn{31}
+\end{equation}
+$V_{rs}$ being the matrix element referring to the interchange of electrons $r$ and $s$. Since the $P^\alpha$'s have the same properties as the $P^x$'s, any function of the $P^\alpha$'s will have the same eigenvalues as the corresponding function of the $P^x$'s, so that the right-hand side of \er{31} will have the same eigenvalues as
+\[
+V_1+\sum_{r<s}V_{rs}P_{rs}^x,
+\]
+or
+\begin{equation}
+V_1-\half\sum_{r<s}V_{rs}\{1+(\bvec{\sigma}_r,\bvec{\sigma}_s)\}
+\eqn{32}
+\end{equation}
+from \er{29}. The eigenvalues of \er{32} will give the first-order corrections in the energy-levels. The form of \er{32} shows that a model which assumes a coupling energy between the spins of the various electrons, of magnitude $-\half V_{rs}(\bvec{\sigma}_r,\bvec{\sigma}_s)$ for the electrons in the $r$ and $s$ orbital states, would meet with a fair amount of success. This coupling energy is much greater than that of the spin magnetic moments. Such models of the atom were in use before the justification by quantum mechanics was obtained.
+
+We may have two of the orbital states of the unperturbed system the same, i.e.\ the kets $\ket{\alpha^r}$ in the orbital variables for two electrons may be the same. Suppose $\ket{\alpha^1}$ and $\ket{\alpha^2}$ are the same. Then we must take only those eigenvalues of \er{31} that are consistent with $P_{12}^\alpha = 1$, or those eigenvalues of \er{32} that are consistent with $P_{12}^x = 1$ or $P_{12}^\sigma = -1$. From \er{28} this condition gives $(\bvec{\sigma}_1,\bvec{\sigma}_2) = -3$, so that $(\bvec{\sigma}_1+\bvec{\sigma}_2)^2 = 0$. Thus the resultant of the two spins $\bvec{\sigma}_1$ and $\bvec{\sigma}_2$ is zero, which may be interpreted as the spins $\bvec{\sigma}_1$ and $\bvec{\sigma}_2$ being antiparallel. Thus we may say that two electrons in the same orbital state have their spins antiparallel. More than two electrons cannot be in the same orbital state.

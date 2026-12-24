@@ -1,0 +1,1051 @@
+% Source PDF 239
+\chapter{Theory of Radiation}
+\origpage{225}%
+\sect{59}{An assembly of bosons}
+\lead{We} consider a dynamical system composed of $u'$ similar particles.
+We set up a representation for one of the particles with discrete basic
+kets $\ket{\alpha^{(1)}},\ket{\alpha^{(2)}},\ket{\alpha^{(3)}},\dots$. Then, as explained in \sr{54}, we get a symmetrical
+representation of the assembly of $u'$ particles by taking as
+basic kets the products
+\begin{equation}
+\ket{\alpha_1^a}\ket{\alpha_2^b}\ket{\alpha_3^c}\dots\ket{\alpha_{u'}^g}=\ket{\alpha_1^a\alpha_2^b\alpha_3^c\dots\alpha_{u'}^g}
+\eqn{1}
+\end{equation}
+in which there is one factor for each particle, the suffixes $1,2,3,\dots,u'$
+of the $\alpha$'s being the labels of the particles and the indices $a,b,c,\dots,g$
+denoting indices ${}^{(1)},{}^{(2)},{}^{(3)},\dots$ in the basic kets for one particle. If the
+particles are bosons, so that only symmetrical states occur in nature,
+then we need to work with only the symmetrical kets that can be
+constructed from the kets \er{1}. The states corresponding to these
+symmetrical kets will form a complete set of states for the assembly
+of bosons. We can build up a theory of them as follows.
+
+We introduce the linear operator $S$ defined by
+\begin{equation}
+S=u'!^{\,-\half}\sum P,
+\eqn{2}
+\end{equation}
+the sum being taken over all the $u'!$ permutations of the $u'$ particles.
+Then $S$ applied to any ket for the assembly gives a symmetrical ket.
+We may therefore call $S$ the \emph{symmetrizing operator}. From \er[IX]{8} of \sr{55}
+it is real. Applied to the ket \er{1} it gives
+\begin{equation}
+u'!^{\,-\half}\sum P\ket{\alpha_1^a\alpha_2^b\alpha_3^c\dots\alpha_{u'}^g}=S\ket{\alpha^a\alpha^b\alpha^c\dots\alpha^g},
+\eqn{3}
+\end{equation}
+the labels of the particles being omitted on the right-hand side as
+they are no longer relevant. The ket \er{3} corresponds to a state for
+the assembly of $u'$ bosons with a definite distribution of the bosons
+among the various boson states, without any particular boson being
+assigned to any particular state. The distribution of bosons is specified
+if we specify how many bosons are in each boson state. Let
+$n_1',n_2',n_3',\dots$ be the numbers of bosons in the states $\alpha^{(1)},\alpha^{(2)},\alpha^{(3)},\dots$
+respectively with this distribution. The $n'$'s are defined algebraically
+by the equation
+\begin{equation}
+\alpha^a+\alpha^b+\alpha^c+\dots+\alpha^g=n_1'\alpha^{(1)}+n_2'\alpha^{(2)}+n_3'\alpha^{(3)}+\dots.
+\eqn{4}
+\end{equation}
+The sum of the $n'$'s is of course $u'$. The number of $n'$'s is equal to
+the number of basic kets $\ket{\alpha^{(r)}}$, which in most applications of the
+% Source PDF 240
+\origpage{226}%
+theory is very much greater than $u'$, so most of the $n'$'s will be zero.
+If $\alpha^a,\alpha^b,\alpha^c,\dots,\alpha^g$ are all different, i.e.\ if the $n'$'s are all $0$ or $1$, the
+ket \er{3} is normalized, since in this case the terms on the left-hand
+side of \er{3} are all orthogonal to one another and each contributes
+$u'!^{\,-1}$ to the squared length of the ket. However, if $\alpha^a,\alpha^b,\alpha^c,\dots,\alpha^g$
+are not all different, those terms on the left-hand side of \er{3} will
+be equal which arise from permutations $P$ which merely interchange
+bosons in the same state. The number of equal terms will be
+$n_1'!\,n_2'!\,n_3'!\dots$, so the squared length of the ket \er{3} will be
+\begin{equation}
+\me{\alpha^a\alpha^b\alpha^c\dots\alpha^g}{S^2}{\alpha^a\alpha^b\alpha^c\dots\alpha^g}=n_1'!\,n_2'!\,n_3'!\dots.
+\eqn{5}
+\end{equation}
+
+For dealing with a general state of the assembly we can introduce
+the numbers $n_1,n_2,n_3,\dots$ of bosons in the states $\alpha^{(1)},\alpha^{(2)},\alpha^{(3)},\dots$
+respectively and treat the $n$'s as dynamical variables or as observables.
+They have the eigenvalues $0,1,2,\dots,u'$. The ket \er{3} is a
+simultaneous eigenket of all the $n$'s, belonging to the eigenvalues
+$n_1',n_2',n_3',\dots$. The various kets \er{3} form a complete set for the
+dynamical system consisting of $u'$ bosons, so the $n$'s all commute
+(see the converse to the theorem of \sr{13}). Further, there is only one
+independent ket \er{3} belonging to any set of eigenvalues $n_1',n_2',n_3',\dots$.
+Hence the $n$'s form a complete set of commuting observables. If we
+normalize the kets \er{3} and then label the resulting kets by the
+eigenvalues of the $n$'s to which they belong, i.e.\ if we put
+\begin{equation}
+(n_1'!\,n_2'!\,n_3'!\dots)^{-\half}S\ket{\alpha^a\alpha^b\alpha^c\dots\alpha^g}=\ket{n_1'n_2'n_3'\dots},
+\eqn{6}
+\end{equation}
+we get a set of kets $\ket{n_1'n_2'n_3'\dots}$, with the $n'$'s taking on all non-negative
+integral values adding up to $u'$, which kets will form the basic kets
+of a representation with the $n$'s diagonal.
+
+The $n$'s can be expressed as functions of the observables $\alpha_1,\alpha_2,\alpha_3,\dots,\alpha_{u'}$
+which define the basic kets of the individual bosons by
+means of the equations
+\begin{equation}
+n_a=\sum_r\delta_{\alpha_r\alpha_r^a},
+\eqn{7}
+\end{equation}
+or the equations
+\begin{equation}
+\sum_a n_af(\alpha^a)=\sum_r f(\alpha_r)
+\eqn{8}
+\end{equation}
+holding for any function $f$.
+
+Let us now suppose that the number of bosons in the assembly is
+not given, but is variable. This number is then a dynamical variable
+or observable $u$, with eigenvalues $0,1,2,\dots$, and the ket \er{3} is an
+eigenket of $u$ belonging to the eigenvalue $u'$. To get a complete
+set of kets for our dynamical system we must now take all the
+% Source PDF 241
+\origpage{227}%
+symmetrical kets \er{3} for all values of $u'$. We may arrange them in
+order thus
+\begin{equation}
+\ket{},\quad\ket{\alpha^a},\quad S\ket{\alpha^a\alpha^b},\quad S\ket{\alpha^a\alpha^b\alpha^c},\quad\dots,
+\eqn{9}
+\end{equation}
+where first is written the ket, with no label, corresponding to the
+state with no bosons present, then come the kets corresponding to
+states with one boson present, then those corresponding to states
+with two bosons, and so on. A general state corresponds to a ket
+which is a sum of the various kets \er{9}. The kets \er{9} are all orthogonal
+to one another, two kets referring to the same number of bosons being
+orthogonal as before, and two referring to different numbers of bosons
+being orthogonal since they are eigenkets of $u$ belonging to different
+eigenvalues. By normalizing all the kets \er{9}, we get a set of kets like
+\er{6} with no restriction on the $n'$'s (i.e.\ each $n'$ taking on all non-negative
+integral values) and these kets form the basic kets of a
+representation with the $n$'s diagonal for the dynamical system consisting
+of a variable number of bosons.
+
+If there is no interaction between the bosons and if the basic kets
+$\ket{\alpha^{(1)}},\ket{\alpha^{(2)}},\dots$ correspond to stationary states of a boson, the kets \er{9}
+will correspond to stationary states for the assembly of bosons. The
+number $u$ of bosons is now constant in time, but it need not be a
+specified number, i.e.\ the general state is a superposition of states
+with various values for $u$. If the energy of one boson is $H(\alpha)$, the
+energy of the assembly will be
+\begin{equation}
+\sum_r H(\alpha_r)=\sum_a n_aH^a
+\eqn{10}
+\end{equation}
+from \er{8}, $H^a$ being short for the number $H(\alpha^a)$. This gives the
+Hamiltonian for the assembly as a function of the dynamical
+variables $n$.
+
+\shorthead{Connexion between bosons and oscillators}
+\sect{60}{The connexion between bosons and oscillators}
+In \sr{34} we studied the harmonic oscillator, a dynamical system of
+one degree of freedom describable in terms of a canonical $q$ and $p$,
+such that the Hamiltonian is a sum of squares of $q$ and $p$, with
+numerical coefficients. We define a general oscillator mathematically
+as a system of one degree of freedom describable in terms of a
+canonical $q$ and $p$, such that the Hamiltonian is a power series in $q$
+and $p$, and remains so if the system is perturbed in any way. We
+shall now study a dynamical system composed of several of these
+oscillators. We can describe each oscillator in terms of, instead of
+$q$ and $p$, a complex dynamical variable $\eta$, like the $\eta$ of \sr{34}, and its
+% Source PDF 242
+\origpage{228}%
+conjugate complex $\cc{\eta}$, satisfying the commutation relation \er[VI]{7} of
+\sr{34}. We attach labels $1,2,3,\dots$ to the different oscillators, so that
+the whole set of oscillators is describable in terms of the dynamical
+variables $\eta_1,\eta_2,\eta_3,\dots$, $\cc{\eta}_1,\cc{\eta}_2,\cc{\eta}_3,\dots$ satisfying the commutation
+relations
+\begin{equation}
+\begin{braced}
+\eta_a\eta_b-\eta_b\eta_a=0,\\
+\cc{\eta}_a\cc{\eta}_b-\cc{\eta}_b\cc{\eta}_a=0,\\
+\cc{\eta}_a\eta_b-\eta_b\cc{\eta}_a=\delta_{ab}.
+\end{braced}
+\eqn{11}
+\end{equation}
+
+Put
+\begin{equation}
+\eta_a\cc{\eta}_a=n_a,
+\eqn{12}
+\end{equation}
+so that
+\begin{equation}
+\cc{\eta}_a\eta_a=n_a+1.
+\eqn{13}
+\end{equation}
+The $n$'s are observables which commute with one another and the
+work of \sr{34} shows that each of them has as eigenvalues all non-negative
+integers. For the $a$th oscillator there is a standard ket for
+the Fock representation, $\ket{0_a}$ say, which is a normalized eigenket of $n_a$
+belonging to the eigenvalue zero. By multiplying all these standard
+kets together we get a standard ket for the Fock representation for
+the set of oscillators,
+\begin{equation}
+\ket{0_1}\ket{0_2}\ket{0_3}\dots,
+\eqn{14}
+\end{equation}
+which is a simultaneous eigenket of all the $n$'s belonging to the
+eigenvalues zero. We shall denote it simply by $\ket{0}$. From \er[VI]{13} of \sr{34}
+\begin{equation}
+\cc{\eta}_a\ket{0}=0
+\eqn{15}
+\end{equation}
+for any $a$. The work of \sr{34} also shows that, if $n_1',n_2',n_3',\dots$ are any
+non-negative integers,
+\begin{equation}
+\eta_1^{n_1'}\eta_2^{n_2'}\eta_3^{n_3'}\dots\ket{0}
+\eqn{16}
+\end{equation}
+is a simultaneous eigenket of all the $n$'s belonging to the eigenvalues
+$n_1',n_2',n_3',\dots$ respectively. The various kets \er{16} obtained by taking
+different $n'$'s form a complete set of kets all orthogonal to one another
+and the square of the length of one of them is, from \er[VI]{16} of \sr{34},
+$n_1'!\,n_2'!\,n_3'!\dots$. From this we see, bearing in mind the result \er{5}, that
+the kets \er{16} have just the same properties as the kets \er{9}, so that
+we can equate each ket \er{16} to the ket \er{9} referring to the same $n'$
+values without getting any inconsistency. This involves putting
+\begin{equation}
+S\ket{\alpha^a\alpha^b\alpha^c\dots\alpha^g}=\eta_a\eta_b\eta_c\dots\eta_g\ket{0}.
+\eqn{17}
+\end{equation}
+The standard ket $\ket{0}$ becomes equal to the first of the kets \er{9}, corresponding
+to no bosons present.
+
+The effect of equation \er{17} is to identify the states of an assembly
+of bosons with the states of a set of oscillators. This means that \emph{the
+% Source PDF 243
+\origpage{229}%
+dynamical system consisting of an assembly of similar bosons is equivalent
+to the dynamical system consisting of a set of oscillators---the two
+systems are just the same system looked at from two different points of
+view.} There is one oscillator associated with each independent boson
+state. We have here one of the most fundamental results of quantum
+mechanics, which enables a unification of the wave and corpuscular
+theories of light to be effected.
+
+Our work in the preceding section was built up on a discrete set
+of basic kets $\ket{\alpha^a}$ for a boson. We could pass to a different discrete
+set of basic kets, $\ket{\beta^A}$ say, and build up a similar theory on them.
+The basic kets for the assembly would then be, instead of \er{9},
+\begin{equation}
+\ket{},\quad\ket{\beta^A},\quad S\ket{\beta^A\beta^B},\quad S\ket{\beta^A\beta^B\beta^C},\quad\dots.
+\eqn{18}
+\end{equation}
+The first of the kets \er{18}, referring to no bosons present, is the same
+as the first of the kets \er{9}. Those kets \er{18} referring to one boson
+present are linear functions of those kets \er{9} referring to one boson
+present, namely
+\begin{equation}
+\ket{\beta^A}=\sum_a\ket{\alpha^a}\braket{\alpha^a}{\beta^A},
+\eqn{19}
+\end{equation}
+and generally those kets \er{18} referring to $u'$ bosons present are linear
+functions of those kets \er{9} referring to $u'$ bosons present. Associated
+with the new basic states $\ket{\beta^A}$ for a boson there will be a new set
+of oscillator variables $\eta_A$, and corresponding to \er{17} we shall have
+\begin{equation}
+S\ket{\beta^A\beta^B\beta^C\dots}=\eta_A\eta_B\eta_C\dots\ket{0}.
+\eqn{20}
+\end{equation}
+Thus a ket $\eta_A\eta_B\dots\ket{0}$ with $u'$ factors $\eta_A,\eta_B,\dots$ must be a linear function
+of kets $\eta_a\eta_b\dots\ket{0}$ with $u'$ factors $\eta_a,\eta_b,\dots$. It follows that each
+linear operator $\eta_A$ must be a linear function of the $\eta_a$'s. Equation
+\er{19} gives
+\[
+\eta_A\ket{0}=\sum_a\eta_a\ket{0}\braket{\alpha^a}{\beta^A}
+\]
+and hence
+\begin{equation}
+\eta_A=\sum_a\eta_a\braket{\alpha^a}{\beta^A}.
+\eqn{21}
+\end{equation}
+Thus \emph{the $\eta$'s transform according to the same law as the basic kets for
+a boson.} The transformed $\eta$'s satisfy, with their conjugate complexes,
+the same commutation relations \er{11} as the original ones. The transformed
+$\eta$'s are on just the same footing as the original ones and hence,
+when we look upon our dynamical system as a set of oscillators, the
+different degrees of freedom have no invariant significance.
+
+The $\cc{\eta}$'s transform according to the same law as the basic bras for
+a boson, and thus the same law as the numbers $\braket{\alpha^a}{x}$ forming the
+representative of a state $x$. This similarity people often describe by
+% Source PDF 244
+\origpage{230}%
+saying that the $\cc{\eta}_a$'s are given by a process of \emph{second quantization}
+applied to $\braket{\alpha^a}{x}$, meaning thereby that, after one has set up a
+quantum theory for a single particle and so introduced the numbers
+$\braket{\alpha^a}{x}$ representing a state of the particle, one can make these numbers
+into linear operators satisfying with their conjugate complexes
+the correct commutation relations, like \er{11}, and one then has the
+appropriate mathematical basis for dealing with an assembly of the
+particles, provided they are bosons. There is a corresponding procedure
+for fermions, which will be given in \sr{65}.
+
+Since an assembly of bosons is the same as a set of oscillators, it
+must be possible to express any symmetrical function of the boson
+variables in terms of the oscillator variables $\eta$ and $\cc{\eta}$. An example
+of this is provided by equation \er{10} with $\eta_a\cc{\eta}_a$ substituted for $n_a$.
+Let us see how it goes in general. Take first the case of a function
+of the boson variables of the form
+\begin{equation}
+U_T=\sum_r U_r,
+\eqn{22}
+\end{equation}
+where each $U_r$ is a function only of the dynamical variables of the
+$r$th boson, so that it has a representative $\me{\alpha_r^a}{U_r}{\alpha_r^b}$ referring to the
+basic kets $\ket{\alpha_r^a}$ of the $r$th boson. In order that $U_T$ may be symmetrical,
+this representative must be the same for all $r$, so that it can depend
+only on the two eigenvalues labelled by $a$ and $b$. We may therefore
+write it
+\begin{equation}
+\me{\alpha_r^a}{U_r}{\alpha_r^b}=\me{\alpha^a}{U}{\alpha^b}=\me{a}{U}{b}
+\eqn{23}
+\end{equation}
+for brevity. We have
+\begin{equation}
+U_r\ket{\alpha_1^{x_1}\alpha_2^{x_2}\dots}=\sum_a\ket{\alpha_1^{x_1}\alpha_2^{x_2}\mathinner{\ldotp\ldotp}\alpha_r^a\mathinner{\ldotp\ldotp}}\me{a}{U}{x_r}.
+\eqn{24}
+\end{equation}
+Summing this equation for all values of $r$ and applying the symmetrizing
+operator $S$ to both sides, we get
+\begin{equation}
+SU_T\ket{\alpha_1^{x_1}\alpha_2^{x_2}\dots}=\sum_r\sum_a S\ket{\alpha_1^{x_1}\alpha_2^{x_2}\mathinner{\ldotp\ldotp}\alpha_r^a\mathinner{\ldotp\ldotp}}\me{a}{U}{x_r}.
+\eqn{25}
+\end{equation}
+Since $U_T$ is symmetrical we can replace $SU_T$ by $U_TS$ and can then
+substitute for the symmetrical kets in \er{25} their values given by \er{17}.
+We get in this way
+\begin{align}
+U_T\eta_{x_1}\eta_{x_2}\dots\ket{0}&=\sum_a\sum_r\eta_a\eta_{x_r}^{-1}\eta_{x_1}\eta_{x_2}\dots\ket{0}\me{a}{U}{x_r}\notag\\
+&=\sum_{ab}\eta_a\sum_r\eta_{x_r}^{-1}\eta_{x_1}\eta_{x_2}\dots\ket{0}\delta_{bx_r}\me{a}{U}{b},
+\eqn{26}
+\end{align}
+$\eta_{x_r}^{-1}$ meaning that the factor $\eta_{x_r}$ must be cancelled out. Now from
+\er{15} and the commutation relations \er{11}
+\begin{equation}
+\cc{\eta}_b\eta_{x_1}\eta_{x_2}\dots\ket{0}=\sum_r\eta_{x_r}^{-1}\eta_{x_1}\eta_{x_2}\dots\ket{0}\delta_{bx_r}
+\eqn{27}
+\end{equation}
+% Source PDF 245
+\origpage{231}%
+(note that $\cc{\eta}_b$ is like the operator of partial differentiation $\partial/\partial\eta_b$), so
+\er{26} becomes
+\begin{equation}
+U_T\eta_{x_1}\eta_{x_2}\dots\ket{0}=\sum_{ab}\eta_a\cc{\eta}_b\eta_{x_1}\eta_{x_2}\dots\ket{0}\me{a}{U}{b}.
+\eqn{28}
+\end{equation}
+The kets $\eta_{x_1}\eta_{x_2}\dots\ket{0}$ form a complete set, and hence we can infer from
+\er{28} the operator equation
+\begin{equation}
+U_T=\sum_{ab}\eta_a\me{a}{U}{b}\cc{\eta}_b.
+\eqn{29}
+\end{equation}
+This gives us $U_T$ in terms of the $\eta$ and $\cc{\eta}$ variables and the matrix
+elements $\me{a}{U}{b}$.
+
+Now let us take a symmetrical function of the boson variables
+consisting of a sum of terms each referring to two bosons,
+\begin{equation}
+V_T=\sum_{r,s\ne r}V_{rs}.
+\eqn{30}
+\end{equation}
+We do not need to assume $V_{rs}=V_{sr}$. Corresponding to \er{23}, $V_{rs}$ has
+matrix elements
+\begin{equation}
+\me{\alpha_r^a\alpha_s^b}{V_{rs}}{\alpha_r^c\alpha_s^d}=\me{ab}{V}{cd}
+\eqn{31}
+\end{equation}
+for brevity. Proceeding as before we get, corresponding to \er{25},
+\begin{equation}
+SV_T\ket{\alpha_1^{x_1}\alpha_2^{x_2}\dots}=\sum_{r,s\ne r}\sum_{ab}S\ket{\alpha_1^{x_1}\alpha_2^{x_2}\mathinner{\ldotp\ldotp}\alpha_r^a\mathinner{\ldotp\ldotp}\alpha_s^b\mathinner{\ldotp\ldotp}}\me{ab}{V}{x_rx_s}
+\eqn{32}
+\end{equation}
+and corresponding to \er{26}
+\begin{equation}
+V_T\eta_{x_1}\eta_{x_2}\dots\ket{0}=\sum_{abcd}\eta_a\eta_b\sum_{r,s\ne r}\eta_{x_r}^{-1}\eta_{x_s}^{-1}\eta_{x_1}\eta_{x_2}\dots\ket{0}\delta_{cx_r}\delta_{dx_s}\me{ab}{V}{cd}.
+\eqn{33}
+\end{equation}
+We can deduce as an extension of \er{27}
+\begin{equation}
+\cc{\eta}_c\cc{\eta}_d\eta_{x_1}\eta_{x_2}\dots\ket{0}=\sum_{r,s\ne r}\eta_{x_r}^{-1}\eta_{x_s}^{-1}\eta_{x_1}\eta_{x_2}\dots\ket{0}\delta_{cx_r}\delta_{dx_s},
+\eqn{34}
+\end{equation}
+so that \er{33} becomes
+\[
+V_T\eta_{x_1}\eta_{x_2}\dots\ket{0}=\sum_{abcd}\eta_a\eta_b\cc{\eta}_c\cc{\eta}_d\eta_{x_1}\eta_{x_2}\dots\ket{0}\me{ab}{V}{cd},
+\]
+giving us the operator equation
+\begin{equation}
+V_T=\sum_{abcd}\eta_a\eta_b\me{ab}{V}{cd}\cc{\eta}_c\cc{\eta}_d.
+\eqn{35}
+\end{equation}
+The method can readily be extended to give any symmetrical function
+of the boson variables in terms of the $\eta$'s and $\cc{\eta}$'s.
+
+The foregoing theory can easily be generalized to apply to an
+assembly of bosons in interaction with some other dynamical system,
+which we shall call for definiteness the atom. We must introduce a
+set of basic kets, $\ket{\zeta'}$ say, for the atom alone. We can then get a set
+of basic kets for the whole system of atom and bosons together by
+multiplying each of the kets $\ket{\zeta'}$ into each of the kets \er{9}. We may
+write these kets
+\begin{equation}
+\ket{\zeta'},\quad\ket{\zeta'\alpha^a},\quad S\ket{\zeta'\alpha^a\alpha^b},\quad S\ket{\zeta'\alpha^a\alpha^b\alpha^c},\quad\dots.
+\eqn{36}
+\end{equation}
+% Source PDF 246
+\origpage{232}%
+We may look upon the system as composed of the atom in interaction
+with a set of oscillators, so that it can be described in terms of the
+atom variables and the oscillator variables $\eta_a,\cc{\eta}_a$. Using again the
+standard ket $\ket{0}$ for the set of oscillators, we have
+\begin{equation}
+S\ket{\zeta'\alpha^a\alpha^b\alpha^c\dots}=\eta_a\eta_b\eta_c\dots\ket{0}\ket{\zeta'},
+\eqn{37}
+\end{equation}
+corresponding to \er{17}, as the equation expressing the basic kets
+\er{36} in terms of the oscillator variables.
+
+Any function of the atom variables and boson variables which is
+symmetrical between all the bosons is expressible as a function of the
+atom variables and the $\eta$'s and $\cc{\eta}$'s. Consider first a function $U_T$ of
+the form \er{22} with $U_r$ a function only of the atom variables and the
+variables of the $r$th boson, so that it has a representative $\me{\zeta'\alpha_r^a}{U_r}{\zeta''\alpha_r^b}$.
+This representative must be independent of $r$ in order that $U_T$ may
+be symmetrical between all the bosons, so we may write it
+$\me{\zeta'\alpha^a}{U}{\zeta''\alpha^b}$. Now let us define $\me{a}{U}{b}$ to be that function of the
+atom variables whose representative is $\me{\zeta'\alpha^a}{U}{\zeta''\alpha^b}$, so that we have
+\begin{equation}
+\me{\zeta'\alpha_r^\alpha}{U_r}{\zeta''\alpha_r^b}=\me{\zeta'\alpha^a}{U}{\zeta''\alpha^b}=\me{\zeta'}{\me{a}{U}{b}}{\zeta''},
+\eqn{38}
+\end{equation}
+corresponding to \er{23}.\ednote{In the first bra of \er{38} the book prints a superscript $\alpha$; the index $a$ is evidently meant.} The equations \er{24}--\er{28} can now be taken over
+and applied to the present work if both sides of all these equations
+are multiplied by $\ket{\zeta'}$ on the right, with the result that formula \er{29}
+still holds. We can deal similarly with a symmetrical function $V_T$ of
+the form \er{30} with $V_{rs}$ a function only of the atom variables and the
+variables of the $r$th and $s$th bosons. Defining $\me{ab}{V}{cd}$ to be that
+function of the atom variables whose representative is
+\[
+\me{\zeta'\alpha_r^a\alpha_s^b}{V_{rs}}{\zeta''\alpha_r^c\alpha_s^d},
+\]
+we find that formula \er{35} still holds.
+
+\sect{61}{Emission and absorption of bosons}
+Let us suppose that the oscillators of the preceding section are
+harmonic oscillators and there is no interaction between them. The
+energy of the $a$th oscillator is then, from \er[VI]{5} of \sr{34},
+\[
+H_a=\hbar\omega_a\eta_a\cc{\eta}_a+\half\hbar\omega_a.
+\]
+We shall neglect the constant term $\half\hbar\omega_a$, which is the energy of the
+oscillator in its lowest state---the so-called `zero-point energy'. This
+neglect does not have any dynamical consequences, as explained at
+the beginning of \sr{30}, and merely involves a redefinition of $H_a$. The
+total energy of all the oscillators is now
+\begin{equation}
+H_T=\sum_a H_a=\sum_a\hbar\omega_a\eta_a\cc{\eta}_a=\sum_a\hbar\omega_an_a
+\eqn{39}
+\end{equation}
+% Source PDF 247
+\origpage{233}%
+with the help of \er{12}. This is of the same form as \er{10}, with $h\omega_a$\ednote{So printed; $\hbar\omega_a$ is evidently meant, as in \er{39}.} for
+$H^a$. Thus \emph{a set of harmonic oscillators is equivalent to an assembly of
+bosons in stationary states with no interaction between them. If an
+oscillator of the set is in its $n'$th quantum state, there are $n'$ bosons in
+the associated boson state.}
+
+In general the Hamiltonian for the set of oscillators will be a power
+series in the variables $\eta_a,\cc{\eta}_a$, say
+\begin{equation}
+H_T=H_P+\sum_a(U_a\eta_a+\cc{U}_a\cc{\eta}_a)+\sum_{ab}(U_{ab}\eta_a\cc{\eta}_b+V_{ab}\eta_a\eta_b+\cc{V}_{ab}\cc{\eta}_a\cc{\eta}_b)+\dots,
+\eqn{40}
+\end{equation}
+where $H_P$, $U_a$, $U_{ab}$, $V_{ab}$ are numbers, $H_P$ being real and $U_{ab}=\cc{U}_{ba}$. If
+the set of oscillators are in interaction with an atom, as we had at
+the end of the preceding section, the total Hamiltonian will still be
+of the form \er{40}, with $H_P$, $U_a$, $U_{ab}$, $V_{ab}$ functions of the atom variables,
+$H_P$ in particular being the Hamiltonian for the atom by itself. A
+general treatment of this dynamical system would be rather complicated
+and for practical applications one assumes that the terms
+\begin{equation}
+H_P+\sum_a U_{aa}\eta_a\cc{\eta}_a
+\eqn{41}
+\end{equation}
+are large compared with the others and form by themselves an
+unperturbed system, the remaining terms being taken into account
+as a perturbation producing transitions in the unperturbed system,
+according to the theory of \sr{44}. If, further, $U_{aa}$ is independent of the
+atom variables, the unperturbed system with Hamiltonian \er{41} consists
+merely of an atom with Hamiltonian $H_P$ and an assembly of
+bosons in stationary states with Hamiltonian of the form \er{39}, with
+no interaction.
+
+Let us consider what kinds of transitions are produced by the
+various perturbation terms in \er{40}. Take a stationary state of the
+unperturbed system for which the atom is in a stationary state, $\zeta'$ say,
+and bosons are present in the stationary boson states, $a,b,c,\dots$. This
+stationary state for the unperturbed system corresponds to the ket
+\begin{equation}
+\eta_a\eta_b\eta_c\dots\ket{0}\ket{\zeta'},
+\eqn{42}
+\end{equation}
+like \er{37}. If the term $U_x\eta_x$ of \er{40} is multiplied into this ket, the
+result is a linear combination of kets like
+\begin{equation}
+\eta_x\eta_a\eta_b\eta_c\dots\ket{0}\zeta''\rangle,
+\eqn{43}
+\end{equation}
+$\zeta''$ denoting any stationary state of the atom. The ket \er{43}\ednote{So printed; a vertical stroke is evidently missing before $\zeta''$ in \er{43}; compare \er{42}.} refers to
+one more boson than the ket \er{42}, the extra boson being in the state $x$.
+% Source PDF 248
+\origpage{234}%
+Thus the perturbation term $U_x\eta_x$ gives rise to transitions in which
+one boson is emitted into state $x$ and the atom makes an arbitrary
+jump. If the term $\cc{U}_x\cc{\eta}_x$ of \er{40} is multiplied into \er{42}, the result is
+zero unless \er{42} contains a factor $\eta_x$ and is then a linear combination
+of kets like
+\[
+\eta_x^{-1}\eta_a\eta_b\eta_c\dots\ket{0}\ket{\zeta''},
+\]
+referring to one boson less in state $x$. Thus the perturbation term
+$\cc{U}_x\cc{\eta}_x$ gives rise to transitions in which one boson is absorbed from
+state $x$, the atom again making an arbitrary jump. Similarly, we find
+that a perturbation term $U_{xy}\eta_x\cc{\eta}_y$ ($x\ne y$) gives rise to processes in
+which a boson is absorbed from state $y$ and one is emitted into state
+$x$, or, what is the same thing physically, one boson makes a transition
+from state $y$ to state $x$. This kind of process would be produced by
+a term like the $U_T$ of \er{22} and \er{29} in the perturbation energy, provided
+the diagonal elements $\me{a}{U}{a}$ vanish. Again, the perturbation
+terms $V_{xy}\eta_x\eta_y$, $\cc{V}_{xy}\cc{\eta}_x\cc{\eta}_y$ give rise to processes in which two bosons are
+emitted or absorbed, and so on for more complicated terms. With
+any of these emission and absorption processes the atom can make
+an arbitrary jump.
+
+Let us determine how the probability of occurrence of each of these
+transition processes depends on the numbers of bosons originally
+present in the various boson states. From \S\S\,44, 46 the transition
+probability is always proportional to the square of the modulus of
+the matrix element of the perturbation energy referring to the two
+states concerned. Thus the probability of a boson being emitted into
+state $x$ with the atom making a jump from state $\zeta'$ to state $\zeta''$ is
+proportional to
+\begin{equation}
+|\me{\zeta''}{\me{n_1'n_2'\mathinner{\ldotp\ldotp}(n_x'+1)\mathinner{\ldotp\ldotp}}{U_x\eta_x}{n_1'n_2'\mathinner{\ldotp\ldotp}n_x'\mathinner{\ldotp\ldotp}}}{\zeta'}|^2,
+\eqn{44}
+\end{equation}
+the $n'$'s being the numbers of bosons initially present in the various
+boson states. Now from \er{6} and \er{17}, with reference to \er{4},
+\begin{equation}
+\ket{n_1'n_2'n_3'\dots}=(n_1'!\,n_2'!\,n_3'!\dots)^{-\half}\eta_1^{n_1'}\eta_2^{n_2'}\eta_3^{n_3'}\dots\ket{0},
+\eqn{45}
+\end{equation}
+so that
+\begin{equation}
+\eta_x\ket{n_1'n_2'\mathinner{\ldotp\ldotp}n_x'\mathinner{\ldotp\ldotp}}=(n_x'+1)^{\half}\ket{n_1'n_2'\mathinner{\ldotp\ldotp}(n_x'+1)\mathinner{\ldotp\ldotp}}.
+\eqn{46}
+\end{equation}
+Hence \er{44} is equal to
+\begin{equation}
+(n_x'+1)|\me{\zeta''}{U_x}{\zeta'}|^2,
+\eqn{47}
+\end{equation}
+showing that \emph{the probability of a transition in which a boson is emitted
+into state $x$ is proportional to the number of bosons originally in state $x$
+plus one.}
+
+% Source PDF 249
+\origpage{235}%
+The probability of a boson being absorbed from state $x$ with the
+atom making a jump from state $\zeta'$ to state $\zeta''$ is proportional to
+\begin{equation}
+|\me{\zeta''}{\me{n_1'n_2'\mathinner{\ldotp\ldotp}(n_x'-1)\mathinner{\ldotp\ldotp}}{\cc{U}_x\cc{\eta}_x}{n_1'n_2'\mathinner{\ldotp\ldotp}n_x'\mathinner{\ldotp\ldotp}}}{\zeta'}|^2,
+\eqn{48}
+\end{equation}
+the $n'$'s again being the numbers of bosons initially present in the
+various boson states. Now from \er{45}
+\begin{equation}
+\cc{\eta}_x\ket{n_1'n_2'\mathinner{\ldotp\ldotp}n_x'\mathinner{\ldotp\ldotp}}=n_x'^{\half}\ket{n_1'n_2'\mathinner{\ldotp\ldotp}(n_x'-1)\mathinner{\ldotp\ldotp}},
+\eqn{49}
+\end{equation}
+so \er{48} is equal to
+\begin{equation}
+n_x'|\me{\zeta''}{\cc{U}_x}{\zeta'}|^2.
+\eqn{50}
+\end{equation}
+Thus \emph{the probability of a transition in which a boson is absorbed from
+state $x$ is proportional to the number of bosons originally in state $x$.}
+
+Similar methods may be applied to more complicated processes,
+and show that the probability of a process in which a boson makes
+a transition from state $y$ to state $x$ ($x\ne y$) is proportional to $n_y'(n_x'+1)$.
+More generally, the probability of a process in which bosons are
+absorbed from states $x,y,\dots$ and emitted into states $a,b,\dots$ is proportional
+to
+\begin{equation}
+n_x'n_y'\dots(n_a'+1)(n_b'+1)\dots,
+\eqn{51}
+\end{equation}
+the $n'$'s being in each case the numbers of bosons originally present.
+These results hold both for direct transition processes and transition
+processes that take place through one or more intermediate states,
+in accordance with the interpretation given at the end of \sr{44}.
+
+\sect{62}{Application to photons}
+Since photons are bosons, the foregoing theory can be applied to
+them. A photon is in a stationary state when it is in an eigenstate
+of momentum. It then has two independent states of polarization,
+which may be taken to be two perpendicular states of linear polarization.
+The dynamical variables needed to describe the stationary
+states are then the momentum $\vect{p}$, a vector, and a polarization variable
+$\vect{l}$, consisting of a unit vector perpendicular to $\vect{p}$. The variables $\vect{p}$ and
+$\vect{l}$ take the place of our previous $\alpha$'s. The eigenvalues of $\vect{p}$ consist of
+all numbers from $-\infty$ to $\infty$ for each of the three Cartesian components
+of $\vect{p}$, while for each eigenvalue $\vect{p}'$ of $\vect{p}$, $\vect{l}$ has just two
+eigenvalues, namely two arbitrarily chosen vectors perpendicular
+to $\vect{p}'$ and to one another. Owing to the eigenvalues of $\vect{p}$ forming
+a continuous range, there are a continuous range of stationary
+states, giving us the continuous basic kets $\ket{\vect{p}'\vect{l}'}$. However, the foregoing
+theory was built up in terms of discrete basic kets $\ket{\alpha'}$ for a
+boson. There are two formalisms which one may use for getting over
+this discrepancy.
+
+% Source PDF 250
+\origpage{236}%
+The first consists in replacing the continuous three-dimensional
+distribution of eigenvalues for $\vect{p}$ by a large number of discrete points
+lying very close together, forming a dust spread over the whole three-dimensional
+$\vect{p}$-space. Let $s_{\vect{p}'}$ be the density of the dust (the number
+of points per unit volume) in the neighbourhood of any point $\vect{p}'$.
+Then $s_{\vect{p}'}$ must be large and positive, but is otherwise an arbitrary
+function of $\vect{p}'$. An integral over the $\vect{p}$-space may be replaced by a
+sum over the dust of points, in accordance with the formula
+\begin{equation}
+\iiint f(\vect{p}')\,dp_x'\,dp_y'\,dp_z'=\sum f(\vect{p}')s_{\vect{p}'}^{-1},
+\eqn{52}
+\end{equation}
+which formula provides the basis of the passage from continuous $\vect{p}'$
+values to discrete ones and vice versa. Any problem can be worked
+out in terms of the discrete $\vect{p}'$ values, for which the theory of \S\S\,59--61
+can be used, and the results can be transformed back to refer to continuous
+$\vect{p}'$ values. The arbitrary density $s_{\vect{p}'}$ should then disappear
+from the results.
+
+The second formalism consists in modifying the equations of the
+theory of \S\S\,59--61 so as to make them apply to the case of a continuous
+range of basic kets $\ket{\alpha'}$, by replacing sums by integrals and
+replacing the $\delta$ symbol in the commutation relations \er{11} by $\delta$ functions,
+so far as concerns the variables with continuous eigenvalues.
+Each of these formalisms has some advantages and some disadvantages.
+The first is usually more convenient for physical discussion,
+the second for mathematical development. Both will be developed
+here and one or other will be used according to which is more suitable
+at the moment.
+
+The Hamiltonian describing an assembly of photons interacting
+with an atom will be of the general form \er{40}, with the coefficients
+$H_P$, $U_a$, $U_{ab}$, $V_{ab}$ involving the atom variables. This Hamiltonian may
+be written
+\begin{equation}
+H_T=H_P+H_Q+H_R,
+\eqn{53}
+\end{equation}
+where $H_P$ is the energy of the atom alone, $H_R$ is the energy of the
+assembly of photons alone,
+\begin{equation}
+H_R=\sum_{\vect{p}'\vect{l}'}n_{\vect{p}'\vect{l}'}h\nu_{\vect{p}'},
+\eqn{54}
+\end{equation}
+$\nu_{\vect{p}'}$ being the frequency of a photon of momentum $\vect{p}'$, and $H_Q$ is the
+interaction energy, which can be evaluated from analogy with the
+classical theory, as will be shown in the next section. The whole
+system can be treated by a perturbation method as discussed in the
+% Source PDF 251
+\origpage{237}%
+preceding section, $H_P$ and $H_R$ providing the energy \er{41} of the
+unperturbed system and $H_Q$ being the perturbation energy, which
+gives rise to transition processes in which photons are emitted and
+absorbed and the atom jumps from one stationary state to another.
+
+We saw in the preceding section that the probability of an absorption
+process is proportional to the number of bosons originally in the
+state from which a boson is absorbed. From this we can infer that
+the probability of a photon being absorbed from a beam of radiation
+incident on an atom is proportional to the intensity of the beam.
+We also saw that the probability of an emission process is proportional
+to the number of bosons originally in the state concerned plus
+one. To interpret this result we must make a careful study of the
+relations involved in replacing the continuous range of photon states
+by a discrete set.
+
+Let us neglect for the present the polarization variable $\vect{l}$. Let
+$\ket{\vect{p}'\textsc{d}}$ be the normalized ket corresponding to the discrete photon
+state $\vect{p}'$. Then from \er[III]{22} of \sr{16}
+\[
+\sum_{\vect{p}'}\ket{\vect{p}'\textsc{d}}\bra{\vect{p}'\textsc{d}}=1,
+\]
+which gives from \er{52}
+\begin{equation}
+\int\ket{\vect{p}'\textsc{d}}\bra{\vect{p}'\textsc{d}}s_{\vect{p}'}\,d^3p'=1,
+\eqn{55}
+\end{equation}
+$d^3p'$ being written for $dp_x'\,dp_y'\,dp_z'$, for brevity. Now if $\ket{\vect{p}'}$ is the basic
+ket corresponding to the continuous state $\vect{p}'$, we have according to
+\er[III]{24} of \sr{16}
+\[
+\int\ket{\vect{p}'}\bra{\vect{p}'}\,d^3p'=1,
+\]
+which shows, on comparison with \er{55}, that
+\begin{equation}
+\ket{\vect{p}'}=\ket{\vect{p}'\textsc{d}}s_{\vect{p}'}^{\half}.
+\eqn{56}
+\end{equation}
+The connexion between $\ket{\vect{p}'}$ and $\ket{\vect{p}'\textsc{d}}$ is like the connexion between
+the basic kets when one changes the weight function of the representation,
+as shown by \er[III]{38} of \sr{16}.
+
+With $n_{\vect{p}'}'$ photons in each discrete photon state $\vect{p}'$, the Gibbs
+density $\rho$ for the assembly of photons is, according to \er[V]{68} of \sr{33},
+\begin{align}
+\rho=\sum_{\vect{p}'}\ket{\vect{p}'\textsc{d}}n_{\vect{p}'}'\bra{\vect{p}'\textsc{d}}&=\int\ket{\vect{p}'\textsc{d}}n_{\vect{p}'}'\bra{\vect{p}'\textsc{d}}s_{\vect{p}'}\,d^3p'\notag\\
+&=\int\ket{\vect{p}'}n_{\vect{p}'}'\bra{\vect{p}'}\,d^3p'
+\eqn{57}
+\end{align}
+with the help of \er{56}. The number of photons per unit volume in the
+% Source PDF 252
+\origpage{238}%
+neighbourhood of any point $\vect{x}'$ is then $\me{\vect{x}'}{\rho}{\vect{x}'}$, according to \er[V]{73}
+of \sr{33}. From \er{57} this equals
+\begin{align}
+\me{\vect{x}'}{\rho}{\vect{x}'}&=\int\braket{\vect{x}'}{\vect{p}'}n_{\vect{p}'}'\braket{\vect{p}'}{\vect{x}'}\,d^3p'\notag\\
+&=\int h^{-3}n_{\vect{p}'}'\,d^3p'
+\eqn{58}
+\end{align}
+if one puts in the value of the transformation function $\braket{\vect{x}'}{\vect{p}'}$ given
+by \er[IV]{54} of \sr{23}. Equation \er{58} expresses the number of photons per
+unit volume as an integral over the momentum space, so the integrand
+in \er{58} can be interpreted as the number of photons per unit
+of phase space. We obtain in this way the result that \emph{the number of
+photons per unit of phase space is equal to $h^{-3}$ times the number of
+photons per discrete state}, in other words, \emph{a cell of volume $h^3$ in phase
+space is equivalent to a discrete state.} This result is a general one,
+holding for any kind of particle. If the polarization variable of the
+photons is not neglected, the result holds for each of the two independent
+states of polarization.
+
+The momentum of a photon of frequency $\nu$ is of magnitude $h\nu/c$,
+so the element of momentum space
+\[
+dp_x\,dp_y\,dp_z=h^3c^{-3}\nu^2\,d\nu\,d\omega,
+\]
+$d\omega$ being an element of solid angle for the direction of the vector $\vect{p}$.
+Thus a distribution of photons with $n_{\vect{p}}'$ per discrete state, which is
+equivalent to a distribution of $h^{-3}n_{\vect{p}}'\,d^3p\,d^3x$ photons in an element
+of volume $d^3x$ and an element of momentum space $d^3p$, equals a
+distribution of $n_{\vect{p}}'c^{-3}\nu^2\,d\nu\,d\omega\,d^3x$ photons in an element of volume $d^3x$
+and a frequency range $d\nu$ and direction of motion $d\omega$. This corresponds
+to an energy density $n_{\vect{p}}'hc^{-3}\nu^3$ per unit solid angle per unit
+frequency range, or an intensity per unit frequency range (i.e.\ an
+energy crossing unit area per unit time per unit frequency range) of
+amount
+\begin{equation}
+I_\nu=n_{\vect{p}}'h\nu^3/c^2.
+\eqn{59}
+\end{equation}
+
+The result that the probability of a photon being emitted is proportional
+to $n_{\vect{p}\vect{l}}'+1$, $n_{\vect{p}\vect{l}}'$ being the number of photons initially present
+in the discrete state concerned, can now be interpreted as the probability
+being proportional to $I_{\nu\vect{l}}+h\nu^3/c^2$, where $I_{\nu\vect{l}}$ is the intensity of
+the incident radiation per unit frequency range in the neighbourhood
+of the frequency of the emitted photon and having the same polarization
+$\vect{l}$ as the emitted photon. Thus with no incident radiation there
+is still a certain amount of emission, but the emission is increased or
+% Source PDF 253
+\origpage{239}%
+\emph{stimulated} by incident radiation in the same direction and having the
+same frequency and polarization as the emitted radiation. The
+present theory of radiation thus completes the imperfect one of \sr{45}
+by giving both stimulated and spontaneous emission. The ratio it
+gives for the two kinds of emission, namely $I_{\nu\vect{l}}:h\nu^3/c^2$, is in agreement
+with that provided by Einstein's theory of statistical equilibrium
+mentioned in \sr{45}.
+
+The probability of a photon being scattered from the state $\vect{p}'\vect{l}'$ to
+the state $\vect{p}''\vect{l}''$ is proportional to $n_{\vect{p}'\vect{l}'}(n_{\vect{p}''\vect{l}''}+1)$, the $n$'s being the
+numbers of photons initially in the discrete states concerned. We can
+interpret this result as the probability being proportional to
+\begin{equation}
+I_{\nu'\vect{l}'}(I_{\nu''\vect{l}''}+h\nu''^3/c^2).
+\eqn{60}
+\end{equation}
+Similarly for a more general radiative process in which several
+photons are emitted and absorbed, the probability is proportional
+to a factor $I_{\nu\vect{l}}$ for each absorbed photon and a factor $I_{\nu\vect{l}}+h\nu^3/c^2$ for
+each emitted photon. Thus the process is stimulated by incident
+radiation in the same direction and with the same frequency and
+polarization as any of the emitted photons.
+
+\shorthead{Interaction energy between photons and an atom}
+\sect{63}{The interaction energy between photons and an atom}
+We shall now determine the interaction energy between an atom
+and an assembly of photons, i.e.\ the $H_Q$ of equation \er{53}, from
+analogy with the classical expression for the interaction energy
+between an atom and a field of radiation. For simplicity we shall
+suppose the atom to consist of a single electron moving in an electrostatic
+field of force. The field of radiation may be described by a
+scalar and a vector potential. These potentials are to a certain extent
+arbitrary and may be chosen so that the scalar potential vanishes.
+The field is then completely described by the vector potential $A_x$, $A_y$, $A_z$,
+or $\vect{A}$. The change that the field causes in the Hamiltonian
+describing the atom is now, as explained at the beginning of \sr{41},
+\begin{equation}
+H_Q=\frac1{2m}\left\{\left(\vect{p}+\frac ec\vect{A}\right)^2-\vect{p}^2\right\}=\frac e{mc}(\vect{p},\vect{A})+\frac{e^2}{2mc^2}\vect{A}^2.
+\eqn{61}
+\end{equation}
+This is the classical interaction energy. The $\vect{A}$ that occurs here should
+be the value of the vector potential at the point where the electron is
+momentarily situated. It is, however, a good enough approximation
+if we take this $\vect{A}$ to be the vector potential at some fixed point in the
+atom, such as the nucleus, provided we are dealing with radiation
+whose wavelength is large compared with the dimensions of the atom.
+
+% Source PDF 254
+\origpage{240}%
+Let us first consider the field of radiation classically and ignore its
+interaction with the atom. The vector potential $\vect{A}$ satisfies, according
+to Maxwell's theory, the equations
+\begin{equation}
+\Box\,\vect{A}=0,\qquad\div\vect{A}=0,
+\eqn{62}
+\end{equation}
+$\Box$ being short for $\partial^2/c^2\partial t^2-\partial^2/\partial x^2-\partial^2/\partial y^2-\partial^2/\partial z^2$. The first of these
+equations shows that $\vect{A}$ can be resolved into Fourier components in
+the form
+\begin{equation}
+\vect{A}=\int\{\vect{A}_{\vect{k}}e^{-i(\vect{k}\vect{x})+2\pi i\nu_{\vect{k}}t}+\cc{\vect{A}}_{\vect{k}}e^{i(\vect{k}\vect{x})-2\pi i\nu_{\vect{k}}t}\}\,d^3k,
+\eqn{63}
+\end{equation}
+each Fourier component representing a train of waves moving with
+the velocity of light, described by a vector $\vect{k}$ whose direction gives
+the direction of motion of the waves and whose magnitude $|\vect{k}|$ is
+connected with their frequency $\nu_{\vect{k}}$ by
+\begin{equation}
+2\pi\nu_{\vect{k}}=c|\vect{k}|.
+\eqn{64}
+\end{equation}
+The vector $\vect{k}$ is just the momentum of a photon which the quantum
+theory would associate with these waves, divided by $\hbar$. For each
+value of $\vect{k}$ we have an amplitude $\vect{A}_{\vect{k}}$, which is in general a complex
+vector, and the integral in \er{63} extends over the whole of the three-dimensional
+$\vect{k}$-space. The second of equations \er{62} gives
+\begin{equation}
+(\vect{k},\vect{A}_{\vect{k}})=0,
+\eqn{65}
+\end{equation}
+showing that, for each value of $\vect{k}$, $\vect{A}_{\vect{k}}$ is perpendicular to $\vect{k}$. This
+expresses that the waves are transverse waves. $\vect{A}_{\vect{k}}$ is determined by
+its two components in two directions perpendicular to each other and
+to $\vect{k}$, these two components corresponding to two independent states
+of linear polarization.
+
+The total energy of the radiation is given by the volume integral
+\begin{equation}
+H_R=(8\pi)^{-1}\int(\bvec{\mathcal{E}}^2+\bvec{\mathcal{H}}^2)\,d^3x
+\eqn{66}
+\end{equation}
+taken over the whole of space, where the electric field $\bvec{\mathcal{E}}$ and the
+magnetic field $\bvec{\mathcal{H}}$ of the radiation are given by
+\begin{equation}
+\bvec{\mathcal{E}}=-\frac1c\pd{\vect{A}}{t},\qquad\bvec{\mathcal{H}}=\curl\vect{A}.
+\eqn{67}
+\end{equation}
+Using standard formulas of vector analysis, we have
+\begin{align*}
+\div[\vect{A}\times\bvec{\mathcal{H}}]=(\bvec{\mathcal{H}},\curl\vect{A})-(\vect{A},\curl\bvec{\mathcal{H}})&=\bvec{\mathcal{H}}^2-(\vect{A},\curl\curl\vect{A})\\
+&=\bvec{\mathcal{H}}^2+(\vect{A},\nabla^2\vect{A})
+\end{align*}
+with the help of the second of equations \er{62}. Thus \er{66} becomes,
+% Source PDF 255
+\origpage{241}%
+with neglect of a term which can be transformed to a surface integral
+at infinity,
+\begin{equation}
+H_R=(8\pi)^{-1}\int\left\{\frac1{c^2}\left(\pd{\vect{A}}{t},\pd{\vect{A}}{t}\right)-(\vect{A},\nabla^2\vect{A})\right\}\,d^3x.
+\eqn{68}
+\end{equation}
+
+By substituting for $\vect{A}$ here its value given by \er{63}, we can get the
+energy of the radiation in terms of the Fourier amplitudes $\vect{A}_{\vect{k}}$. The
+energy of the radiation is constant (since we are now ignoring the
+interaction of the radiation and the atom), so in this calculation we
+may take $t=0$. This means taking
+\begin{align}
+\vect{A}&=\int(\vect{A}_{\vect{k}}+\cc{\vect{A}}_{-\vect{k}})e^{-i(\vect{k}\vect{x})}\,d^3k,\eqn{69}\\
+\nabla^2\vect{A}&=-\int\vect{k}^2(\vect{A}_{\vect{k}}+\cc{\vect{A}}_{-\vect{k}})e^{-i(\vect{k}\vect{x})}\,d^3k,\notag\\
+\partial\vect{A}/\partial t&=ic\int|\vect{k}|(\vect{A}_{\vect{k}}-\cc{\vect{A}}_{-\vect{k}})e^{-i(\vect{k}\vect{x})}\,d^3k.\eqn{70}
+\end{align}
+Inserting these expressions in \er{68}, we get
+\begin{align*}
+H_R&=(8\pi)^{-1}\iiint\{\vect{k}'^2(\vect{A}_{\vect{k}}+\cc{\vect{A}}_{-\vect{k}},\vect{A}_{\vect{k}'}+\cc{\vect{A}}_{-\vect{k}'})\\
+&\qquad\qquad-|\vect{k}||\vect{k}'|(\vect{A}_{\vect{k}}-\cc{\vect{A}}_{-\vect{k}},\vect{A}_{\vect{k}'}-\cc{\vect{A}}_{-\vect{k}'})\}e^{-i(\vect{k}\vect{x})}e^{-i(\vect{k}'\vect{x})}\,d^3k\,d^3k'\,d^3x\\
+&=\pi^2\iint\{\vect{k}'^2(\vect{A}_{\vect{k}}+\cc{\vect{A}}_{-\vect{k}},\vect{A}_{\vect{k}'}+\cc{\vect{A}}_{-\vect{k}'})\\
+&\qquad\qquad-|\vect{k}||\vect{k}'|(\vect{A}_{\vect{k}}-\cc{\vect{A}}_{-\vect{k}},\vect{A}_{\vect{k}'}-\cc{\vect{A}}_{-\vect{k}'})\}\delta(\vect{k}+\vect{k}')\,d^3k\,d^3k',
+\end{align*}
+with the help of formula \er[IV]{49} of \sr{23}, $\delta(\vect{k}+\vect{k}')$ being the product of
+three factors, one for each component of $\vect{k}$. Hence
+\begin{align}
+H_R&=\pi^2\int\vect{k}^2\{(\vect{A}_{\vect{k}}+\cc{\vect{A}}_{-\vect{k}},\vect{A}_{-\vect{k}}+\cc{\vect{A}}_{\vect{k}})-(\vect{A}_{\vect{k}}-\cc{\vect{A}}_{-\vect{k}},\vect{A}_{-\vect{k}}-\cc{\vect{A}}_{\vect{k}})\}\,d^3k\notag\\
+&=2\pi^2\int\vect{k}^2\{(\vect{A}_{\vect{k}},\cc{\vect{A}}_{\vect{k}})+(\vect{A}_{-\vect{k}},\cc{\vect{A}}_{-\vect{k}})\}\,d^3k\notag\\
+&=4\pi^2\int\vect{k}^2(\vect{A}_{\vect{k}},\cc{\vect{A}}_{\vect{k}})\,d^3k.
+\eqn{71}
+\end{align}
+We can replace the continuous distribution of $\vect{k}$-values by a dust of
+discrete $\vect{k}$-values, like we did with the $\vect{p}$-values in the preceding
+section. The integral \er{71} then goes over, according to formula \er{52},
+into the sum
+\[
+H_R=4\pi^2\sum_{\vect{k}}\vect{k}^2(\vect{A}_{\vect{k}},\cc{\vect{A}}_{\vect{k}})s_{\vect{k}}^{-1},
+\]
+$s_{\vect{k}}$ being the density of the discrete $\vect{k}$-values. We may also write
+this as
+\begin{equation}
+H_R=4\pi^2\sum_{\vect{k}\vect{l}}\vect{k}^2A_{\vect{k}\vect{l}}\cc{A}_{\vect{k}\vect{l}}s_{\vect{k}}^{-1},
+\eqn{72}
+\end{equation}
+$A_{\vect{k}\vect{l}}$ being a component of $\vect{A}_{\vect{k}}$ in a direction $\vect{l}$ perpendicular to $\vect{k}$ and
+% Source PDF 256
+\origpage{242}%
+the summation with respect to $\vect{l}$ referring to two directions $\vect{l}$ perpendicular
+to each other. Thus there is one term in \er{72} for each independent
+stationary state for a photon.
+
+The field quantities $\bvec{\mathcal{E}}$ and $\bvec{\mathcal{H}}$ at any point $\vect{x}$ can be looked upon
+as dynamical variables. The quantities
+\[
+A_{\vect{k}\vect{l} t}=A_{\vect{k}\vect{l}}e^{2\pi i\nu_{\vect{k}}t},\qquad\cc{A}_{\vect{k}\vect{l} t}=\cc{A}_{\vect{k}\vect{l}}e^{-2\pi i\nu_{\vect{k}}t}
+\]
+are then dynamical variables at time $t$, since they are connected with
+$\bvec{\mathcal{E}}$ and $\bvec{\mathcal{H}}$ at various points $\vect{x}$ at time $t$ by equations which do not
+involve $t$, as follows from \er{63} and \er{67}. $A_{\vect{k}\vect{l}}$ is constant, so $A_{\vect{k}\vect{l} t}$ varies
+with $t$ according to the simple harmonic law. Thus $A_{\vect{k}\vect{l} t}$ is like the $\eta_t$
+of a harmonic oscillator, defined by \er[VI]{3} of \sr{34}, the $\omega$ of the oscillator
+being $2\pi\nu_{\vect{k}}$. We may take each $A_{\vect{k}\vect{l} t}$ to be proportional to the $\eta_t$ of
+some harmonic oscillator and then the field of radiation becomes a
+set of harmonic oscillators.
+
+Let us now pass over to the quantum theory and take the $A_{\vect{k}\vect{l} t}$, $\cc{A}_{\vect{k}\vect{l} t}$
+to be dynamical variables in the Heisenberg picture. The expression
+\er{72} for the energy may be retained unchanged, the order in which
+the factors $A_{\vect{k}\vect{l}}$, $\cc{A}_{\vect{k}\vect{l}}$ there occur being the correct one to give no zero-point
+energy. The $A_{\vect{k}\vect{l} t}$ then still vary with time according to the $e^{i\omega t}$
+law and may still be taken to be proportional to the $\eta_t$'s of harmonic
+oscillators. The factor of proportionality may be obtained by equating
+\er{72} to the expression \er{39} for the energy, with the label $a$ replaced
+by the two labels $\vect{k}$ and $\vect{l}$ and with $h\nu_{\vect{k}}$ for $\hbar\omega_a$. This gives
+\[
+4\pi^2\sum_{\vect{k}\vect{l}}\vect{k}^2A_{\vect{k}\vect{l} t}\cc{A}_{\vect{k}\vect{l} t}s_{\vect{k}}^{-1}=\sum_{\vect{k}\vect{l}}h\nu_{\vect{k}}\eta_{\vect{k}\vect{l} t}\cc{\eta}_{\vect{k}\vect{l} t},
+\]
+the suffix $t$ being inserted to show that we are dealing with Heisenberg
+dynamical variables (as we should when transferring equations of the
+classical theory to the quantum theory). Hence, using \er{64},
+\begin{equation}
+4\pi^2A_{\vect{k}\vect{l} t}=ch^{\half}\nu_{\vect{k}}^{-\half}\eta_{\vect{k}\vect{l} t}s_{\vect{k}}^{\half},
+\eqn{73}
+\end{equation}
+with neglect of an unimportant arbitrary phase factor. In this way
+the Heisenberg dynamical variables $\eta_{\vect{k}\vect{l} t}$, which describe the field of
+radiation as a set of oscillators, are introduced. The commutation
+relations between the $\eta_{\vect{k}\vect{l} t}$ and $\cc{\eta}_{\vect{k}\vect{l} t}$ are known, being given by \er{11}, so
+equation \er{73} fixes the commutation relations between the $A_{\vect{k}\vect{l} t}$ and
+$\cc{A}_{\vect{k}\vect{l} t}$. It thus fixes the commutation relations between the potentials
+$\vect{A}$ and the field quantities $\bvec{\mathcal{E}}$ and $\bvec{\mathcal{H}}$ at various points $\vect{x}$ at the time $t$.
+(Incidentally, the commutation relations of the $A_{\vect{k}\vect{l}}$, $\cc{A}_{\vect{k}\vect{l}}$ are fixed,
+% Source PDF 257
+\origpage{243}%
+so the commutation relation of two potential or field quantities at
+two different times is also fixed.)
+
+We can still use \er{73} when the interaction between the field of
+radiation and the atom is taken into account. This involves assuming
+that the interaction does not affect the commutation relations
+between the potentials and field quantities at a given time. The
+interaction causes the $\eta_{\vect{k}\vect{l} t}$'s to cease to vary according to the simple
+harmonic law and the oscillators to cease to be harmonic. Thus it
+may affect the commutation relation between two potential or field
+quantities at two different times.
+
+We can now take over the interaction energy \er{61} into the quantum
+theory, putting $\vect{p}_t$ for $\vect{p}$ to show it is a Heisenberg dynamical variable.
+Taking the atomic nucleus to be at the origin we get, by substituting
+\er{63} with $\vect{x}=0$ into \er{61},
+\begin{align*}
+H_{Qt}&=\frac e{mc}\int(\vect{p}_t,\vect{A}_{\vect{k} t}+\cc{\vect{A}}_{\vect{k} t})\,d^3k+\frac{e^2}{2mc^2}\iint(\vect{A}_{\vect{k} t}+\cc{\vect{A}}_{\vect{k} t},\vect{A}_{\vect{k}'t}+\cc{\vect{A}}_{\vect{k}'t})\,d^3k\,d^3k'\\
+&=\frac e{mc}\sum_{\vect{k}}(\vect{p}_t,\vect{A}_{\vect{k} t}+\cc{\vect{A}}_{\vect{k} t})s_{\vect{k}}^{-1}+\frac{e^2}{2mc^2}\sum_{\vect{k}\vect{k}'}(\vect{A}_{\vect{k} t}+\cc{\vect{A}}_{\vect{k} t},\vect{A}_{\vect{k}'t}+\cc{\vect{A}}_{\vect{k}'t})s_{\vect{k}}^{-1}s_{\vect{k}'}^{-1}
+\end{align*}
+if we pass from continuous to discrete $\vect{k}$-values. Thus
+\[
+H_{Qt}=\frac e{mc}\sum_{\vect{k}\vect{l}}p_{\vect{l} t}(A_{\vect{k}\vect{l} t}+\cc{A}_{\vect{k}\vect{l} t})s_{\vect{k}}^{-1}+\frac{e^2}{2mc^2}\sum_{\vect{k}\vect{k}'\vect{l}\vect{l}'}(A_{\vect{k}\vect{l} t}+\cc{A}_{\vect{k}\vect{l} t})(A_{\vect{k}'\vect{l}'t}+\cc{A}_{\vect{k}'\vect{l}'t})(\vect{l}\vect{l}')s_{\vect{k}}^{-1}s_{\vect{k}'}^{-1},
+\]
+$p_{\vect{l} t}$ being the component of $\vect{p}_t$ in the direction $\vect{l}$. With the help of \er{73}
+we may express $H_{Qt}$ in terms of the $\eta_{\vect{k}\vect{l} t}$ and $\cc{\eta}_{\vect{k}\vect{l} t}$, and we can then drop
+the suffix $t$ (which means going over to Schrödinger dynamical
+variables), so that we obtain finally
+\begin{multline}
+H_Q=\frac{eh^{\half}}{4\pi^2m}\sum_{\vect{k}\vect{l}}p_{\vect{l}}\nu_{\vect{k}}^{-\half}(\eta_{\vect{k}\vect{l}}+\cc{\eta}_{\vect{k}\vect{l}})s_{\vect{k}}^{-\half}\\
++\frac{e^2h}{32\pi^4m}\sum_{\vect{k}\vect{k}'\vect{l}\vect{l}'}\nu_{\vect{k}}^{-\half}\nu_{\vect{k}'}^{-\half}(\eta_{\vect{k}\vect{l}}+\cc{\eta}_{\vect{k}\vect{l}})(\eta_{\vect{k}'\vect{l}'}+\cc{\eta}_{\vect{k}'\vect{l}'})(\vect{l}\vect{l}')s_{\vect{k}}^{-\half} s_{\vect{k}'}^{-\half}.
+\eqn{74}
+\end{multline}
+
+With the model of the atom we are using, the interaction energy
+appears as a linear plus a quadratic function in the $\eta$'s and $\cc{\eta}$'s. The
+linear terms give rise to emission and absorption processes, the
+% Source PDF 258
+\origpage{244}%
+quadratic ones to scattering processes and processes in which two
+photons are absorbed or emitted simultaneously. The order of the
+factors $\eta$ and $\cc{\eta}$ in the quadratic terms is not determined by the
+procedure of working from the classical theory, but this order is
+unimportant, since a change in it merely changes $H_Q$ by a constant.
+
+The matrix element of $H_Q$ referring to the emission of a photon
+into the discrete state $\vect{k}\vect{l}$, or into the discrete state $\vect{p}'\vect{l}$, as it may also
+be labelled, with the atom jumping from state $\alpha^0$ to state $\alpha'$, is
+\[
+\me{\vect{p}'\textsc{d}\vect{l}\alpha'}{H_Q}{\alpha^0}=\frac{eh^{\half}}{4\pi^2m\nu'^{\half}}\me{\alpha'}{p_{\vect{l}}}{\alpha^0}s_{\vect{k}}^{-\half}=\frac e{mh(2\pi\nu')^{\half}}\me{\alpha'}{p_{\vect{l}}}{\alpha^0}s_{\vect{p}}^{-\half}
+\]
+since $s_{\vect{k}}=s_{\vect{p}}\hbar^3$. The $p_{\vect{l}}$ occurring here, referring to the momentum
+of the electron, is, of course, quite distinct from the other letters $\vect{p}$,
+referring to the momentum of the emitted photon. To avoid confusion
+we shall replace the electron momentum $\vect{p}$ by $m\dot{\vect{x}}$, these two
+dynamical variables being the same for the unperturbed atom. Passing
+over to continuous photon states by means of the conjugate
+imaginary of equation \er{56}, we get
+\begin{equation}
+\me{\vect{p}'\vect{l}\alpha'}{H_Q}{\alpha^0}=\frac e{h(2\pi\nu')^{\half}}\me{\alpha'}{\dot x_{\vect{l}}}{\alpha_0}.
+\eqn{75}
+\end{equation}
+Similarly,\ednote{On the right-hand side of \er{75} the book prints $\alpha_0$; $\alpha^0$ is evidently meant.} the matrix element of $H_Q$ referring to the absorption of a
+photon from the continuous state $\vect{p}^0\vect{l}$ with the atom jumping from
+state $\alpha^0$ to state $\alpha'$ is
+\begin{equation}
+\me{\alpha'}{H_Q}{\vect{p}^0\vect{l}\alpha^0}=\frac e{h(2\pi\nu^0)^{\half}}\me{\alpha'}{\dot x_{\vect{l}}}{\alpha^0},
+\eqn{76}
+\end{equation}
+and the matrix element referring to the scattering of a photon from
+the continuous state $\vect{p}^0\vect{l}^0$ to the continuous state $\vect{p}'\vect{l}'$ with the atom
+jumping from state $\alpha^0$ to state $\alpha'$ is
+\begin{equation}
+\me{\vect{p}'\vect{l}'\alpha'}{H_Q}{\vect{p}^0\vect{l}^0\alpha^0}=\frac{e^2}{2\pi h^2m\nu^{0\,\half}\nu'^{\half}}(\vect{l}'\vect{l}^0)\,\delta_{\alpha'\alpha^0},
+\eqn{77}
+\end{equation}
+there being two terms in \er{74} which contribute to it. These matrix
+elements will be used in the next section. The matrix elements
+referring to the simultaneous absorption or emission of two photons
+may be written down in the same way, but they lead to physical
+effects too small to be of practical importance.

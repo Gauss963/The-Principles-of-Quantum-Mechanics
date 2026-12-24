@@ -1,0 +1,700 @@
+% Source PDF 122
+\chapter{The Equations of Motion}
+\origpage{108}%
+\sect{27}{Schrödinger's form for the equations of motion}
+\lead{Our} work from \sr{5} onwards has all been concerned with one instant of time. It gave the general scheme of relations between states and dynamical variables for a dynamical system at one instant of time. To get a complete theory of dynamics we must consider also the connexion between different instants of time. When one makes an observation on the dynamical system, the state of the system gets changed in an unpredictable way, but in between observations causality applies, in quantum mechanics as in classical mechanics, and the system is governed by equations of motion which make the state at one time determine the state at a later time. These equations of motion we now proceed to study. They will apply so long as the dynamical system is left undisturbed by any observation or similar process.\fn{The preparation of a state is a process of this kind. It often takes the form of making an observation and selecting the system when the result of the observation turns out to be a certain pre-assigned number.} Their general form can be deduced from the principle of superposition of Chapter I.
+
+Let us consider a particular state of motion throughout the time during which the system is left undisturbed. We shall have the state at any time $t$ corresponding to a certain ket which depends on $t$ and which may be written $\ket{t}$. If we deal with several of these states of motion we distinguish them by giving them labels such as $A$, and we then write the ket which corresponds to the state at time $t$ for one of them $\ket{At}$. The requirement that the state at one time determines the state at another time means that $\ket{At_0}$ determines $\ket{At}$ except for a numerical factor. The principle of superposition applies to these states of motion throughout the time during which the system is undisturbed, and means that if we take a superposition relation holding for certain states at time $t_0$ and giving rise to a linear equation between the corresponding kets, e.g.\ the equation
+\[
+\ket{Rt_0} = c_1\ket{At_0}+c_2\ket{Bt_0},
+\]
+the same superposition relation must hold between the states of motion throughout the time during which the system is undisturbed and must lead to the same equation between the kets corresponding
+% Source PDF 123
+\origpage{109}%
+to these states at any time $t$ (in the undisturbed time interval), i.e.\ the equation
+\[
+\ket{Rt} = c_1\ket{At}+c_2\ket{Bt},
+\]
+provided the arbitrary numerical factors by which these kets may be multiplied are suitably chosen. It follows that the $\ket{Pt}$'s are linear functions of the $\ket{Pt_0}$'s and each $\ket{Pt}$ is the result of some linear operator applied to $\ket{Pt_0}$. In symbols
+\begin{equation}
+\ket{Pt} = T\ket{Pt_0},
+\eqn{1}
+\end{equation}
+where $T$ is a linear operator independent of $P$ and depending only on $t$ (and $t_0$).
+
+We now assume that each $\ket{Pt}$ has the same length as the corresponding $\ket{Pt_0}$. It is not necessarily possible to choose the arbitrary numerical factors by which the $\ket{Pt}$'s may be multiplied so as to make this so without destroying the linear dependence of the $\ket{Pt}$'s on the $\ket{Pt_0}$'s, so the new assumption is a physical one and not just a question of notation. It involves a kind of sharpening of the principle of superposition. The arbitrariness in $\ket{Pt}$ now becomes merely a phase factor, which must be independent of $P$ in order that the linear dependence of the $\ket{Pt}$'s on the $\ket{Pt_0}$'s may be preserved. From the condition that the length of $c_1\ket{Pt}+c_2\ket{Qt}$ equals that of $c_1\ket{Pt_0}+c_2\ket{Qt_0}$ for any complex numbers $c_1$, $c_2$, we can deduce that
+\begin{equation}
+\braket{Qt}{Pt} = \braket{Qt_0}{Pt_0}.
+\eqn{2}
+\end{equation}
+
+The connexion between the $\ket{Pt}$'s and $\ket{Pt_0}$'s is formally similar to the connexion we had in \sr{25} between the displaced and undisplaced kets, with a process of time displacement instead of the space displacement of \sr{25}. Equations \er{1} and \er{2} play the part of equations \er[IV]{59} and \er[IV]{60} of \sr{25}. We can develop the consequences of these equations as in \sr{25} and can deduce that $T$ contains an arbitrary numerical factor of modulus unity and satisfies
+\begin{equation}
+\cc{T}T = 1,
+\eqn{3}
+\end{equation}
+corresponding to \er[IV]{62} of \sr{25}, so \emph{$T$ is unitary}. We pass to the infinitesimal case by making $t \to t_0$ and assume from physical continuity that the limit
+\[
+\lim_{t\to t_0} \frac{\ket{Pt}-\ket{Pt_0}}{t-t_0}
+\]
+exists. This limit is just the derivative of $\ket{Pt_0}$ with respect to $t_0$. From \er{1} it equals
+\begin{equation}
+\frac{d\ket{Pt_0}}{dt_0} = \left\{\lim_{t\to t_0} \frac{T-1}{t-t_0}\right\}\ket{Pt_0}.
+\eqn{4}
+\end{equation}
+% Source PDF 124
+\origpage{110}%
+The limit operator occurring here is, like \er[IV]{64} of \sr{25}, a pure imaginary linear operator and is undetermined to the extent of an arbitrary additive pure imaginary number. Putting this limit operator multiplied by $i\hbar$ equal to $H$, or rather $H(t_0)$ since it may depend on $t_0$, equation \er{4} becomes, when written for a general $t$,
+\begin{equation}
+i\hbar\frac{d\ket{Pt}}{dt} = H(t)\ket{Pt}.
+\eqn{5}
+\end{equation}
+
+Equation \er{5} gives the general law for the variation with time of the ket corresponding to the state at any time. It is \emph{Schrödinger's form for the equations of motion}. It involves just one real linear operator $H(t)$, which must be characteristic of the dynamical system under consideration. We assume that \emph{$H(t)$ is the total energy of the system}. There are two justifications for this assumption, (i) the analogy with classical mechanics, which will be developed in the next section, and (ii) we have $H(t)$ appearing as $i\hbar$ times an operator of displacement in time similar to the operators of displacement in the $x$, $y$, and $z$ directions of \sr{25}, so corresponding to \er[IV]{69} of \sr{25} we should have $H(t)$ equal to the total energy, since the theory of relativity puts energy in the same relation to time as momentum to distance.
+
+We assume on physical grounds that the total energy of a system is always an observable. For an isolated system it is a constant, and may then be written $H$. Even when it is not a constant we shall often write it simply $H$, leaving its dependence on $t$ understood. If the energy depends on $t$, it means the system is acted on by external forces. An action of this kind is to be distinguished from a disturbance caused by a process of observation, as the former is compatible with causality and equations of motion while the latter is not.
+
+We can get a connexion between $H(t)$ and the $T$ of equation \er{1} by substituting for $\ket{Pt}$ in \er{5} its value given by equation \er{1}. This gives
+\[
+i\hbar\od{T}{t}\ket{Pt_0} = H(t)T\ket{Pt_0}.
+\]
+Since $\ket{Pt_0}$ may be any ket, we have
+\begin{equation}
+i\hbar\od{T}{t} = H(t)T.
+\eqn{6}
+\end{equation}
+
+Equation \er{5} is very important for practical problems, where it is usually used in conjunction with a representation. Introducing a
+% Source PDF 125
+\origpage{111}%
+representation with a complete set of commuting observables $\xi$ diagonal and putting $\braket{\xi'}{Pt}$ equal to $\psi(\xi't)$, we have, passing to the standard ket notation,
+\[
+\ket{Pt} = \psi(\xi t)\stket.
+\]
+Equation \er{5} now becomes
+\begin{equation}
+i\hbar\pd{}{t}\psi(\xi t)\stket = H\psi(\xi t)\stket.
+\eqn{7}
+\end{equation}
+Equation \er{7} is known as \emph{Schrödinger's wave equation} and its solutions $\psi(\xi t)$ are \emph{time-dependent wave functions}. Each solution corresponds to a state of motion of the system and the square of its modulus gives the probability of the $\xi$'s having specified values at any time $t$. For a system describable in terms of canonical coordinates and momenta we may use Schrödinger's representation and can then take $H$ to be an operator of differentiation in accordance with \er[IV]{42} of \sr{22}.
+
+\sect{28}{Heisenberg's form for the equations of motion}
+In the preceding section we set up a picture of the states of undisturbed motion by making each of them correspond to a moving ket, the state at any time corresponding to the ket at that time. We shall call this the \emph{Schrödinger picture}. Let us apply to our kets the unitary transformation which makes each ket $\ket{a}$ go over into
+\begin{equation}
+\ket{a^{*}} = T^{-1}\ket{a}.
+\eqn{8}
+\end{equation}
+This transformation is of the form given by \er[IV]{75} of \sr{26} with $T^{-1}$ for $U$, but \emph{it depends on the time $t$} since $T$ depends on $t$. It is thus to be pictured as the application of a continuous motion (consisting of rotations and uniform deformations) to the whole ket vector space. A ket which is originally fixed becomes a moving one, its motion being given by \er{8} with $\ket{a}$ independent of $t$. On the other hand, a ket which is originally moving to correspond to a state of undisturbed motion, i.e.\ in accordance with equation \er{1}, becomes fixed, since on substituting $\ket{Pt}$ for $\ket{a}$ in \er{8} we get $\ket{a^{*}}$ independent of $t$. Thus \emph{the transformation brings the kets corresponding to states of undisturbed motion to rest.}
+
+The unitary transformation must be applied also to bras and linear operators, in order that equations between the various quantities may remain invariant. The transformation applied to bras is given by the conjugate imaginary of \er{8} and applied to linear operators it is given by \er[IV]{70} of \sr{26} with $T^{-1}$ for $U$, i.e.\
+\begin{equation}
+\alpha^{*} = T^{-1}\alpha T.
+\eqn{9}
+\end{equation}
+% Source PDF 126
+\origpage{112}%
+A linear operator which is originally fixed transforms into a moving linear operator in general. Now a dynamical variable corresponds to a linear operator which is originally fixed (because it does not refer to $t$ at all), so after the transformation it corresponds to a moving linear operator. The transformation thus leads us to a new picture of the motion, in which the states correspond to fixed vectors and the dynamical variables to moving linear operators. We shall call this the \emph{Heisenberg picture}.
+
+The physical condition of the dynamical system at any time involves the relation of the dynamical variables to the state, and the change of the physical condition with time may be ascribed either to a change in the state, with the dynamical variables kept fixed, which gives us the Schrödinger picture, or to a change in the dynamical variables, with the state kept fixed, which gives us the Heisenberg picture.
+
+In the Heisenberg picture there are equations of motion for the dynamical variables. Take a dynamical variable corresponding to the fixed linear operator $v$ in the Schrödinger picture. In the Heisenberg picture it corresponds to a moving linear operator, which we write as $v_t$ instead of $v^{*}$, to bring out its dependence on $t$, and which is given by
+\begin{equation}
+v_t = T^{-1}vT
+\eqn{10}
+\end{equation}
+or
+\[
+Tv_t = vT
+\]
+Differentiating with respect to $t$, we get
+\[
+\od{T}{t}v_t+T\od{v_t}{t} = v\od{T}{t}.
+\]
+With the help of \er{6}, this gives
+\[
+HTv_t+i\hbar T\od{v_t}{t} = vHT
+\]
+or
+\begin{align}
+i\hbar\od{v_t}{t} &= T^{-1}vHT-T^{-1}HTv_t \notag\\
+&= v_tH_t-H_tv_t,
+\eqn{11}
+\end{align}
+where
+\begin{equation}
+H_t = T^{-1}HT.
+\eqn{12}
+\end{equation}
+Equation \er{11} may be written in P.B.\ notation
+\begin{equation}
+\od{v_t}{t} = [v_t, H_t].
+\eqn{13}
+\end{equation}
+
+% Source PDF 127
+\origpage{113}%
+Equation \er{11} or \er{13} shows how any dynamical variable varies with time in the Heisenberg picture and gives us \emph{Heisenberg's form for the equations of motion}. These equations of motion are determined by the one linear operator $H_t$, which is just the transform of the linear operator $H$ occurring in Schrödinger's form for the equations of motion and corresponds to the energy in the Heisenberg picture. We shall call the dynamical variables in the Heisenberg picture, where they vary with the time, \emph{Heisenberg dynamical variables}, to distinguish them from the fixed dynamical variables of the Schrödinger picture, which we shall call \emph{Schrödinger dynamical variables}. Each Heisenberg dynamical variable is connected with the corresponding Schrödinger dynamical variable by equation \er{10}. Since this connexion is a unitary transformation, all algebraic and functional relationships are the same for both kinds of dynamical variable. We have $T = 1$ for $t = t_0$, so that $v_{t_0} = v$ and any Heisenberg dynamical variable at time $t_0$ equals the corresponding Schrödinger dynamical variable.
+
+Equation \er{13} can be compared with classical mechanics, where we also have dynamical variables varying with the time. The equations of motion of classical mechanics can be written in the Hamiltonian form
+\begin{equation}
+\od{q_r}{t} = \pd{H}{p_r}, \qquad \od{p_r}{t} = -\pd{H}{q_r},
+\eqn{14}
+\end{equation}
+where the $q$'s and $p$'s are a set of canonical coordinates and momenta and $H$ is the energy expressed as a function of them and possibly also of $t$. The energy expressed in this way is called the \emph{Hamiltonian}. Equations \er{14} give, for $v$ any function of the $q$'s and $p$'s that does not contain the time $t$ explicitly,
+\begin{align}
+\od{v}{t} &= \sum_r\left\{\pd{v}{q_r}\od{q_r}{t}+\pd{v}{p_r}\od{p_r}{t}\right\} \notag\\
+&= \sum_r\left\{\pd{v}{q_r}\pd{H}{p_r}-\pd{v}{p_r}\pd{H}{q_r}\right\} \notag\\
+&= [v, H],
+\eqn{15}
+\end{align}
+with the classical definition of a P.B., equation \er[IV]{1} of \sr{21}. This is of the same form as equation \er{13} in the quantum theory. We thus get an analogy between the classical equations of motion in the Hamiltonian form and the quantum equations of motion in Heisenberg's form. This analogy provides a justification for the assumption
+% Source PDF 128
+\origpage{114}%
+that the linear operator $H$ introduced in the preceding section is the energy of the system in quantum mechanics.
+
+In classical mechanics a dynamical system is defined mathematically when the Hamiltonian is given, i.e.\ when the energy is given in terms of a set of canonical coordinates and momenta, as this is sufficient to fix the equations of motion. In quantum mechanics a dynamical system is defined mathematically when the energy is given in terms of dynamical variables whose commutation relations are known, as this is then sufficient to fix the equations of motion, in both Schrödinger's and Heisenberg's form. We need to have either $H$ expressed in terms of the Schrödinger dynamical variables or $H_t$ expressed in terms of the corresponding Heisenberg dynamical variables, the functional relationship being, of course, the same in both cases. We call the energy expressed in this way the \emph{Hamiltonian} of the dynamical system in quantum mechanics, to keep up the analogy with the classical theory.
+
+A system in quantum mechanics always has a Hamiltonian, whether the system is one that has a classical analogue and is describable in terms of canonical coordinates and momenta or not. However, if the system does have a classical analogue, its connexion with classical mechanics is specially close and one can usually assume that the Hamiltonian is the same function of the canonical coordinates and momenta in the quantum theory as in the classical theory.\fn{This assumption is found in practice to be successful only when applied with the dynamical coordinates and momenta referring to a Cartesian system of axes and not to more general curvilinear coordinates.} There would be a difficulty in this, of course, if the classical Hamiltonian involved a product of factors whose quantum analogues do not commute, as one would not know in which order to put these factors in the quantum Hamiltonian, but this does not happen for most of the elementary dynamical systems whose study is important for atomic physics. In consequence we are able also largely to use the same language for describing dynamical systems in the quantum theory as in the classical theory (e.g.\ to talk about particles with given masses moving through given fields of force), and when given a system in classical mechanics, can usually give a meaning to `the same' system in quantum mechanics.
+
+Equation \er{13} holds for $v_t$ any function of the Heisenberg dynamical variables not involving the time explicitly, i.e.\ for $v$ any constant
+% Source PDF 129
+\origpage{115}%
+linear operator in the Schrödinger picture. It shows that such a function $v_t$ is constant if it commutes with $H_t$ or if $v$ commutes with $H$. We then have
+\[
+v_t = v_{t_0} = v,
+\]
+and we call $v_t$ or $v$ a \emph{constant of the motion}. It is necessary that $v$ shall commute with $H$ at all times, which is usually possible only if $H$ is constant. In this case we can substitute $H$ for $v$ in \er{13} and deduce that $H_t$ is constant, showing that $H$ itself is then a constant of the motion. Thus if the Hamiltonian is constant in the Schrödinger picture, it is also constant in the Heisenberg picture.
+
+For an isolated system, a system not acted on by any external forces, there are always certain constants of the motion. One of these is the total energy or Hamiltonian. Others are provided by the displacement theory of \sr{25}. It is evident physically that the total energy must remain unchanged if all the dynamical variables are displaced in a certain way, so equation \er[IV]{63} of \sr{25} must hold with $v_d = v = H$. Thus $D$ commutes with $H$ and is a constant of the motion. Passing to the case of an infinitesimal displacement, we see that the displacement operators $d_x$, $d_y$, and $d_z$ are constants of the motion and hence, from \er[IV]{69} of \sr{25}, the total momentum is a constant of the motion. Again, the total energy must remain unchanged if all the dynamical variables are subjected to a certain rotation. This leads, as will be shown in \sr{35}, to the result that the total angular momentum is a constant of the motion. \emph{The laws of conservation of energy, momentum, and angular momentum hold for an isolated system in the Heisenberg picture in quantum mechanics, as they hold in classical mechanics.}
+
+Two forms for the equations of motion of quantum mechanics have now been given. Of these, the Schrödinger form is the more useful one for practical problems, as it provides the simpler equations. The unknowns in Schrödinger's wave equation are the numbers which form the representative of a ket vector, while Heisenberg's equation of motion for a dynamical variable, if expressed in terms of a representation, would involve as unknowns the numbers forming the representative of the dynamical variable. The latter are far more numerous and therefore more difficult to evaluate than the Schrödinger unknowns. Heisenberg's form for the equations of motion is of value in providing an immediate analogy with classical mechanics and enabling one to see how various features of classical theory, such
+% Source PDF 130
+\origpage{116}%
+as the conservation laws referred to above, are translated into quantum theory.
+
+\sect{29}{Stationary states}
+We shall here deal with a dynamical system whose energy is constant. Certain specially simple relations hold for this case. Equation \er{6} can be integrated\fn{The integration can be carried out as though $H$ were an ordinary algebraic variable instead of a linear operator, because there is no quantity that does not commute with $H$ in the work.} to give
+\[
+T = e^{-iH(t-t_0)/\hbar},
+\]
+with the help of the initial condition that $T = 1$ for $t = t_0$. This result substituted into \er{1} gives
+\begin{equation}
+\ket{Pt} = e^{-iH(t-t_0)/\hbar}\ket{Pt_0},
+\eqn{16}
+\end{equation}
+which is the integral of Schrödinger's equation of motion \er{5}, and substituted into \er{10} it gives
+\begin{equation}
+v_t = e^{iH(t-t_0)/\hbar}ve^{-iH(t-t_0)/\hbar},
+\eqn{17}
+\end{equation}
+which is the integral of Heisenberg's equation of motion \er{11}, $H_t$ being now equal to $H$. Thus we have solutions of the equations of motion in a simple form. However, these solutions are not of much practical value, because of the difficulty involved in evaluating the operator $e^{-iH(t-t_0)/\hbar}$, unless $H$ is particularly simple, and for practical purposes one usually has to fall back on Schrödinger's wave equation.
+
+Let us consider a state of motion such that at time $t_0$ it is an eigenstate of the energy. The ket $\ket{Pt_0}$ corresponding to it at this time must be an eigenket of $H$. If $H'$ is the eigenvalue to which it belongs, equation \er{16} gives
+\[
+\ket{Pt} = e^{-iH'(t-t_0)/\hbar}\ket{Pt_0},
+\]
+showing that $\ket{Pt}$ differs from $\ket{Pt_0}$ only by a phase factor. Thus the state always remains an eigenstate of the energy, and further, it does not vary with the time at all, since the direction of the ket $\ket{Pt}$ does not vary with the time. Such a state is called a \emph{stationary state}. The probability for any particular result of an observation on it is independent of the time when the observation is made. From our assumption that the energy is an observable, there are sufficient stationary states for an arbitrary state to be dependent on them.
+
+The time-dependent wave function $\psi(\xi t)$ representing a stationary state of energy $H'$ will vary with time according to the law
+\begin{equation}
+\psi(\xi t) = \psi_0(\xi)e^{-iH't/\hbar},
+\eqn{18}
+\end{equation}
+% Source PDF 131
+\origpage{117}%
+and Schrödinger's wave equation \er{7} for it reduces to
+\begin{equation}
+H'\psi_0\stket = H\psi_0\stket.
+\eqn{19}
+\end{equation}
+This equation merely asserts that the state represented by $\psi_0$ is an eigenstate of $H$. We call a function $\psi_0$ satisfying \er{19} an \emph{eigenfunction} of $H$, belonging to the eigenvalue $H'$.
+
+In the Heisenberg picture the stationary states correspond to fixed eigenvectors of the energy. We can set up a representation in which all the basic vectors are eigenvectors of the energy and so correspond to stationary states in the Heisenberg picture. We call such a representation a \emph{Heisenberg representation}. The first form of quantum mechanics, discovered by Heisenberg in 1925, was in terms of a representation of this kind. The energy is diagonal in the representation. Any other diagonal dynamical variable must commute with the energy and is therefore a constant of the motion. The problem of setting up a Heisenberg representation thus reduces to the problem of finding a complete set of commuting observables, each of which is a constant of the motion, and then making these observables diagonal. The energy must be a function of these observables, from Theorem 2 of \sr{19}. It is sometimes convenient to take the energy itself as one of them.
+
+Let $\alpha$ denote the complete set of commuting observables in a Heisenberg representation, so that the basic vectors are written $\bra{\alpha'}$, $\ket{\alpha''}$. The energy is a function of these observables $\alpha$, say $H = H(\alpha)$. From \er{17} we get
+\begin{align}
+\me{\alpha'}{v_t}{\alpha''} &= \me{\alpha'}{e^{iH(t-t_0)/\hbar}ve^{-iH(t-t_0)/\hbar}}{\alpha''} \notag\\
+&= e^{i(H'-H'')(t-t_0)/\hbar}\me{\alpha'}{v}{\alpha''},
+\eqn{20}
+\end{align}
+where $H' = H(\alpha')$ and $H'' = H(\alpha'')$. The factor $\me{\alpha'}{v}{\alpha''}$ on the right-hand side here is independent of $t$, being an element of the matrix representing the fixed linear operator $v$. Formula \er{20} shows how the Heisenberg matrix elements of any Heisenberg dynamical variable vary with time, and it makes $v_t$ satisfy the equation of motion \er{11}, as is easily verified. The variation given by \er{20} is simply periodic with the frequency
+\begin{equation}
+|H'-H''|/2\pi\hbar = |H'-H''|/h,
+\eqn{21}
+\end{equation}
+depending only on the energy difference of the two stationary states to which the matrix element refers. This result is closely connected with the Combination Law of Spectroscopy and Bohr's Frequency
+% Source PDF 132
+\origpage{118}%
+Condition, according to which \er{21} is the frequency of the electromagnetic radiation emitted or absorbed when the system makes a transition under the influence of radiation between the stationary states $\alpha'$ and $\alpha''$, the eigenvalues of $H$ being Bohr's energy levels. These matters will be dealt with in \sr{45}.
+
+\sect{30}{The free particle}
+The most fundamental and elementary application of quantum mechanics is to the system consisting merely of a free particle, or particle not acted on by any forces. For dealing with it we use as dynamical variables the three Cartesian coordinates $x$, $y$, $z$ and their conjugate momenta $p_x$, $p_y$, $p_z$. The Hamiltonian is equal to the kinetic energy of the particle, namely
+\begin{equation}
+H = \frac{1}{2m}(p_x^2+p_y^2+p_z^2)
+\eqn{22}
+\end{equation}
+according to Newtonian mechanics, $m$ being the mass. This formula is valid only if the velocity of the particle is small compared with $c$, the velocity of light. For a rapidly moving particle, such as we often have to deal with in atomic theory, \er{22} must be replaced by the relativistic formula
+\begin{equation}
+H = c(m^2c^2+p_x^2+p_y^2+p_z^2)^{\half}.
+\eqn{23}
+\end{equation}
+For small values of $p_x$, $p_y$, and $p_z$ \er{23} goes over into \er{22}, except for the constant term $mc^2$ which corresponds to the rest-energy of the particle in the theory of relativity and which has no influence on the equations of motion. Formulas \er{22} and \er{23} can be taken over directly into the quantum theory, the square root in \er{23} being now understood as the positive square root defined at the end of \sr{11}. The constant term $mc^2$ by which \er{23} differs from \er{22} for small values of $p_x$, $p_y$, and $p_z$ can still have no physical effects, since the Hamiltonian in the quantum theory, as introduced in \sr{27}, is undefined to the extent of an arbitrary additive real constant.
+
+We shall here work with the more accurate formula \er{23}. We shall first solve the Heisenberg equations of motion. From the quantum conditions \er[IV]{9} of \sr{21}, $p_x$ commutes with $p_y$ and $p_z$, and hence, from Theorem 1 of \sr{19} extended to a set of commuting observables, $p_x$ commutes with any function of $p_x$, $p_y$, and $p_z$ and therefore with $H$. It follows that $p_x$ is a constant of the motion. Similarly $p_y$ and $p_z$ are constants of the motion. These results are the same as in the classical
+% Source PDF 133
+\origpage{119}%
+theory. Again, the equation of motion for a coordinate, $x_t$ say, is, according to \er{11},
+\[
+i\hbar\,\dot{x}_t = i\hbar\od{x_t}{t} = x_tc(m^2c^2+p_x^2+p_y^2+p_z^2)^{\half}-c(m^2c^2+p_x^2+p_y^2+p_z^2)^{\half}x_t.
+\]
+The right-hand side here can be evaluated by means of formula \er[IV]{31} of \sr{22} with the roles of coordinates and momenta interchanged, so that it reads
+\begin{equation}
+q_rf-fq_r = i\hbar\,\partial f/\partial p_r,
+\eqn{24}
+\end{equation}
+$f$ now being any function of the $p$'s. This gives
+\begin{equation}
+\left.\begin{aligned}
+&\dot{x}_t = \pd{}{p_x}c(m^2c^2+p_x^2+p_y^2+p_z^2)^{\half} = \frac{c^2p_x}{H}. \\
+\text{Similarly,}\qquad &\dot{y}_t = \frac{c^2p_y}{H}, \qquad \dot{z}_t = \frac{c^2p_z}{H}.
+\end{aligned}\;\right\}
+\eqn{25}
+\end{equation}
+The magnitude of the velocity is
+\begin{equation}
+v = (\dot{x}_t^2+\dot{y}_t^2+\dot{z}_t^2)^{\half} = c^2(p_x^2+p_y^2+p_z^2)^{\half}/H.
+\eqn{26}
+\end{equation}
+Equations \er{25} and \er{26} are just the same as in the classical theory.
+
+Let us consider a state that is an eigenstate of the momenta, belonging to the eigenvalues $p_x'$, $p_y'$, $p_z'$. This state must be an eigenstate of the Hamiltonian, belonging to the eigenvalue
+\begin{equation}
+H' = c(m^2c^2+p_x'^2+p_y'^2+p_z'^2)^{\half},
+\eqn{27}
+\end{equation}
+and must therefore be a stationary state. The possible values for $H'$ are all numbers from $mc^2$ to $\infty$, as in the classical theory. The wave function $\psi(xyz)$ representing this state at any time in Schrödinger's representation must satisfy
+\[
+p_x'\psi(xyz)\stket = p_x\psi(xyz)\stket = -i\hbar\pd{\psi(xyz)}{x}\stket,
+\]
+with similar equations for $p_y$ and $p_z$. These equations show that $\psi(xyz)$ is of the form
+\begin{equation}
+\psi(xyz) = ae^{i(p_x'x+p_y'y+p_z'z)/\hbar},
+\eqn{28}
+\end{equation}
+where $a$ is independent of $x$, $y$, and $z$. From \er{18} we see now that the time-dependent wave function $\psi(xyzt)$ is of the form
+\begin{equation}
+\psi(xyzt) = a_0e^{i(p_x'x+p_y'y+p_z'z-H't)/\hbar},
+\eqn{29}
+\end{equation}
+where $a_0$ is independent of $x$, $y$, $z$, and $t$.
+
+The function \er{29} of $x$, $y$, $z$, and $t$ describes plane waves in space-time. We see from this example the suitability of the terms `wave function' and `wave equation'. The frequency of the waves is
+\begin{equation}
+\nu = H'/h,
+\eqn{30}
+\end{equation}
+% Source PDF 134
+\origpage{120}%
+their wavelength is
+\begin{equation}
+\lambda = h/(p_x'^2+p_y'^2+p_z'^2)^{\half} = h/P',
+\eqn{31}
+\end{equation}
+$P'$ being the length of the vector $(p_x', p_y', p_z')$, and their motion is in the direction specified by the vector $(p_x', p_y', p_z')$ with the velocity
+\begin{equation}
+\lambda\nu = H'/P' = c^2/v',
+\eqn{32}
+\end{equation}
+$v'$ being the velocity of the particle corresponding to the momentum $(p_x', p_y', p_z')$ as given by formula \er{26}. Equations \er{30}, \er{31}, and \er{32} are easily seen to hold in all Lorentz frames of reference, the expression on the right-hand side of \er{29} being, in fact, relativistically invariant with $p_x', p_y', p_z'$ and $H'$ as the components of a 4-vector. These properties of relativistic invariance led de Broglie, before the discovery of quantum mechanics, to postulate the existence of waves of the form \er{29} associated with the motion of any particle. They are therefore known as \emph{de Broglie waves}.
+
+In the limiting case when the mass $m$ is made to tend to zero, the classical velocity of the particle $v$ becomes equal to $c$ and hence, from \er{32}, the wave velocity also becomes $c$. The waves are then like the light-waves associated with a photon, with the difference that they contain no reference to the polarization and involve a complex exponential instead of sines and cosines. Formulas \er{30} and \er{31} are still valid, connecting the frequency of the light-waves with the energy of the photon and the wavelength of the light-waves with the momentum of the photon.
+
+For the state represented by \er{29}, the probability of the particle being found in any specified small volume when an observation of its position is made is independent of where the volume is. This provides an example of Heisenberg's principle of uncertainty, the state being one for which the momentum is accurately given and for which, in consequence, the position is completely unknown. Such a state is, of course, a limiting case which never occurs in practice. The states usually met with in practice are those represented by wave packets, which may be formed by superposing a number of waves of the type \er{29} belonging to slightly different values of $(p_x', p_y', p_z')$, as discussed in \sr{24}. The ordinary formula in hydrodynamics for the velocity of such a wave packet, i.e.\ the \emph{group velocity} of the waves, is
+\begin{equation}
+\frac{d\nu}{d(1/\lambda)}
+\eqn{33}
+\end{equation}
+% Source PDF 135
+\origpage{121}%
+which gives, from \er{30} and \er{31}
+\begin{equation}
+\od{H'}{P'} = c\od{}{P'}(m^2c^2+P'^2)^{\half} = \frac{c^2P'}{H'} = v'.
+\eqn{34}
+\end{equation}
+This is just the velocity of the particle. The wave packet moves in the same direction and with the same velocity as the particle moves in classical mechanics.
+
+\sect{31}{The motion of wave packets}
+The result just deduced for a free particle is an example of a general principle. For any dynamical system with a classical analogue, a state for which the classical description is valid as an approximation is represented in quantum mechanics by a wave packet, all the coordinates and momenta having approximate numerical values, whose accuracy is limited by Heisenberg's principle of uncertainty. Now Schrödinger's wave equation fixes how such a wave packet varies with time, so in order that the classical description may remain valid, the wave packet should remain a wave packet and should move according to the laws of classical dynamics. We shall verify that this is so.
+
+We take a dynamical system having a classical analogue and let its Hamiltonian be $H(q_r, p_r)$ $(r = 1, 2,\dots, n)$. The corresponding classical dynamical system will have as Hamiltonian $H_c(q_r, p_r)$ say, obtained by putting ordinary algebraic variables for the $q_r$ and $p_r$ in $H(q_r, p_r)$ and making $\hbar \to 0$ if it occurs in $H(q_r, p_r)$. The classical Hamiltonian $H_c$ is, of course, a real function of its variables. It is usually a quadratic function of the momenta $p_r$, but not always so, the relativistic theory of a free particle being an example where it is not. The following argument is valid for $H_c$ any algebraic function of the $p$'s.
+
+We suppose that the time-dependent wave function in Schrödinger's representation is of the form
+\begin{equation}
+\psi(qt) = Ae^{iS/\hbar},
+\eqn{35}
+\end{equation}
+where $A$ and $S$ are real functions of the $q$'s and $t$ which do not vary very rapidly with their arguments. The wave function is then of the form of waves, with $A$ and $S$ determining the amplitude and phase respectively. Schrödinger's wave equation \er{7} gives
+\[
+i\hbar\pd{}{t}Ae^{iS/\hbar}\stket = H(q_r, p_r)Ae^{iS/\hbar}\stket
+\]
+or
+\begin{equation}
+\left\{i\hbar\pd{A}{t}-A\pd{S}{t}\right\}\stket = e^{-iS/\hbar}H(q_r, p_r)Ae^{iS/\hbar}\stket.
+\eqn{36}
+\end{equation}
+% Source PDF 136
+\origpage{122}%
+Now $e^{-iS/\hbar}$ is evidently a unitary linear operator and may be used for $U$ in equation \er[IV]{70} of \sr{26} to give us a unitary transformation. The $q$'s remain unchanged by this transformation, each $p_r$ goes over into
+\[
+e^{-iS/\hbar}p_re^{iS/\hbar} = p_r+\partial S/\partial q_r,
+\]
+with the help of \er[IV]{31} of \sr{22}, and $H$ goes over into
+\[
+e^{-iS/\hbar}H(q_r, p_r)e^{iS/\hbar} = H(q_r, p_r+\partial S/\partial q_r),
+\]
+since algebraic relations are preserved by the transformation. Thus \er{36} becomes
+\begin{equation}
+\left\{i\hbar\pd{A}{t}-A\pd{S}{t}\right\}\stket = H\left(q_r, p_r+\pd{S}{q_r}\right)A\stket.
+\eqn{37}
+\end{equation}
+Let us now suppose that $\hbar$ can be counted as small and let us neglect terms involving $\hbar$ in \er{37}. This involves neglecting the $p_r$'s that occur in $H$ in \er{37}, since each $p_r$ is equivalent to the operator $-i\hbar\,\partial/\partial q_r$ operating on the functions of the $q$'s to the right of it. The surviving terms give
+\begin{equation}
+-\pd{S}{t} = H_c\left(q_r, \pd{S}{q_r}\right).
+\eqn{38}
+\end{equation}
+This is a differential equation which the phase function $S$ has to satisfy. The equation is determined by the classical Hamiltonian function $H_c$ and is known as the \emph{Hamilton-Jacobi equation} in classical dynamics. It allows $S$ to be real and so shows that the assumption of the wave form \er{35} does not lead to an inconsistency.
+
+To obtain an equation for $A$, we must retain the terms in \er{37} which are linear in $\hbar$ and see what they give. A direct evaluation of these terms is rather awkward in the case of a general function $H$, and we can get the result we require more easily by first multiplying both sides of \er{37} by the bra vector $\stbra Af$, where $f$ is an arbitrary real function of the $q$'s. This gives
+\[
+\stbra Af\left\{i\hbar\pd{A}{t}-A\pd{S}{t}\right\}\stket = \stbra AfH\left(q_r, p_r+\pd{S}{q_r}\right)A\stket.
+\]
+The conjugate complex equation is
+\[
+\stbra Af\left\{-i\hbar\pd{A}{t}-A\pd{S}{t}\right\}\stket = \stbra AH\left(q_r, p_r+\pd{S}{q_r}\right)fA\stket.
+\]
+Subtracting and dividing out by $i\hbar$, we obtain
+\begin{equation}
+2\stbra Af\pd{A}{t}\stket = \stbra A\left[f, H\left(q_r, p_r+\pd{S}{q_r}\right)\right]A\stket.
+\eqn{39}
+\end{equation}
+% Source PDF 137
+\origpage{123}%
+We now have to evaluate the P.B.
+\[
+[f, H(q_r, p_r+\partial S/\partial q_r)].
+\]
+Our assumption that $\hbar$ can be counted as small enables us to expand $H(q_r, p_r+\partial S/\partial q_r)$ as a power series in the $p$'s. The terms of zero degree will contribute nothing to the P.B. The terms of the first degree in the $p$'s give a contribution to the P.B.\ which can be evaluated most easily with the help of the classical formula \er[IV]{1} of \sr{21} (this formula being valid also in the quantum theory if $u$ is independent of the $p$'s and $v$ is linear in the $p$'s). The amount of this contribution is
+\[
+\sum_s\pd{f}{q_s}\left[\pd{H(q_r, p_r)}{p_s}\right]_{p_r=\partial S/\partial q_r},
+\]
+the notation meaning that we must substitute $\partial S/\partial q_r$ for each $p_r$ in the function $[\;\;]$ of the $q$'s and $p$'s, so as to obtain a function of the $q$'s only. The terms of higher degree in the $p$'s give contributions to the P.B.\ which vanish when $\hbar \to 0$. Thus \er{39} becomes, with neglect of terms involving $\hbar$, which is equivalent to the neglect of $\hbar^2$ in \er{37},
+\begin{equation}
+\stbra f\pd{A^2}{t}\stket = \stbra A^2\sum_s\pd{f}{q_s}\left[\pd{H_c(q_r, p_r)}{p_s}\right]_{p_r=\partial S/\partial q_r}\stket.
+\eqn{40}
+\end{equation}
+Now if $a(q)$ and $b(q)$ are any two functions of the $q$'s, formula \er[III]{64} of \sr{20} gives
+\[
+\stbra a(q)b(q)\stket = \int a(q')\,dq'\,b(q'),
+\]
+and so
+\begin{equation}
+\stbra a(q)\pd{b(q)}{q_r}\stket = -\stbra\pd{a(q)}{q_r}b(q)\stket,
+\eqn{41}
+\end{equation}
+provided $a(q)$ and $b(q)$ satisfy suitable boundary conditions, as discussed in \S\S\,22 and 23. Hence \er{40} may be written
+\[
+\stbra f\pd{A^2}{t}\stket = -\stbra f\sum_s\pd{}{q_s}\left\{A^2\left[\pd{H_c(q_r, p_r)}{p_s}\right]_{p_r=\partial S/\partial q_r}\right\}\stket.
+\]
+Since this holds for an arbitrary real function $f$, we must have
+\begin{equation}
+\pd{A^2}{t} = -\sum_s\pd{}{q_s}\left\{A^2\left[\pd{H_c(q_r, p_r)}{p_s}\right]_{p_r=\partial S/\partial q_r}\right\}.
+\eqn{42}
+\end{equation}
+
+This is the equation for the amplitude $A$ of the wave function. To get an understanding of its significance, let us suppose we have a fluid moving in the space of the variables $q$, the density of the fluid at any point and time being $A^2$ and its velocity being
+\begin{equation}
+\od{q_s}{t} = \left[\pd{H_c(q_r, p_r)}{p_s}\right]_{p_r=\partial S/\partial q_r}.
+\eqn{43}
+\end{equation}
+% Source PDF 138
+\origpage{124}%
+Equation \er{42} is then just the equation of conservation for such a fluid. The motion of the fluid is determined by the function $S$ satisfying \er{38}, there being one possible motion for each solution of \er{38}.
+
+For a given $S$, let us take a solution of \er{42} for which at some definite time the density $A^2$ vanishes everywhere outside a certain small region. We may suppose this region to move with the fluid, its velocity at each point being given by \er{43}, and then the equation of conservation \er{42} will require the density always to vanish outside the region. There is a limit to how small the region may be, imposed by the approximation we made in neglecting $\hbar$ in \er{39}. This approximation is valid only provided
+\[
+\hbar\pd{}{q_r}A \ll \pd{S}{q_r}A,
+\]
+or
+\[
+\frac{1}{A}\pd{A}{q_r} \ll \frac{1}{\hbar}\pd{S}{q_r},
+\]
+which requires that $A$ shall vary by an appreciable fraction of itself only through a range of the $q$'s in which $S$ varies by many times $\hbar$, i.e.\ a range consisting of many wavelengths of the wave function \er{35}. Our solution is then a wave packet of the type discussed in \sr{24} and remains so for all time.
+
+We thus get a wave function representing a state of motion for which the coordinates and momenta have approximate numerical values throughout all time. Such a state of motion in quantum theory corresponds to the states with which classical theory deals. The motion of our wave packet is determined by equations \er{38} and \er{43}. From these we get, defining $p_s$ as $\partial S/\partial q_s$,
+\begin{align}
+\od{p_s}{t} = \od{}{t}\pd{S}{q_s} &= \frac{\partial^2S}{\partial t\partial q_s}+\sum_u\frac{\partial^2S}{\partial q_u\,\partial q_s}\od{q_u}{t} \notag\\
+&= -\pd{}{q_s}H_c\left(q_r, \pd{S}{q_r}\right)+\sum_u\frac{\partial^2S}{\partial q_u\,\partial q_s}\pd{H_c(q_r, p_r)}{p_u} \notag\\
+&= -\pd{H_c(q_r, p_r)}{q_s},
+\eqn{44}
+\end{align}
+where in the last line the $p$'s are counted as independent of the $q$'s before the partial differentiation. Equations \er{43} and \er{44} are just the classical equations of motion in Hamiltonian form and show that the wave packet moves according to the laws of classical mechanics.
+% Source PDF 139
+\origpage{125}%
+We see in this way how the classical equations of motion are derivable from the quantum theory as a limiting case.
+
+By a more accurate solution of the wave equation one can show that the accuracy with which the coordinates and momenta simultaneously have numerical values cannot remain permanently as favourable as the limit allowed by Heisenberg's principle of uncertainty, equation \er[IV]{56} of \sr{24}, but if it is initially so it will become less favourable, the wave packet undergoing a spreading.\fn{See Kennard, \emph{Z. f. Physik}, \textbf{44} (1927), 344; Darwin, \emph{Proc. Roy. Soc.}\ A, \textbf{117} (1927), 258.}
+
+\sect[The action principle]{32}{The action principle\fn{This section may be omitted by the student who is not specially concerned with higher dynamics.}}
+Equation \er{10} shows that the Heisenberg dynamical variables at time $t$, $v_t$, are connected with their values at time $t_0$, $v_{t_0}$, or $v$, by a unitary transformation. The Heisenberg variables at time $t+\delta t$ are connected with their values at time $t$ by an infinitesimal unitary transformation, as is shown by the equation of motion \er{11} or \er{13}, which gives the connexion between $v_{t+\delta t}$ and $v_t$ of the form of \er[IV]{79} or \er[IV]{80} of \sr{26} with $H_t$ for $F$ and $\delta t/\hbar$ for $\epsilon$. The variation with time of the Heisenberg dynamical variables may thus be looked upon as the continuous unfolding of a unitary transformation. In classical mechanics the dynamical variables at time $t+\delta t$ are connected with their values at time $t$ by an infinitesimal contact transformation and the whole motion may be looked upon as the continuous unfolding of a contact transformation. We have here the mathematical foundation of the analogy between the classical and quantum equations of motion, and can develop it to bring out the quantum analogue of all the main features of the classical theory of dynamics.
+
+Suppose we have a representation in which the complete set of commuting observables $\xi$ are diagonal, so that a basic bra is $\bra{\xi'}$. We can introduce a second representation in which the basic bras are
+\begin{equation}
+\bra{\xi'^{*}} = \bra{\xi'}T.
+\eqn{45}
+\end{equation}
+The new basic bras depend on the time $t$ and give us a moving representation, like a moving system of axes in an ordinary vector space. Comparing \er{45} with the conjugate imaginary of \er{8}, we see that the new basic vectors are just the transforms in the Heisenberg picture of the original basic vectors in the Schrödinger picture, and hence they must be connected with the Heisenberg dynamical
+% Source PDF 140
+\origpage{126}%
+variables $v_t$ in the same way in which the original basic vectors are connected with the Schrödinger dynamical variables $v$. In particular, each $\bra{\xi'^{*}}$ must be an eigenvector of the $\xi_t$'s belonging to the eigenvalues $\xi'$. It may therefore be written $\bra{\xi_t'}$, with the understanding that the numbers $\xi_t'$ are the same eigenvalues of the $\xi_t$'s that the $\xi'$'s are of the $\xi$'s. From \er{45} we get
+\begin{equation}
+\braket{\xi_t'}{\xi''} = \me{\xi'}{T}{\xi''},
+\eqn{46}
+\end{equation}
+showing that the transformation function is just the representative of $T$ in the original representation.
+
+Differentiating \er{45} with respect to $t$ and using \er{6}, we get
+\[
+i\hbar\od{}{t}\bra{\xi_t'} = i\hbar\bra{\xi'}\od{T}{t} = \bra{\xi'}HT = \bra{\xi_t'}H_t
+\]
+with the help of \er{12}. Multiplying on the right by any ket $\ket{a}$ independent of $t$, we get
+\begin{equation}
+i\hbar\od{}{t}\braket{\xi_t'}{a} = \me{\xi_t'}{H_t}{a} = \int\me{\xi_t'}{H_t}{\xi_t''}\,d\xi_t''\,\braket{\xi_t''}{a},
+\eqn{47}
+\end{equation}
+if we take for definiteness the case of continuous eigenvalues for the $\xi$'s. Now equation \er{5}, written in terms of representatives, reads
+\begin{equation}
+i\hbar\od{}{t}\braket{\xi'}{Pt} = \int\me{\xi'}{H}{\xi''}\,d\xi''\,\braket{\xi''}{Pt}.
+\eqn{48}
+\end{equation}
+Since $\me{\xi_t'}{H_t}{\xi_t''}$ is the same function of the variables $\xi_t'$ and $\xi_t''$ that $\me{\xi'}{H}{\xi''}$ is of $\xi'$ and $\xi''$, equations \er{47} and \er{48} are of precisely the same form, with the variables $\xi_t', \xi_t''$ in \er{47} playing the role of the variables $\xi'$ and $\xi''$ in \er{48} and the function $\braket{\xi_t'}{a}$ playing the role of the function $\braket{\xi'}{Pt}$. We can thus look upon \er{47} as a form of Schrödinger's wave equation, with the function $\braket{\xi_t'}{a}$ of the variables $\xi_t'$ as the wave function. In this way \emph{Schrödinger's wave equation appears in a new light, as the condition on the representative, in the moving representation with the Heisenberg variables $\xi_t$ diagonal, of the fixed ket corresponding to a state in the Heisenberg picture}. The function $\braket{\xi_t'}{a}$ owes its variation with time to its left factor $\bra{\xi_t'}$, in contradistinction to the function $\braket{\xi'}{Pt}$, which owes its variation with time to its right factor $\ket{Pt}$.
+
+If we put $\ket{a} = \ket{\xi''}$ in \er{47}, we get
+\begin{equation}
+i\hbar\od{}{t}\braket{\xi_t'}{\xi''} = \int\me{\xi_t'}{H_t}{\xi_t'''}\,d\xi_t'''\,\braket{\xi_t'''}{\xi''},
+\eqn{49}
+\end{equation}
+% Source PDF 141
+\origpage{127}%
+showing that the transformation function $\braket{\xi_t'}{\xi''}$ satisfies Schrödinger's wave equation. Now $\xi_{t_0} = \xi$, so we must have
+\begin{equation}
+\braket{\xi_{t_0}'}{\xi''} = \delta(\xi_{t_0}'-\xi''),
+\eqn{50}
+\end{equation}
+the $\delta$ function here being understood as the product of a number of factors, one for each $\xi$-variable, such as occurs for the variables $\xi_{v+1},\dots, \xi_u$ on the right-hand side of equation \er[III]{34} of \sr{16}. Thus the transformation function $\braket{\xi_t'}{\xi''}$ is that solution of Schrödinger's wave equation for which the $\xi$'s certainly have the values $\xi''$ at time $t_0$. The square of its modulus, $|\braket{\xi_t'}{\xi''}|^2$, is the relative probability of the $\xi$'s having the values $\xi_t'$ at time $t > t_0$ if they certainly have the values $\xi''$ at time $t_0$. We may write $\braket{\xi_t'}{\xi''}$ as $\braket{\xi_t'}{\xi_{t_0}''}$ and consider it as depending on $t_0$ as well as on $t$. To get its dependence on $t_0$ we take the conjugate complex of equation \er{49}, interchange $t$ and $t_0$ and also interchange single primes and double primes. This gives
+\begin{equation}
+-i\hbar\od{}{t_0}\braket{\xi_t'}{\xi_{t_0}''} = \int\braket{\xi_t'}{\xi_{t_0}'''}\,d\xi_{t_0}'''\,\me{\xi_{t_0}'''}{H_{t_0}}{\xi_{t_0}''}.
+\eqn{51}
+\end{equation}
+
+The foregoing discussion of the transformation function $\braket{\xi_t'}{\xi''}$ is valid with the $\xi$'s any complete set of commuting observables. The equations were written down for the case of the $\xi$'s having continuous eigenvalues, but they would still be valid if any of the $\xi$'s have discrete eigenvalues, provided the necessary formal changes are made in them. Let us now take a dynamical system having a classical analogue and let us take the $\xi$'s to be the coordinates $q$. Put
+\begin{equation}
+\braket{q_t'}{q''} = e^{iS/\hbar}
+\eqn{52}
+\end{equation}
+and so define the function $S$ of the variables $q_t', q''$. This function also depends explicitly on $t$. \er{52} is a solution of Schrödinger's wave equation and, if $\hbar$ can be counted as small, it can be handled in the same way as \er{35} was. The $S$ of \er{52} differs from the $S$ of \er{35} on account of there being no $A$ in \er{52}, which makes the $S$ of \er{52} complex, but the real part of this $S$ equals the $S$ of \er{35} and its pure imaginary part is of the order $\hbar$. Thus, in the limit $\hbar \to 0$, the $S$ of \er{52} will equal that of \er{35} and will therefore satisfy, corresponding to \er{38},
+\begin{equation}
+-\partial S/\partial t = H_c(q_{rt}', p_{rt}'),
+\eqn{53}
+\end{equation}
+where
+\begin{equation}
+p_{rt}' = \partial S/\partial q_{rt}',
+\eqn{54}
+\end{equation}
+and $H_c$ is the Hamiltonian of the classical analogue of our quantum dynamical system. But \er{52} is also a solution of \er{51} with $q$'s for $\xi$'s,
+% Source PDF 142
+\origpage{128}%
+which is the conjugate complex of Schrödinger's wave equation in the variables $q''$ or $q_{t_0}''$. This causes $S$ to satisfy also\fn{For a more accurate comparison of transformation functions with classical theory, see Van Vleck, \emph{Proc. Nat. Acad.}\ \textbf{14}, 178.}
+\begin{equation}
+\partial S/\partial t_0 = H_c(q_r'', p_r''),
+\eqn{55}
+\end{equation}
+where
+\begin{equation}
+p_r'' = -\partial S/\partial q_r''.
+\eqn{56}
+\end{equation}
+
+The solution of the Hamilton-Jacobi equations \er{53}, \er{55} is the action function of classical mechanics for the time interval $t_0$ to $t$, i.e.\ it is the time integral of the Lagrangian $L$,
+\begin{equation}
+S = \int\limits_{t_0}^{t}L(t')\,dt'.
+\eqn{57}
+\end{equation}
+Thus \emph{the $S$ defined by \er{52} is the quantum analogue of the classical action function and equals it in the limit $\hbar \to 0$}. To get the quantum analogue of the classical Lagrangian, we pass to the case of an infinitesimal time interval by putting $t = t_0+\delta t$ and we then have $\braket{q_{t_0+\delta t}'}{q_{t_0}''}$ as the analogue of $e^{iL(t_0)\delta t/\hbar}$. For the sake of the analogy, one should consider $L(t_0)$ as a function of the coordinates $q'$ at time $t_0+\delta t$ and the coordinates $q''$ at time $t_0$, rather than as a function of the coordinates and velocities at time $t_0$, as one usually does.
+
+The principle of least action in classical mechanics says that the action function \er{57} remains stationary for small variations of the trajectory of the system which do not alter the end points, i.e.\ for small variations of the $q$'s at all intermediate times between $t_0$ and $t$ with $q_{t_0}$ and $q_t$ fixed. Let us see what it corresponds to in the quantum theory.
+
+Put
+\begin{equation}
+\exp\left\{i\int\limits_{t_a}^{t_b}L(t)\,dt/\hbar\right\} = \exp\{iS(t_b, t_a)/\hbar\} = B(t_b, t_a),
+\eqn{58}
+\end{equation}
+so that $B(t_b, t_a)$ corresponds to $\braket{q_{t_b}'}{q_{t_a}'}$ in the quantum theory. (We here allow $q_{t_a}'$ and $q_{t_b}'$ to denote different eigenvalues of $q_{t_a}$ and $q_{t_b}$, to save having to introduce a large number of primes into the analysis.) Now suppose the time interval $t_0 \to t$ to be divided up into a large number of small time intervals $t_0 \to t_1$, $t_1 \to t_2$,\dots, $t_{m-1} \to t_m$, $t_m \to t$, by the introduction of a sequence of intermediate times $t_1, t_2,\dots, t_m$. Then
+\begin{equation}
+B(t, t_0) = B(t, t_m)B(t_m, t_{m-1})\dots B(t_2, t_1)B(t_1, t_0).
+\eqn{59}
+\end{equation}
+The corresponding quantum equation, which follows from the property of basic vectors \er[III]{35} of \sr{16}, is
+\begin{equation}
+\braket{q_t'}{q_0'} = \int\!\!\int\dots\int\braket{q_t'}{q_m'}\,dq_m'\braket{q_m'}{q_{m-1}'}\,dq_{m-1}'\dots\braket{q_2'}{q_1'}\,dq_1'\braket{q_1'}{q_0'},
+\eqn{60}
+\end{equation}
+% Source PDF 143
+\origpage{129}%
+$q_k'$ being written for $q_{t_k}'$ for brevity. At first sight there does not seem to be any close correspondence between \er{59} and \er{60}. We must, however, analyse the meaning of \er{59} rather more carefully. We must regard each factor $B$ as a function of the $q$'s at the two ends of the time interval to which it refers. This makes the right-hand side of \er{59} a function, not only of $q_t$ and $q_{t_0}$, but also of all the intermediate $q$'s. Equation \er{59} is valid only when we substitute for the intermediate $q$'s in its right-hand side their values for the real trajectory, small variations in which values leave $S$ stationary and therefore also, from \er{58}, leave $B(t, t_0)$ stationary. It is the process of substituting these values for the intermediate $q$'s which corresponds to the integrations over all values for the intermediate $q'$'s in \er{60}. The quantum analogue of the action principle is thus absorbed in the composition law \er{60} and the classical requirement that the values of the intermediate $q$'s shall make $S$ stationary corresponds to the condition in quantum mechanics that all values of the intermediate $q'$'s are important in proportion to their contribution to the integral in \er{60}.
+
+Let us see how \er{59} can be a limiting case of \er{60} for $\hbar$ small. We must suppose the integrand in \er{60} to be of the form $e^{iF/\hbar}$, where $F$ is a function of $q_0', q_1', q_2',\dots, q_m', q_t'$ which remains continuous as $\hbar$ tends to zero, so that the integrand is a rapidly oscillating function when $\hbar$ is small. The integral of such a rapidly oscillating function will be extremely small, except for the contribution arising from a region in the domain of integration where comparatively large variations in the $q_k'$ produce only very small variations in $F$. Such a region must be the neighbourhood of a point where $F$ is stationary for small variations of the $q_k'$. Thus the integral in \er{60} is determined essentially by the value of the integrand at a point where the integrand is stationary for small variations of the intermediate $q'$'s, and so \er{60} goes over into \er{59}.
+
+Equations \er{54} and \er{56} express that the variables $q_t', p_t'$ are connected with the variables $q'', p''$ by a contact transformation and are one of the standard forms of writing the equations of a contact transformation. There is an analogous form for writing the equations of a unitary transformation in quantum mechanics. We get from \er{52}, with the help of \er[IV]{45} of \sr{22},
+\begin{equation}
+\me{q_t'}{p_{rt}}{q''} = -i\hbar\pd{}{q_{rt}'}\braket{q_t'}{q''} = \pd{S(q_t', q'')}{q_{rt}'}\braket{q_t'}{q''}.
+\eqn{61}
+\end{equation}
+% Source PDF 144
+\origpage{130}%
+Similarly, with the help of \er[IV]{46} of \sr{22},
+\begin{equation}
+\me{q_t'}{p_r}{q''} = i\hbar\pd{}{q_r''}\braket{q_t'}{q''} = -\pd{S(q_t', q'')}{q_r''}\braket{q_t'}{q''}.
+\eqn{62}
+\end{equation}
+From the general definition of functions of commuting observables, we have
+\begin{equation}
+\me{q_t'}{f(q_t)g(q)}{q''} = f(q_t')g(q'')\braket{q_t'}{q''},
+\eqn{63}
+\end{equation}
+where $f(q_t)$ and $g(q)$ are functions of the $q_t$'s and $q$'s respectively. Let $G(q_t, q)$ be any function of the $q_t$'s and $q$'s consisting of a sum or integral of terms each of the form $f(q_t)g(q)$, so that all the $q_t$'s in $G$ occur to the left of all the $q$'s. Such a function we call \emph{well ordered}. Applying \er{63} to each of the terms in $G$ and adding or integrating, we get
+\[
+\me{q_t'}{G(q_t, q)}{q''} = G(q_t', q'')\braket{q_t'}{q''}.
+\]
+Now let us suppose each $p_{rt}$ and $p_r$ can be expressed as a well-ordered function of the $q_t$'s and $q$'s and write these functions $p_{rt}(q_t, q), p_r(q_t, q)$. Putting these functions for $G$, we get
+\begin{align*}
+\me{q_t'}{p_{rt}}{q''} &= p_{rt}(q_t', q'')\braket{q_t'}{q''}, \\
+\me{q_t'}{p_r}{q''} &= p_r(q_t', q'')\braket{q_t'}{q''}.
+\end{align*}
+Comparing these equations with \er{61} and \er{62} respectively, we see that
+\[
+p_{rt}(q_t', q'') = \pd{S(q_t', q'')}{q_{rt}'}, \qquad p_r(q_t', q'') = -\pd{S(q_t', q'')}{q_r''}
+\]
+This means that
+\begin{equation}
+p_{rt} = \pd{S(q_t, q)}{q_{rt}}, \qquad p_r = -\pd{S(q_t, q)}{q_r},
+\eqn{64}
+\end{equation}
+provided the right-hand sides of \er{64} are written as well-ordered functions.
+
+These equations are of the same form as \er{54} and \er{56}, but refer to the non-commuting quantum variables $q_t, q$ instead of the ordinary algebraic variables $q_t', q''$. They show how the conditions for a unitary transformation between quantum variables are analogous to the conditions for a contact transformation between classical variables. The analogy is not complete, however, because the classical $S$ must be real and there is no simple condition corresponding to this for the $S$ of \er{64}.
+
+\sect{33}{The Gibbs ensemble}
+In our work up to the present we have been assuming all along that our dynamical system at each instant of time is in a definite state, that is to say, its motion is specified as completely and accurately as is possible without conflicting with the general principles of the theory.
+% Source PDF 145
+\origpage{131}%
+In the classical theory this would mean, of course, that all the coordinates and momenta have specified values. Now we may be interested in a motion which is specified to a lesser extent than this maximum possible. The present section will be devoted to the methods to be used in such a case.
+
+The procedure in classical mechanics is to introduce what is called a \emph{Gibbs ensemble}, the idea of which is as follows. We consider all the dynamical coordinates and momenta as Cartesian coordinates in a certain space, the \emph{phase space}, whose number of dimensions is twice the number of degrees of freedom of the system. Any state of the system can then be represented by a point in this space. This point will move according to the classical equations of motion \er{14}. Suppose, now, that we are not given that the system is in a definite state at any time, but only that it is in one or other of a number of possible states according to a definite probability law. We should then be able to represent it by a fluid in the phase space, the mass of fluid in any volume of the phase space being the total probability of the system being in any state whose representative point lies in that volume. Each particle of the fluid will be moving according to the equations of motion \er{14}. If we introduce the density $\rho$ of the fluid at any point, equal to the probability per unit volume of phase space of the system being in the neighbourhood of the corresponding state, we shall have the equation of conservation
+\begin{align}
+\pd{\rho}{t} &= -\sum_r\left\{\pd{}{q_r}\left(\rho\od{q_r}{t}\right)+\pd{}{p_r}\left(\rho\od{p_r}{t}\right)\right\} \notag\\
+&= -\sum_r\left\{\pd{}{q_r}\left(\rho\pd{H}{p_r}\right)-\pd{}{p_r}\left(\rho\pd{H}{q_r}\right)\right\} \notag\\
+&= -[\rho, H].
+\eqn{65}
+\end{align}
+This may be considered as the equation of motion for the fluid, since it determines the density $\rho$ for all time if $\rho$ is given initially as a function of the $q$'s and $p$'s. It is, apart from the minus sign, of the same form as the ordinary equation of motion \er{15} for a dynamical variable.
+
+The requirement that the total probability of the system being in any state shall be unity gives us a normalizing condition for $\rho$
+\begin{equation}
+\iint\rho\,dqdp = 1,
+\eqn{66}
+\end{equation}
+the integration being over the whole of phase space and the single
+% Source PDF 146
+\origpage{132}%
+differential $dq$ or $dp$ being written to denote the product of all the $dq$'s or $dp$'s. If $\beta$ denotes any function of the dynamical variables, the average value of $\beta$ will be
+\begin{equation}
+\iint\beta\rho\,dqdp.
+\eqn{67}
+\end{equation}
+It makes only a trivial alteration in the theory, but often facilitates discussion, if we work with a density $\rho$ differing from the above one by a positive constant factor, $k$ say, so that we have instead of \er{66}
+\[
+\iint\rho\,dqdp = k.
+\]
+With this density we can picture the fluid as representing a number $k$ of similar dynamical systems, all following through their motions independently in the same place, without any mutual disturbance or interaction. The density at any point would then be the probable or average number of systems in the neighbourhood of any state per unit volume of phase space, and expression \er{67} would give the average total value of $\beta$ for all the systems. Such a set of dynamical systems, which is the ensemble introduced by Gibbs, is usually not realizable in practice, except as a rough approximation, but it forms all the same a useful theoretical abstraction.
+
+We shall now see that there exists a corresponding density $\rho$ in quantum mechanics, having properties analogous to the above. It was first introduced by von Neumann. Its existence is rather surprising in view of the fact that phase space has no meaning in quantum mechanics, there being no possibility of assigning numerical values simultaneously to the $q$'s and $p$'s.
+
+We consider a dynamical system which is at a certain time in one or other of a number of possible states according to some given probability law. These states may be either a discrete set or a continuous range, or both together. We shall here take for definiteness the case of a discrete set and suppose them labelled by a parameter $m$. Let the normalized ket vectors corresponding to them be $\ket{m}$ and let the probability of the system being in the $m$th state be $P_m$. We then define the quantum density $\rho$ by
+\begin{equation}
+\rho = \sum_m\ket{m}P_m\bra{m}.
+\eqn{68}
+\end{equation}
+Let $\rho'$ be any eigenvalue of $\rho$ and $\ket{\rho'}$ an eigenket belonging to this eigenvalue. Then
+\[
+\sum_m\ket{m}P_m\braket{m}{\rho'} = \rho\ket{\rho'} = \rho'\ket{\rho'}
+\]
+% Source PDF 147
+\origpage{133}%
+so that
+\[
+\sum_m\braket{\rho'}{m}P_m\braket{m}{\rho'} = \rho'\braket{\rho'}{\rho'}
+\]
+or
+\[
+\sum_mP_m|\braket{m}{\rho'}|^2 = \rho'\braket{\rho'}{\rho'}.
+\]
+Now $P_m$, being a probability, can never be negative. It follows that $\rho'$ cannot be negative. Thus $\rho$ has no negative eigenvalues, in analogy with the fact that the classical density $\rho$ is never negative.
+
+Let us now obtain the equation of motion for our quantum $\rho$. In Schrödinger's picture the kets and bras in \er{68} will vary with the time in accordance with Schrödinger's equation \er{5} and the conjugate imaginary of this equation, while the $P_m$'s will remain constant, since the system, so long as it is left undisturbed, cannot change over from a state corresponding to one ket satisfying Schrödinger's equation to a state corresponding to another. We thus have
+\begin{align}
+i\hbar\od{\rho}{t} &= \sum_mi\hbar\left\{\frac{d\ket{m}}{dt}P_m\bra{m}+\ket{m}P_m\frac{d\bra{m}}{dt}\right\} \notag\\
+&= \sum_m\{H\ket{m}P_m\bra{m}-\ket{m}P_m\bra{m}H\} \notag\\
+&= H\rho-\rho H.
+\eqn{69}
+\end{align}
+This is the quantum analogue of the classical equation of motion \er{65}. Our quantum $\rho$, like the classical one, is determined for all time if it is given initially.
+
+From the assumption of \sr{12}, the average value of any observable $\beta$ when the system is in the state $m$ is $\me{m}{\beta}{m}$. Hence if the system is distributed over the various states $m$ according to the probability law $P_m$, the average value of $\beta$ will be $\sum\limits_m P_m\me{m}{\beta}{m}$. If we introduce a representation with a discrete set of basic ket vectors $\ket{\xi'}$ say, this equals
+\begin{align}
+\sum_{m\xi'}P_m\braket{m}{\xi'}\me{\xi'}{\beta}{m} &= \sum_{\xi'm}\me{\xi'}{\beta}{m}P_m\braket{m}{\xi'} \notag\\
+&= \sum_{\xi'}\me{\xi'}{\beta\rho}{\xi'} = \sum_{\xi'}\me{\xi'}{\rho\beta}{\xi'},
+\eqn{70}
+\end{align}
+the last step being easily verified with the law of matrix multiplication, equation \er[III]{44} of \sr{17}. The expressions \er{70} are the analogue of the expression \er{67} of the classical theory. Whereas in the classical theory we have to multiply $\beta$ by $\rho$ and take the integral of the product over all phase space, in the quantum theory we have to multiply $\beta$ by $\rho$, with the factors in either order, and take the
+% Source PDF 148
+\origpage{134}%
+diagonal sum of the product in a representation. If the representation involves a continuous range of basic vectors $\ket{\xi'}$, we get instead of \er{70}
+\begin{equation}
+\int\me{\xi'}{\beta\rho}{\xi'}\,d\xi' = \int\me{\xi'}{\rho\beta}{\xi'}\,d\xi',
+\eqn{71}
+\end{equation}
+so that we must carry through a process of `integrating along the diagonal' instead of summing the diagonal elements. We shall define \er{71} to be the diagonal sum of $\beta\rho$ in the continuous case. It can easily be verified, from the properties of transformation functions \er[III]{56} of \sr{18}, that the diagonal sum is the same for all representations.
+
+From the condition that the $\ket{m}$'s are normalized we get, with discrete $\xi'$'s
+\begin{equation}
+\sum_{\xi'}\me{\xi'}{\rho}{\xi'} = \sum_{\xi'm}\braket{\xi'}{m}P_m\braket{m}{\xi'} = \sum_mP_m = 1,
+\eqn{72}
+\end{equation}
+since the total probability of the system being in any state is unity. This is the analogue of equation \er{66}. The probability of the system being in the state $\xi'$, or the probability of the observables $\xi$ which are diagonal in the representation having the values $\xi'$, is, according to the rule for interpreting representatives of kets \er[III]{51} of \sr{18},
+\begin{equation}
+\sum_m|\braket{\xi'}{m}|^2P_m = \me{\xi'}{\rho}{\xi'},
+\eqn{73}
+\end{equation}
+which gives us a meaning for each term in the sum on the left-hand side of \er{72}. For continuous $\xi'$'s, the right-hand side of \er{73} gives the probability of the $\xi$'s having values in the neighbourhood of $\xi'$ per unit range of variation of the values $\xi'$.
+
+As in the classical theory, we may take a density equal to $k$ times the above $\rho$ and consider it as representing a Gibbs ensemble of $k$ similar dynamical systems, between which there is no mutual disturbance or interaction. We shall then have $k$ on the right-hand side of \er{72}, and \er{70} or \er{71} will give the total average $\beta$ for all the members of the ensemble, while \er{73} will give the total probability of a member of the ensemble having values for its $\xi$'s equal to $\xi'$ or in the neighbourhood of $\xi'$ per unit range of variation of the values $\xi'$.
+
+An important application of the Gibbs ensemble is to a dynamical system in thermodynamic equilibrium with its surroundings at a given temperature $T$. Gibbs showed that such a system is represented in classical mechanics by the density
+\begin{equation}
+\rho = ce^{-H/kT},
+\eqn{74}
+\end{equation}
+% Source PDF 149
+\origpage{135}%
+$H$ being the Hamiltonian, which is now independent of the time, $k$ being Boltzmann's constant, and $c$ being a number chosen to make the normalizing condition \er{66} hold. This formula may be taken over unchanged into the quantum theory. At high temperatures, \er{74} becomes $\rho = c$, which gives, on being substituted into the right-hand side of \er{73}, $c\braket{\xi'}{\xi'} = c$ in the case of discrete $\xi'$'s. This shows that \emph{at high temperatures all discrete states are equally probable.}

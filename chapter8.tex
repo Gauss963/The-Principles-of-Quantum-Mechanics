@@ -1,0 +1,591 @@
+% Source PDF 199
+\chapter{Collision Problems}
+\origpage{185}%
+\sect{48}{General remarks}
+\lead{In} this chapter we shall investigate problems connected with a particle which, coming from infinity, encounters or `collides with' some atomic system and, after being scattered through a certain angle, goes off to infinity again. The atomic system which does the scattering we shall call, for brevity, the \emph{scatterer}. We thus have a dynamical system composed of an incident particle and a scatterer interacting with each other, which we must deal with according to the laws of quantum mechanics, and for which we must, in particular, calculate the probability of scattering through any given angle. The scatterer is usually assumed to be of infinite mass and to be at rest throughout the scattering process. The problem was first solved by Born by a method substantially equivalent to that of the next section. We must take into account the possibility that the scatterer, considered as a system by itself, may have a number of different stationary states and that if it is initially in one of these states when the particle arrives from infinity, it may be left in a different one when the particle goes off to infinity again. The colliding particle may thus induce transitions in the scatterer.
+
+The Hamiltonian for the whole system of scatterer plus particle will not involve the time explicitly, so that this whole system will have stationary states represented by periodic solutions of Schrödinger's wave equation. The meaning of these stationary states requires a little care to be properly understood. It is evident that for \emph{any} state of motion of the system the particle will spend nearly all its time at infinity, so that the time average of the probability of the particle being in any finite volume will be zero. Now for a \emph{stationary} state the probability of the particle being in a given finite volume, like any other result of observation, must be independent of the time, and hence this probability will equal its time average, which we have seen is zero. Thus only the relative probabilities of the particle being in different finite volumes will be physically significant, their absolute values being all zero. The total energy of the system has a continuous range of eigenvalues, since the initial energy of the particle can be anything. Thus a ket, $\ket{s}$ say, corresponding to a stationary state,
+% Source PDF 200
+\origpage{186}%
+being an eigenket of the total energy, must be of infinite length. We can see a physical reason for this, since if $\ket{s}$ were normalized and if $Q$ denotes that observable---a certain function of the position of the particle---that is equal to unity if the particle is in a given finite volume and zero otherwise, then $\me{s}{Q}{s}$ would be zero, meaning that the average value of $Q$, i.e.\ the probability of the particle being in the given volume, is zero. Such a ket $\ket{s}$ would not be a convenient one to work with. However, with $\ket{s}$ of infinite length, $\me{s}{Q}{s}$ can be finite and would then give the relative probability of the particle being in the given volume.
+
+In picturing a state of a system corresponding to a ket $\ket{x}$ which is not normalized, but for which $\braket{x}{x} = n$ say, it may be convenient to suppose that we have $n$ similar systems all occupying the same space but with no interaction between them, so that each one follows out its own motion independently of the others, as we had in the theory of the Gibbs ensemble in \sr{33}. We can then interpret $\me{x}{\alpha}{x}$, where $\alpha$ is any observable, directly as the total $\alpha$ for all the $n$ systems. In applying these ideas to the above-mentioned $\ket{s}$ of infinite length, corresponding to a stationary state of the system of scatterer plus colliding particle, we should picture an infinite number of such systems with the scatterers all located at the same point and the particles distributed continuously throughout space. The number of particles in a given finite volume would be pictured as $\me{s}{Q}{s}$, $Q$ being the observable defined above, which has the value unity when the particle is in the given volume and zero otherwise. If the ket is represented by a Schrödinger wave function involving the Cartesian coordinates of the particle, then the square of the modulus of the wave function could be interpreted directly as the density of particles in the picture. One must remember, however, that \emph{each of these particles has its own individual scatterer}. Different particles may belong to scatterers in different states. There will thus be one particle density for each state of the scatterer, namely the density of those particles belonging to scatterers in that state. This is taken account of by the wave function involving variables describing the state of the scatterer in addition to those describing the position of the particle.
+
+For determining scattering coefficients we have to investigate \emph{stationary states} of the whole system of scatterer plus particle. For instance, if we want to determine the probability of scattering in various directions when the scatterer is initially in a given stationary
+% Source PDF 201
+\origpage{187}%
+state and the incident particle has initially a given velocity in a given direction, we must investigate that stationary state of the whole system whose picture, according to the above method, contains at great distances from the point of location of the scatterers only particles moving with the given initial velocity and direction and belonging each to a scatterer in the given initial stationary state, together with particles moving \emph{outward} from the point of location of the scatterers and belonging possibly to scatterers in various stationary states. This picture corresponds closely to the actual state of affairs in an experimental determination of scattering coefficients, with the difference that the picture really describes only one \emph{actual} system of scatterer plus particle. The distribution of outward moving particles at infinity in the picture gives us immediately all the information about scattering coefficients that could be obtained by experiment. For practical calculations about the stationary state described by this picture one may use a perturbation method somewhat like that of \sr{43}, taking as unperturbed system, for example, that for which there is no interaction between the scatterer and particle.
+
+In dealing with collision problems, a further possibility to be taken into consideration is that the scatterer may perhaps be capable of absorbing and re-emitting the particle. This possibility arises when there exists one or more \emph{states of absorption} of the whole system, a state of absorption being an \emph{approximately} stationary state which is closed in the sense mentioned at the end of \sr{38} (i.e.\ for which the probability of the particle being at a greater distance than $r$ from the scatterer tends to zero as $r\to\infty$). Since a state of absorption is only approximately stationary, its property of being closed will be only a transient one, and after a sufficient lapse of time there will be a finite probability of the particle being on its way to infinity. Physically this means there is a finite probability of spontaneous emission of the particle. The fact that we had to use the word `approximately' in stating the conditions required for the phenomena of emission and absorption to be able to occur shows that these conditions are not expressible in exact mathematical language. One can give a meaning to these phenomena only with reference to a perturbation method. They occur when the unperturbed system (of scatterer plus particle) has stationary states that are closed. The introduction of the perturbation spoils the stationary property of these states and gives rise to spontaneous emission and its converse absorption.
+
+% Source PDF 202
+\origpage{188}%
+For calculating absorption and emission probabilities it is necessary to deal with \emph{non-stationary states} of the system, in contradistinction to the case for scattering coefficients, so that the perturbation method of \sr{44} must be used. Thus for calculating an emission coefficient we must consider the non-stationary states of absorption described above. Again, since an absorption is always followed by a re-emission, it cannot be distinguished from a scattering in any experiment involving a steady state of affairs, corresponding to a stationary state of the system. The distinction can be made only by reference to a non-steady state of affairs, e.g.\ by use of a stream of incident particles that has a sharp beginning, so that the scattered particles will appear immediately after the incident particles meet the scatterers, while those that have been absorbed and re-emitted will begin to appear only some time later. This stream of particles would be the picture of a certain ket of infinite length, which could be used for calculating the absorption coefficient.
+
+\sect{49}{The scattering coefficient}
+We shall now consider the calculation of scattering coefficients, taking first the case when there is no absorption and emission, which means that our unperturbed system has no closed stationary states. We may conveniently take this unperturbed system to be that for which there is no interaction between the scatterer and particle. Its Hamiltonian will thus be of the form
+\begin{equation}
+E = H_s+W,
+\eqn{1}
+\end{equation}
+where $H_s$ is that for the scatterer alone and $W$ that for the particle alone, namely, with neglect of relativistic mechanics,
+\begin{equation}
+W = 1/2m\,.\,(p_x^2+p_y^2+p_z^2).
+\eqn{2}
+\end{equation}
+The perturbing energy $V$, assumed small, will now be a function of the Cartesian coordinates of the particle $x$, $y$, $z$, and also, perhaps, of its momenta $p_x$, $p_y$, $p_z$, together with dynamical variables describing the scatterer.
+
+Since we are now interested only in stationary states of the whole system, we use a perturbation method like that of \sr{43}. Our unperturbed system now necessarily has a continuous range of energy-levels, since it contains a free particle, and this gives rise to certain modifications in the perturbation method. The question of the change in the energy-levels caused by the perturbation, which was the main
+% Source PDF 203
+\origpage{189}%
+question of \sr{43}, no longer has a meaning, and the convention in \sr{43} of using the same number of primes to denote nearly equal eigenvalues of $E$ and $H$ now drops out. Again, the splitting of energy-levels which we had in \sr{43} when the unperturbed system is degenerate cannot now arise, since if the unperturbed system is degenerate the perturbed one, which must also have a continuous range of energy-levels, will also be degenerate to exactly the same extent.
+
+We again use the general scheme of equations developed at the beginning of \sr{43}, equations \er[VII]{1} to \er[VII]{4} there, but we now take our unperturbed stationary state forming the zero-order approximation to belong to an energy-level $E'$ just equal to the energy-level $H'$ of our perturbed stationary state. Thus the $a$'s introduced in the second of equations \er[VII]{3} \sr{43} are now all zero and the second of equations \er[VII]{4} there now reads
+\begin{equation}
+(E'-E)\ket{1} = V\ket{0}.
+\eqn{3}
+\end{equation}
+Similarly, the third of equations \er[VII]{4} \sr{43} now reads
+\begin{equation}
+(E'-E)\ket{2} = V\ket{1}.
+\eqn{4}
+\end{equation}
+We shall proceed to solve equation \er{3} and to obtain the scattering coefficient to the first order. We shall need equation \er{4} in \sr{51}.
+
+Let $\alpha$ denote a complete set of commuting observables describing the scatterer, which are constants of the motion when the scatterer is alone and may thus be used for labelling the stationary states of the scatterer. This requires that $H_s$ shall commute with the $\alpha$'s and be a function of them. We can now take a representation of the whole system in which the $\alpha$'s and $x$, $y$, $z$, the coordinates of the particle, are diagonal. This will make $H_s$ diagonal. Let $\ket{0}$ be represented by $\braket{\vect{x}\alpha'}{0}$ and $\ket{1}$ by $\braket{\vect{x}\alpha'}{1}$, the single variable $\vect{x}$ being written to denote $x$, $y$, $z$ and the prime being omitted from $\vect{x}$ for brevity. Also the single differential $d^3x$ will be written to denote the product $dxdydz$. Equation \er{3}, written in terms of representatives, becomes, with the help of \er{1} and \er{2},
+\begin{equation}
+\{E'-H_s(\alpha')+\hbar^2/2m\,.\,\nabla^2\}\braket{\vect{x}\alpha'}{1}
+ = \sum_{\alpha''}\int\me{\vect{x}\alpha'}{V}{\vect{x}''\alpha''}\,d^3x''\,\braket{\vect{x}''\alpha''}{0}.
+\eqn{5}
+\end{equation}
+Suppose that the incident particle has the momentum $\vect{p}^0$ and that the initial stationary state of the scatterer is $\alpha^0$. The stationary state of our unperturbed system is now the one for which $\vect{p} = \vect{p}^0$ and $\alpha = \alpha^0$, and hence its representative is
+\begin{equation}
+\braket{\vect{x}\alpha'}{0} = \delta_{\alpha'\alpha^0}\,e^{i(\vect{p}^0,\vect{x})/\hbar}.
+\eqn{6}
+\end{equation}
+% Source PDF 204
+\origpage{190}%
+This makes equation \er{5} reduce to
+\[
+\{E'-H_s(\alpha')+\hbar^2/2m\,.\,\nabla^2\}\braket{\vect{x}\alpha'}{1}
+ = \int\me{\vect{x}\alpha'}{V}{\vect{x}^0\alpha^0}\,d^3x^0\,e^{i(\vect{p}^0,\vect{x}^0)/\hbar}
+\]
+or
+\begin{equation}
+(k^2+\nabla^2)\braket{\vect{x}\alpha'}{1} = F,
+\eqn{7}
+\end{equation}
+where
+\begin{equation}
+k^2 = 2m\hbar^{-2}\{E'-H_s(\alpha')\}
+\eqn{8}
+\end{equation}
+and
+\begin{equation}
+F = 2m\hbar^{-2}\int\me{\vect{x}\alpha'}{V}{\vect{x}^0\alpha^0}\,d^3x^0\,e^{i(\vect{p}^0,\vect{x}^0)/\hbar},
+\eqn{9}
+\end{equation}
+a definite function of $x$, $y$, $z$, and $\alpha'$. We must also have
+\begin{equation}
+E' = H_s(\alpha^0)+\vect{p}^{02}/2m.
+\eqn{10}
+\end{equation}
+
+Our problem now is to obtain a solution $\braket{\vect{x}\alpha'}{1}$ of \er{7} which, for values of $x$, $y$, $z$ denoting points far from the scatterer, represents only outward moving particles. The square of its modulus, $|\braket{\vect{x}\alpha'}{1}|^2$, will then give the density of scattered particles belonging to scatterers in the state $\alpha'$ when the density of the incident particles is $|\braket{\vect{x}\alpha^0}{0}|^2$, which is unity. If we transform to polar coordinates $r$, $\theta$, $\phi$, equation \er{7} becomes
+\begin{equation}
+\left\{k^2+\frac{\partial^2}{\partial r^2}+\frac{2}{r}\pd{}{r}
+ +\frac{1}{r^2\sin\theta}\pd{}{\theta}\sin\theta\pd{}{\theta}
+ +\frac{1}{r^2\sin^2\theta}\frac{\partial^2}{\partial\phi^2}\right\}\braket{r\theta\phi\alpha'}{1} = F.
+\eqn{11}
+\end{equation}
+Now $F$ must tend to zero as $r\to\infty$, on account of the physical requirement that the interaction energy between the scatterer and particle must tend to zero as the distance between them tends to infinity. If we neglect $F$ in \er{11} altogether, an approximate solution for large $r$ is
+\begin{equation}
+\braket{r\theta\phi\alpha'}{1} = u(\theta\phi\alpha')r^{-1}e^{ikr},
+\eqn{12}
+\end{equation}
+where $u$ is an arbitrary function of $\theta$, $\phi$, and $\alpha'$, since this expression substituted in the left-hand side of \er{11} gives a result of order $r^{-3}$. When we do not neglect $F$, the solution of \er{11} will still be of the form \er{12} for large $r$, provided $F$ tends to zero sufficiently rapidly as $r\to\infty$, but the function $u$ will now be definite and determined by the solution for smaller values of $r$.
+
+For values $\alpha'$ of the $\alpha$'s such that $k^2$, defined by \er{8}, is positive, the $k$ in \er{12} must be chosen to be the positive square root of $k^2$, in order that \er{12} may represent only outward moving particles, i.e.\ particles for which the radial component of momentum, which from \sr{38} equals $p_r-i\hbar r^{-1}$ or $-i\hbar(\partial/\partial r+r^{-1})$, has a positive value. We now have that the density of scattered particles belonging to scatterers in state $\alpha'$, equal to the square of the modulus of \er{12}, falls off with increasing $r$ according to the inverse square law, as is physically
+% Source PDF 205
+\origpage{191}%
+necessary, and their angular distribution is given by $|u(\theta\phi\alpha')|^2$. Further, the magnitude, $P'$ say, of the momentum of these scattered particles must equal $k\hbar$, the momentum being radial for large $r$, so that their energy is equal to
+\[
+\frac{P'^2}{2m} = \frac{k^2\hbar^2}{2m} = E'-H_s(\alpha') = H_s(\alpha^0)-H_s(\alpha')+\frac{\vect{p}^{02}}{2m},
+\]
+with the help of \er{8} and \er{10}. This is just the energy of an incident particle, namely $\vect{p}^{02}/2m$, reduced by the increase in energy of the scatterer, namely $H_s(\alpha')-H_s(\alpha^0)$, in agreement with the law of conservation of energy. For values $\alpha'$ of the $\alpha$'s such that $k^2$ is negative there are no scattered particles, the total initial energy being insufficient for the scatterer to be left in the state $\alpha'$.
+
+We must now evaluate $u(\theta\phi\alpha')$ for a set of values $\alpha'$ for the $\alpha$'s such that $k^2$ is positive, and obtain the angular distribution of the scattered particles belonging to scatterers in state $\alpha'$. It is sufficient to evaluate $u$ for the direction $\theta = 0$ of the pole of the polar coordinates, since this direction is arbitrary. We make use of Green's theorem, which states that for any two functions of position $A$ and $B$ the volume integral $\int(A\nabla^2B-B\nabla^2A)\,d^3x$ taken over any volume equals the surface integral $\int(A\partial B/\partial n-B\partial A/\partial n)\,dS$ taken over the boundary of the volume, $\partial/\partial n$ denoting differentiation along the normal to the surface. We take
+\[
+A = e^{-ikr\cos\theta},\qquad B = \braket{r\theta\phi\alpha'}{1}
+\]
+and apply the theorem to a large sphere with the origin as centre. The volume integrand is thus
+\begin{align*}
+&e^{-ikr\cos\theta}\,\nabla^2\braket{r\theta\phi\alpha'}{1}-\braket{r\theta\phi\alpha'}{1}\nabla^2e^{-ikr\cos\theta}\\
+&\qquad = e^{-ikr\cos\theta}(\nabla^2+k^2)\braket{r\theta\phi\alpha'}{1} = e^{-ikr\cos\theta}F
+\end{align*}
+from \er{7} or \er{11}, while the surface integrand is, with the help of \er{12},
+\begin{align*}
+&e^{-ikr\cos\theta}\pd{}{r}\braket{r\theta\phi\alpha'}{1}-\braket{r\theta\phi\alpha'}{1}\pd{}{r}e^{-ikr\cos\theta}\\
+&\qquad = e^{-ikr\cos\theta}u\left(-\frac{1}{r^2}+\frac{ik}{r}\right)e^{ikr}+i\frac{u}{r}e^{ikr}k\cos\theta\,e^{-ikr\cos\theta}\\
+&\qquad = ikur^{-1}(1+\cos\theta)e^{ikr(1-\cos\theta)}
+\end{align*}
+with neglect of $r^{-2}$. Hence we get
+\[
+\int e^{-ikr\cos\theta}F\,d^3x = \int_0^{2\pi}d\phi\int_0^{\pi}r^2\sin\theta\,d\theta\,.\,ikur^{-1}(1+\cos\theta)e^{ikr(1-\cos\theta)},
+\]
+% Source PDF 206
+\origpage{192}%
+the volume integral on the left being taken over the whole of space. The right-hand side becomes, on being integrated by parts with respect to $\theta$,
+\[
+\int_0^{2\pi}d\phi\left\{\bigl[u(1+\cos\theta)e^{ikr(1-\cos\theta)}\bigr]_{\theta=0}^{\theta=\pi}
+ -\int_0^{\pi}e^{ikr(1-\cos\theta)}\pd{}{\theta}[u(1+\cos\theta)]\,d\theta\right\}.
+\]
+The second term in the $\{\,\}$ brackets is of the order of magnitude of $r^{-1}$, as would be revealed by further partial integrations, and may therefore be neglected. We are thus left with
+\[
+\int e^{-ikr\cos\theta}F\,d^3x = -2\int_0^{2\pi}d\phi\,u(0\phi\alpha') = -4\pi u(0\phi\alpha'),
+\]
+giving the value of $u(\theta\phi\alpha')$ for the direction $\theta = 0$.
+
+This result may be written
+\begin{equation}
+u(0\phi\alpha') = -(4\pi)^{-1}\int e^{-iP'r\cos\theta/\hbar}F\,d^3x,
+\eqn{13}
+\end{equation}
+since $P' = k\hbar$. If the vector $\vect{p}'$ denotes the momentum of the scattered electrons coming off in a certain direction (and is thus of magnitude $P'$), the value of $u$ for this direction will be
+\[
+u(\theta'\phi'\alpha') = -(4\pi)^{-1}\int e^{-i(\vect{p}',\vect{x})/\hbar}F\,d^3x,
+\]
+as follows from \er{13} if one takes this direction to be the pole of the polar coordinates. This becomes, with the help of \er{9},
+\begin{align}
+u(\theta'\phi'\alpha') &= -(2\pi)^{-1}m\hbar^{-2}\iint e^{-i(\vect{p}',\vect{x})/\hbar}\,d^3x\,\me{\vect{x}\alpha'}{V}{\vect{x}^0\alpha^0}\,d^3x^0\,e^{i(\vect{p}^0,\vect{x}^0)/\hbar}\notag\\
+&= -2\pi mh\me{\vect{p}'\alpha'}{V}{\vect{p}^0\alpha^0},
+\eqn{14}
+\end{align}
+when one makes a transformation from the coordinates $\vect{x}$ to the momenta $\vect{p}$ of the particle, using the transformation function \er[IV]{54} of \sr{23}. The single letter $\vect{p}$ is here used as a label for the three components of momentum.
+
+The density of scattered particles belonging to scatterers in state $\alpha'$ is now given by $|u(\theta'\phi'\alpha')|^2/r^2$. Since their velocity is $P'/m$, the rate at which these particles appear per unit solid angle about the direction of the vector $\vect{p}'$ will be $P'/m\,.\,|u(\theta'\phi'\alpha')|^2$. The density of the incident particles is, as we have seen, unity, so that the number of incident particles crossing unit area per unit time is equal to their velocity $P^0/m$, where $P^0$ is the magnitude of $\vect{p}^0$. Hence the effective area that must be hit by an incident particle in order to be scattered
+% Source PDF 207
+\origpage{193}%
+in a unit solid angle about the direction $\vect{p}'$ and then belong to a scatterer in state $\alpha'$ will be
+\begin{equation}
+P'/P^0\,.\,|u(\theta'\phi'\alpha')|^2 = 4\pi^2m^2h^2P'/P^0\,.\,|\me{\vect{p}'\alpha'}{V}{\vect{p}^0\alpha^0}|^2.
+\eqn{15}
+\end{equation}
+This is the scattering coefficient for transitions $\alpha^0\to\alpha'$ of the scatterer. It depends on that matrix element $\me{\vect{p}'\alpha'}{V}{\vect{p}^0\alpha^0}$ of the perturbing energy $V$ whose column $\vect{p}^0\alpha^0$ and whose row $\vect{p}'\alpha'$ refer respectively to the initial and final states of the unperturbed system, between which the scattering transition process takes place. The result \er{15} is thus in some ways analogous to the result \er[VII]{24} of \sr{44}, although the numerical coefficients are different in the two cases, corresponding to the different natures of the two transition processes.
+
+\shorthead{Solution with momentum representation}
+\sect{50}{Solution with the momentum representation}
+The result \er{15} for the scattering coefficient makes a reference only to that representation in which the momentum $\vect{p}$ is diagonal. One would thus expect to be able to get a more direct proof of the result by working all the time in the $\vect{p}$-representation, instead of working in the $\vect{x}$-representation and transforming at the end to the $\vect{p}$-representation, as was done in \sr{49}. This would not at first sight appear to be a great improvement, as the lack of directness of the $\vect{x}$-representation method is offset by more direct applicability, it being possible to picture the square of the modulus of the $\vect{x}$-representative of a state as the density of a stream of particles in process of being scattered. The $\vect{x}$-representation method has, however, other more serious disadvantages. One of the main applications of the theory of collisions is to the case of photons as incident particles. Now a photon is not a simple particle but has a polarization. It is evident from classical electromagnetic theory that a photon with a definite momentum, i.e.\ one moving in a definite direction with a definite frequency, may have a definite state of polarization (linear, circular, etc.), while a photon with a definite position, which is to be pictured as an electromagnetic disturbance confined to a very small volume, cannot have any definite polarization. These facts mean that the polarization observable of a photon commutes with its momentum but not with its position. This results in the $\vect{p}$-representation method being immediately applicable to the case of photons, it being only necessary to introduce the polarizing variable into the representatives and treat it along with the $\alpha$'s describing the scatterer, while the
+% Source PDF 208
+\origpage{194}%
+$\vect{x}$-representation method is not applicable. Further, in dealing with photons, it is necessary to take relativistic mechanics into account. This can easily be done in the $\vect{p}$-representation method, but not so easily in the $\vect{x}$-representation method.
+
+Equation \er{3} still holds with relativistic mechanics, but $W$ is now given by
+\begin{equation}
+W^2/c^2 = m^2c^2+P^2 = m^2c^2+p_x^2+p_y^2+p_z^2
+\eqn{16}
+\end{equation}
+instead of by \er{2}. Written in terms of $\vect{p}$-representatives, equation \er{3} gives
+\[
+\{E'-H_s(\alpha')-W\}\braket{\vect{p}\alpha'}{1} = \me{\vect{p}\alpha'}{V}{0},
+\]
+$\vect{p}$ being written instead of $\vect{p}'$ for brevity and $W$ being understood as a definite function of $p_x$, $p_y$, $p_z$ given by \er{16}. This may be written
+\begin{equation}
+(W'-W)\braket{\vect{p}\alpha'}{1} = \me{\vect{p}\alpha'}{V}{0},
+\eqn{17}
+\end{equation}
+where
+\begin{equation}
+W' = E'-H_s(\alpha')
+\eqn{18}
+\end{equation}
+and is the energy required by the law of conservation of energy for a scattered particle belonging to a scatterer in state $\alpha'$. The ket $\ket{0}$ is represented by \er{6} in the $\vect{x}$-representation and the basic ket $\ket{\vect{p}^0\alpha^0}$ is represented by
+\[
+\braket{\vect{x}\alpha'}{\vect{p}^0\alpha^0} = \delta_{\alpha'\alpha^0}\braket{\vect{x}}{\vect{p}^0}
+ = \delta_{\alpha'\alpha^0}h^{-\frac32}e^{i(\vect{p}^0,\vect{x})/\hbar},
+\]
+from the transformation function \er[IV]{54} of \sr{23}. Hence
+\begin{equation}
+\ket{0} = h^{\frac32}\ket{\vect{p}^0\alpha^0},
+\eqn{19}
+\end{equation}
+and equation \er{17} may be written
+\begin{equation}
+(W'-W)\braket{\vect{p}\alpha'}{1} = h^{\frac32}\me{\vect{p}\alpha'}{V}{\vect{p}^0\alpha^0}.
+\eqn{20}
+\end{equation}
+
+We now make a transformation from the Cartesian coordinates $p_x$, $p_y$, $p_z$ of $\vect{p}$ to its polar coordinates $P$, $\omega$, $\chi$, given by
+\[
+p_x = P\cos\omega,\qquad p_y = P\sin\omega\cos\chi,\qquad p_z = P\sin\omega\sin\chi.
+\]
+If in the new representation we take the weight function $P^2\sin\omega$, then the weight attached to any volume of $\vect{p}$-space will be the same as in the previous $\vect{p}$-representation, so that the transformation will mean simply a relabelling of the rows and columns of the matrices without any alteration of the matrix elements. Thus \er{20} will become in the new representation
+\begin{equation}
+(W'-W)\braket{P\omega\chi\alpha'}{1} = h^{\frac32}\me{P\omega\chi\alpha'}{V}{P^0\omega^0\chi^0\alpha^0},
+\eqn{21}
+\end{equation}
+$W$ being now a function of the single variable $P$.
+
+% Source PDF 209
+\origpage{195}%
+The coefficient of $\braket{P\omega\chi\alpha'}{1}$, namely $W'-W$, is now simply a multiplying factor and not a differential operator as it was with the $\vect{x}$-representation method. We can therefore divide out by this factor and obtain an explicit expression for $\braket{P\omega\chi\alpha'}{1}$. When, however, $\alpha'$ is such that $W'$, defined by \er{18}, is greater than $mc^2$, this factor will have the value zero for a certain point in the domain of the variable $P$, namely the point $P = P'$, given in terms of $W'$ by \er{16}. The function $\braket{P\omega\chi\alpha'}{1}$ will then have a singularity at this point. This singularity shows that $\braket{P\omega\chi\alpha'}{1}$ represents an infinite number of particles moving about at great distances from the scatterers with energies indefinitely close to $W'$ and it is therefore this singularity that we have to study to get the angular distribution of the particles at infinity.
+
+The result of dividing out \er{21} by the factor $W'-W$ is, according to \er[III]{13} of \sr{15},
+\begin{equation}
+\braket{P\omega\chi\alpha'}{1} = h^{\frac32}\me{P\omega\chi\alpha'}{V}{P^0\omega^0\chi^0\alpha^0}/(W'-W)+\lambda(\omega\chi\alpha')\,\delta(W'-W),
+\eqn{22}
+\end{equation}
+where $\lambda$ is an arbitrary function of $\omega$, $\chi$, and $\alpha'$. To give a meaning to the first term on the right-hand side of \er{22}, we make the convention that its integral with respect to $P$ over a range that includes the value $P'$ is the limit when $\epsilon\to0$ of the integral when the small domain $P'-\epsilon$ to $P'+\epsilon$ is excluded from the range of integration. This is sufficient to make the meaning of \er{22} precise, since we are interested effectively only in the integrals of the representatives of states when the representation has continuous ranges of rows and columns. We see that equation \er{21} is inadequate to determine the representative $\braket{P\omega\chi\alpha'}{1}$ completely, on account of the arbitrary function $\lambda$ occurring in \er{22}. We must choose this $\lambda$ such that $\braket{P\omega\chi\alpha'}{1}$ represents only outward moving particles, since we want the only inward moving particles to be those corresponding to $\ket{0}$.
+
+Let us take first the general case when the representative $\braket{P\omega\chi}{}$ of a state of the particle satisfies an equation of the type
+\begin{equation}
+(W'-W)\braket{P\omega\chi}{} = f(P\omega\chi),
+\eqn{23}
+\end{equation}
+where $f(P\omega\chi)$ is any function of $P$, $\omega$, and $\chi$, and $W'$ is a number greater than $mc^2$, so that $\braket{P\omega\chi}{}$ is of the form
+\begin{equation}
+\braket{P\omega\chi}{} = f(P\omega\chi)/(W'-W)+\lambda(\omega\chi)\,\delta(W'-W),
+\eqn{24}
+\end{equation}
+and let us determine now what $\lambda$ must be in order that $\braket{P\omega\chi}{}$ may
+% Source PDF 210
+\origpage{196}%
+represent only outward moving particles. We can do this by transforming $\braket{P\omega\chi}{}$ to the $\vect{x}$-representation, or rather the $(r\theta\phi)$-representation, and comparing it with \er{12} for large values of $r$. The transformation function is
+\[
+\braket{r\theta\phi}{P\omega\chi} = h^{-\frac32}e^{i(\vect{p},\vect{x})/\hbar}
+ = h^{-\frac32}e^{iPr[\cos\omega\cos\theta+\sin\omega\sin\theta\cos(\chi-\phi)]/\hbar}.
+\]
+For the direction $\theta = 0$ we find
+\begin{align*}
+\braket{r0\phi}{} &= h^{-\frac32}\int_0^{\infty}P^2\,dP\int_0^{2\pi}d\chi\int_0^{\pi}\sin\omega\,d\omega\,e^{iPr\cos\omega/\hbar}\braket{P\omega\chi}{}\\
+&= h^{-\frac32}\int_0^{\infty}P^2\,dP\int_0^{2\pi}d\chi\left\{-\left[\frac{e^{iPr\cos\omega/\hbar}}{iPr/\hbar}\braket{P\omega\chi}{}\right]_{\omega=0}^{\omega=\pi}
+ +\int_0^{\pi}d\omega\,\frac{e^{iPr\cos\omega/\hbar}}{iPr/\hbar}\pd{}{\omega}\braket{P\omega\chi}{}\right\}.
+\end{align*}
+The second term in the $\{\,\}$ brackets is of order $r^{-2}$, as may be verified by further partial integrations with respect to $\omega$, and can therefore be neglected. We are left with
+\begin{align}
+\braket{r0\phi}{} &= ih^{-\half}(2\pi r)^{-1}\int_0^{\infty}P\,dP\int_0^{2\pi}d\chi\{e^{-iPr/\hbar}\braket{P\pi\chi}{}-e^{iPr/\hbar}\braket{P0\chi}{}\}\notag\\
+&= ih^{-\half}r^{-1}\int_0^{\infty}P\,dP\{e^{-iPr/\hbar}\braket{P\pi\chi}{}-e^{iPr/\hbar}\braket{P0\chi}{}\}.
+\eqn{25}
+\end{align}
+
+When we substitute for $\braket{P\omega\chi}{}$ its value given by \er{24}, the first term in the integrand in \er{25} gives
+\begin{equation}
+ih^{-\half}r^{-1}\int_0^{\infty}P\,dP\,e^{-iPr/\hbar}\{f(P\pi\chi)/(W'-W)+\lambda(\pi\chi)\,\delta(W'-W)\}.
+\eqn{26}
+\end{equation}
+The term involving $\delta(W'-W)$ here may be integrated immediately and gives, when one uses the relation $P\,dP = W\,dW/c^2$, which follows from \er{16},
+\begin{equation}
+ih^{-\half}c^{-2}r^{-1}\int_{mc^2}^{\infty}W\,dW\,e^{-iPr/\hbar}\lambda(\pi\chi)\delta(W'-W)
+ = ih^{-\half}c^{-2}r^{-1}W'\lambda(\pi\chi)e^{-iP'r/\hbar}.
+\eqn{27}
+\end{equation}
+To integrate the other term in \er{26} we use the formula
+\begin{equation}
+\int_0^{\infty}g(P)\frac{e^{-iPr/\hbar}}{P'-P}\,dP = g(P')\int_0^{\infty}\frac{e^{-iPr/\hbar}}{P'-P}\,dP,
+\eqn{28}
+\end{equation}
+% Source PDF 211
+\origpage{197}%
+with neglect of terms involving $r^{-1}$, for any continuous function $g(P)$, which formula holds since $\int_0^{\infty}K(P)e^{-iPr/\hbar}\,dP$ is of order $r^{-1}$ for any continuous function $K(P)$ and since the difference
+\[
+g(P)/(P'-P)-g(P')/(P'-P)
+\]
+is continuous. The right-hand side of \er{28}, when evaluated with neglect of terms involving $r^{-1}$, and also with neglect of the small domain $P'-\epsilon$ to $P'+\epsilon$ in the domain of integration, gives
+\begin{align}
+g(P')\int_{-\infty}^{\infty}\frac{e^{-iPr/\hbar}}{P'-P}\,dP &= g(P')e^{-iP'r/\hbar}\int_{-\infty}^{\infty}\frac{e^{i(P'-P)r/\hbar}}{P'-P}\,dP\notag\\
+&= ig(P')e^{-iP'r/\hbar}\int_{-\infty}^{\infty}\frac{\sin(P'-P)r/\hbar}{P'-P}\,dP = i\pi g(P')e^{-iP'r/\hbar}.
+\eqn{29}
+\end{align}
+In our present example $g(P)$ is
+\[
+g(P) = ih^{-\half}r^{-1}P\,f(P\pi\chi)(P'-P)/(W'-W),
+\]
+which has the limiting value when $P = P'$,
+\[
+g(P') = ih^{-\half}r^{-1}P'f(P'\pi\chi)W'/P'c^2 = ih^{-\half}c^{-2}r^{-1}W'f(P'\pi\chi).
+\]
+Substituting this in \er{29} and adding on the expression \er{27}, we obtain the following value for the integral \er{26}
+\begin{equation}
+h^{-\half}c^{-2}r^{-1}W'\{-\pi f(P'\pi\chi)+i\lambda(\pi\chi)\}e^{-iP'r/\hbar}.
+\eqn{30}
+\end{equation}
+Similarly the second term in the integrand in \er{25} gives
+\begin{equation}
+h^{-\half}c^{-2}r^{-1}W'\{-\pi f(P'0\chi)-i\lambda(0\chi)\}e^{iP'r/\hbar}.
+\eqn{31}
+\end{equation}
+The sum of these two expressions is the value of $\braket{r0\phi}{}$ when $r$ is large.
+
+We require that $\braket{r0\phi}{}$ shall represent only outward moving particles, and hence it must be of the form of a multiple of $e^{iP'r/\hbar}$. Thus \er{30} must vanish, so that
+\begin{equation}
+\lambda(\pi\chi) = -i\pi f(P'\pi\chi).
+\eqn{32}
+\end{equation}
+We see in this way that the condition that $\braket{r\theta\phi}{}$ shall represent only outward moving particles in the direction $\theta = 0$ fixes the value of $\lambda$ for the opposite direction $\theta = \pi$. Since the direction $\theta = 0$ or $\omega = 0$ of the pole of our polar coordinates is not in any way singular, we can generalize \er{32} to
+\begin{equation}
+\lambda(\omega\chi) = -i\pi f(P'\omega\chi),
+\eqn{33}
+\end{equation}
+% Source PDF 212
+\origpage{198}%
+which gives the value of $\lambda$ for an arbitrary direction. This value substituted in \er{24} gives a result that may be written
+\begin{equation}
+\braket{P\omega\chi}{} = f(P\omega\chi)\{1/(W'-W)-i\pi\,\delta(W'-W)\},
+\eqn{34}
+\end{equation}
+since one can substitute $P'$ for $P$ in the coefficient of a term involving $\delta(W'-W)$ as a factor without changing the value of the term. \emph{The condition that $\braket{P\omega\chi}{}$ shall represent only outward moving particles is thus that it shall contain the factor}
+\begin{equation}
+\{1/(W'-W)-i\pi\,\delta(W'-W)\}.
+\eqn{35}
+\end{equation}
+It is interesting to note that this factor is of the form of the right-hand side of equation \er[III]{15} of \sr{15}.
+
+With $\lambda$ given by \er{33}, expression \er{30} vanishes and the value of $\braket{r0\phi}{}$ for large $r$ is given by expression \er{31} alone, thus
+\[
+\braket{r0\phi}{} = -2\pi h^{-\half}c^{-2}r^{-1}W'f(P'0\chi)e^{iP'r/\hbar}.
+\]
+This may be generalized to
+\[
+\braket{r\theta\phi}{} = -2\pi h^{-\half}c^{-2}r^{-1}W'f(P'\omega\chi)e^{iP'r/\hbar},
+\]
+giving the value of $\braket{r\theta\phi}{}$ for any direction $\theta$, $\phi$ in terms of $f(P'\omega\chi)$ for the same direction labelled by $\omega$, $\chi$. This is of the form \er{12} with
+\[
+u(\theta\phi) = -2\pi h^{-\half}c^{-2}W'f(P'\omega\chi)
+\]
+and thus represents a distribution of outward moving particles of momentum $P'$ whose number is
+\begin{equation}
+\frac{c^2P'}{W'}|u|^2 = \frac{4\pi^2W'P'}{hc^2}|f(P'\omega\chi)|^2
+\eqn{36}
+\end{equation}
+per unit solid angle per unit time. This distribution is the one represented by the $\braket{P\omega\chi}{}$ of \er{34}.
+
+From this general result we can infer that, whenever we have a representative $\braket{P\omega\chi}{}$ representing only outward moving particles and satisfying an equation of the type \er{23}, the number per unit solid angle per unit time of these particles is given by \er{36}. If this $\braket{P\omega\chi}{}$ occurs in a problem in which the number of incident particles is one per unit volume, it will correspond to a scattering coefficient of amount
+\begin{equation}
+\frac{4\pi^2W^0W'P'}{hc^4P^0}|f(P'\omega\chi)|^2.
+\eqn{37}
+\end{equation}
+It is only the value of the function $f(P\omega\chi)$ for the point $P = P'$ that is of importance.
+
+% Source PDF 213
+\origpage{199}%
+If we now apply this general theory to our equations \er{21} and \er{22}, we have
+\[
+f(P\omega\chi) = h^{\frac32}\me{P\omega\chi\alpha'}{V}{P^0\omega^0\chi^0\alpha^0}.
+\]
+Hence from \er{37} the scattering coefficient is
+\begin{equation}
+4\pi^2h^2W^0W'P'/c^4P^0\,.\,|\me{P'\omega\chi\alpha'}{V}{P^0\omega^0\chi^0\alpha^0}|^2.
+\eqn{38}
+\end{equation}
+If one neglects relativity and puts $W^0W'/c^4 = m^2$, this result reduces to the result \er{15} obtained in the preceding section by means of Green's theorem.
+
+\sect{51}{Dispersive scattering}
+We shall now determine the scattering when the incident particle is capable of being absorbed, that is, when our unperturbed system of scatterer plus particle has closed stationary states with the particle absorbed. The existence of these closed states for the unperturbed system will be found to have a considerable effect on the scattering for the perturbed system, and indeed an effect that depends very much on the energy of the incident particle, giving rise to the phenomenon of dispersion in optics when the incident particle is taken to be a photon.
+
+We use a representation for which the basic kets correspond to the stationary states of the unperturbed system, as was the case with the $\vect{p}$-representation of the preceding section. We take these stationary states to be the states $(\vect{p}'\alpha')$ for which the particle has a definite momentum $\vect{p}'$ and the scatterer is in a definite state $\alpha'$, together with the closed states, $k$ say, which form a separate discrete set, and assume that these states are all independent and orthogonal. This assumption is not accurate when the particle is an electron or atomic nucleus, since in this case for an absorbed state $k$ the particle will still certainly be somewhere, so that one would expect to be able to expand $\ket{k}$ in terms of the eigenkets $\ket{\vect{x}'\alpha'}$ of $x$, $y$, $z$, and the $\alpha$'s, and hence also in terms of the $\ket{\vect{p}'\alpha'}$'s. On the other hand, when the particle is a photon it will no longer exist for the absorbed states, which are then certainly independent of and orthogonal to the states $(\vect{p}'\alpha')$ for which the particle does exist. Thus the assumption is valid in this case, which is an important practical one.
+
+Since we are concerned with scattering, we must still deal with \emph{stationary} states of the whole system. We shall now, however, have to work to the second order of accuracy, so that we cannot use merely
+% Source PDF 214
+\origpage{200}%
+the first-order equation \er{3}, but must use also \er{4}. Equation \er{3} becomes, when written in terms of representatives in our present representation,
+\begin{equation}
+\begin{braced}
+(W'-W)\braket{\vect{p}\alpha'}{1} = \me{\vect{p}\alpha'}{V}{0},\\
+(E'-E_k)\braket{k}{1} = \me{k}{V}{0},
+\end{braced}
+\eqn{39}
+\end{equation}
+where $W'$ is the function of $E'$ and the $\alpha'$'s given by \er{18} and $E_k$ is the energy of the stationary state $k$ of the unperturbed system. Similarly, equation \er{4} becomes
+\begin{equation}
+\begin{braced}
+(W'-W)\braket{\vect{p}\alpha'}{2} = \me{\vect{p}\alpha'}{V}{1},\\
+(E'-E_k)\braket{k}{2} = \me{k}{V}{1}.
+\end{braced}
+\eqn{40}
+\end{equation}
+Expanding the right-hand sides by matrix multiplication, we get
+\begin{equation}
+\begin{braced}
+(W'-W)\braket{\vect{p}\alpha'}{2} = \sum_{\alpha''}\int\me{\vect{p}\alpha'}{V}{\vect{p}''\alpha''}\,d^3p''\,\braket{\vect{p}''\alpha''}{1}
+ +\sum_{k''}\me{\vect{p}\alpha'}{V}{k''}\braket{k''}{1},\\
+(E'-E_k)\braket{k}{2} = \sum_{\alpha''}\int\me{k}{V}{\vect{p}''\alpha''}\,d^3p''\,\braket{\vect{p}''\alpha''}{1}
+ +\sum_{k''}\me{k}{V}{k''}\braket{k''}{1}.
+\end{braced}
+\eqn{41}
+\end{equation}
+The ket $\ket{0}$ is still given by \er{19}, so \er{39} may be written
+\begin{gather}
+(W'-W)\braket{\vect{p}\alpha'}{1} = h^{\frac32}\me{\vect{p}\alpha'}{V}{\vect{p}^0\alpha^0},
+\eqn{42}\\
+(E'-E_k)\braket{k}{1} = h^{\frac32}\me{k}{V}{\vect{p}^0\alpha^0}.
+\eqn{43}
+\end{gather}
+
+We may assume that the matrix elements $\me{k'}{V}{k''}$ of $V$ vanish, since these matrix elements are not essential to the phenomena under investigation, and if they did not vanish it would mean simply that the absorbed states $k$ had not been suitably chosen. We shall further assume that the matrix elements $\me{\vect{p}'\alpha'}{V}{\vect{p}''\alpha''}$ are of the second order of smallness when the matrix elements $\me{k'}{V}{\vect{p}''\alpha''}$, $\me{\vect{p}'\alpha'}{V}{k''}$ are taken to be of the first order of smallness. This assumption will be justified for the case of photons in \sr{64}. We now have from \er{43} and \er{42} that $\braket{k}{1}$ is of the first order of smallness, provided $E'$ does not lie near one of the discrete set of energy-levels $E_k$, and $\braket{\vect{p}\alpha'}{1}$ is of the second order. The value of $\braket{\vect{p}\alpha'}{2}$ to the second order will thus be given, from the first of equations \er{41}, by
+\[
+(W'-W)\braket{\vect{p}\alpha'}{2} = h^{\frac32}\sum_{k''}\me{\vect{p}\alpha'}{V}{k''}\me{k''}{V}{\vect{p}^0\alpha^0}/(E'-E_{k''}).
+\]
+% Source PDF 215
+\origpage{201}%
+The total correction in the wave function to the second order, namely $\braket{\vect{p}\alpha'}{1}$ plus $\braket{\vect{p}\alpha'}{2}$, therefore satisfies
+\begin{multline*}
+(W'-W)\{\braket{\vect{p}\alpha'}{1}+\braket{\vect{p}\alpha'}{2}\}\\
+ = h^{\frac32}\{\me{\vect{p}\alpha'}{V}{\vect{p}^0\alpha^0}+\sum_k\me{\vect{p}\alpha'}{V}{k}\me{k}{V}{\vect{p}^0\alpha^0}/(E'-E_k)\}.
+\end{multline*}
+This equation is of the type \er{23}, provided $\alpha'$ is such that $W' > mc^2$, which means that $\alpha'$ as a final state for the scatterer is not inconsistent with the law of conservation of energy. We can therefore infer from the general result \er{37} that the scattering coefficient is
+\begin{equation}
+\frac{4\pi^2h^2W^0W'P'}{c^4P^0}\left|\me{\vect{p}'\alpha'}{V}{\vect{p}^0\alpha^0}
+ +\sum_k\frac{\me{\vect{p}'\alpha'}{V}{k}\me{k}{V}{\vect{p}^0\alpha^0}}{E'-E_k}\right|^2.
+\eqn{44}
+\end{equation}
+
+The scattering may now be considered as composed of two parts, a part that arises from the matrix element $\me{\vect{p}'\alpha'}{V}{\vect{p}^0\alpha^0}$ of the perturbing energy and a part that arises from the matrix elements $\me{\vect{p}'\alpha'}{V}{k}$ and $\me{k}{V}{\vect{p}^0\alpha^0}$. The first part, which is the same as our previously obtained result \er{38}, may be called the direct scattering. The second part may be considered as arising from an absorption of the incident particle into some state $k$, followed immediately by a re-emission in a different direction, and is like the transitions through an intermediate state considered in \sr{44}. The fact that we have to add the two terms before taking the square of the modulus denotes interference between the two kinds of scattering. There is no experimental way of separating the two kinds, the distinction between them being only mathematical.
+
+\sect{52}{Resonance scattering}
+Suppose the energy of the incident particle to be varied continuously while the initial state $\alpha^0$ of the scatterer is kept fixed, so that the total energy $E'$ or $H'$ varies continuously. The formula \er{44} now shows that as $E'$ approaches one of the discrete set of energy-levels $E_k$, the scattering becomes very large. In fact, according to formula \er{44} the scattering should be infinite when $E'$ is exactly equal to an $E_k$. An infinite scattering coefficient is, of course, physically impossible, so that we can infer that the approximations used in deriving \er{44} are no longer legitimate when $E'$ is close to an $E_k$. To investigate the scattering in this case we must therefore go back to the exact equation
+\[
+(E'-E)\ket{H'} = V\ket{H'},
+\]
+equation \er[VII]{2} of \sr{43} with $E'$ written for $H'$, and use a different method
+% Source PDF 216
+\origpage{202}%
+of approximating to its solution. This exact equation, written in terms of representatives like \er{41}, becomes
+\begin{equation}
+\begin{braced}
+(W'-W)\braket{\vect{p}\alpha'}{H'} = \sum_{\alpha''}\int\me{\vect{p}\alpha'}{V}{\vect{p}''\alpha''}\,d^3p''\,\braket{\vect{p}''\alpha''}{H'}
+ +\sum_{k''}\me{\vect{p}\alpha'}{V}{k''}\braket{k''}{H'},\\
+(E'-E_k)\braket{k}{H'} = \sum_{\alpha''}\int\me{k}{V}{\vect{p}''\alpha''}\,d^3p''\,\braket{\vect{p}''\alpha''}{H'}
+ +\sum_{k''}\me{k}{V}{k''}\braket{k''}{H'}.
+\end{braced}
+\eqn{45}
+\end{equation}
+
+Let us take one particular $E_k$ and consider the case when $E'$ is close to it. The large term in the scattering coefficient \er{44} now arises from those elements of the matrix representing $V$ that lie in row $k$ or in column $k$, i.e.\ those of the type $\me{k}{V}{\vect{p}\alpha'}$ or $\me{\vect{p}\alpha'}{V}{k}$. The scattering arising from the other matrix elements of $V$ is of a smaller order of magnitude. This suggests that in our exact equations \er{45} we should make the approximation of neglecting all the matrix elements of $V$ except the important ones, which are those of the type $\me{\vect{p}\alpha'}{V}{k}$ or $\me{k}{V}{\vect{p}\alpha'}$, where $\alpha'$ is a state of the scatterer that has not too much energy to be disallowed as a final state by the law of conservation of energy. These equations then reduce to
+\begin{equation}
+\begin{braced}
+(W'-W)\braket{\vect{p}\alpha'}{H'} = \me{\vect{p}\alpha'}{V}{k}\braket{k}{H'},\\
+(E'-E_k)\braket{k}{H'} = \sum_{\alpha'}\int\me{k}{V}{\vect{p}\alpha'}\,d^3p\,\braket{\vect{p}\alpha'}{H'},
+\end{braced}
+\eqn{46}
+\end{equation}
+the $\alpha'$ summation being over those values of $\alpha'$ for which $W'$ given by \er{18} is $> mc^2$. These equations are now sufficiently simple for us to be able to solve exactly without further approximation.
+
+From the first of equations \er{46} we obtain by division
+\begin{equation}
+\braket{\vect{p}\alpha'}{H'} = \me{\vect{p}\alpha'}{V}{k}\braket{k}{H'}/(W'-W)+\lambda\,\delta(W'-W).
+\eqn{47}
+\end{equation}
+We must choose $\lambda$, which may be any function of the momentum $\vect{p}$ and $\alpha'$, such that \er{47} represents the incident particles corresponding to $\ket{0}$ or $h^{\frac32}\ket{\vect{p}^0\alpha^0}$ together with only outward moving particles. [The representative of $h^{\frac32}\ket{\vect{p}^0\alpha^0}$ is actually of the form $\lambda\,\delta(W'-W)$, since the conditions $\alpha' = \alpha^0$ and $\vect{p} = \vect{p}^0$ for it not to vanish lead to $W' = E'-H_s(\alpha') = E'-H_s(\alpha^0) = W^0 = W$.] Thus \er{47} must be
+\begin{equation}
+\braket{\vect{p}\alpha'}{H'} = h^{\frac32}\braket{\vect{p}\alpha'}{\vect{p}^0\alpha^0}
+ +\me{\vect{p}\alpha'}{V}{k}\braket{k}{H'}\{1/(W'-W)-i\pi\,\delta(W'-W)\},
+\eqn{48}
+\end{equation}
+and from the general formula \er{37} the scattering coefficient will be
+\begin{equation}
+4\pi^2W^0W'P'/hc^4P^0\,.\,|\me{\vect{p}'\alpha'}{V}{k}|^2|\braket{k}{H'}|^2.
+\eqn{49}
+\end{equation}
+
+% Source PDF 217
+\origpage{203}%
+It remains for us to determine the value of $\braket{k}{H'}$. We can do this by substituting for $\braket{\vect{p}\alpha'}{H'}$ in the second of equations \er{46} its value given by \er{48}. This gives
+\begin{align*}
+&(E'-E_k)\braket{k}{H'}\\
+&\qquad = h^{\frac32}\me{k}{V}{\vect{p}^0\alpha^0}
+ +\braket{k}{H'}\sum_{\alpha'}\int|\me{k}{V}{\vect{p}\alpha'}|^2\{1/(W'-W)-i\pi\,\delta(W'-W)\}\,d^3p\\
+&\qquad = h^{\frac32}\me{k}{V}{\vect{p}^0\alpha^0}+\braket{k}{H'}(a-ib),
+\end{align*}
+where
+\begin{equation}
+a = \sum_{\alpha'}\int|\me{k}{V}{\vect{p}\alpha'}|^2\,d^3p/(W'-W)
+\eqn{50}
+\end{equation}
+and
+\begin{align}
+b &= \pi\sum_{\alpha'}\int|\me{k}{V}{\vect{p}\alpha'}|^2\,\delta(W'-W)\,d^3p\notag\\
+&= \pi\sum_{\alpha'}\iiint|\me{k}{V}{P\omega\chi\alpha'}|^2\,\delta(W'-W)P^2dP\sin\omega\,d\omega d\chi\notag\\
+&= \pi\sum_{\alpha'}P'W'c^{-2}\iint|\me{k}{V}{P'\omega\chi\alpha'}|^2\sin\omega\,d\omega d\chi.
+\eqn{51}
+\end{align}
+Thus
+\begin{equation}
+\braket{k}{H'} = h^{\frac32}\me{k}{V}{\vect{p}^0\alpha^0}/(E'-E_k-a+ib).
+\eqn{52}
+\end{equation}
+Note that $a$ and $b$ are real and that $b$ is positive.
+
+This value for $\braket{k}{H'}$ substituted in \er{49} gives for the scattering coefficient
+\begin{equation}
+\frac{4\pi^2h^2W^0W'P'}{c^4P^0}\,\frac{|\me{\vect{p}'\alpha'}{V}{k}|^2|\me{k}{V}{\vect{p}^0\alpha^0}|^2}{(E'-E_k-a)^2+b^2}.
+\eqn{53}
+\end{equation}
+One can obtain the total effective area that the incident particle must hit in order to be scattered anywhere by integrating \er{53} over all directions of scattering, i.e.\ by integrating over all directions of the vector $\vect{p}'$ with its magnitude kept fixed at $P'$, and then summing over all $\alpha'$ that are to be taken into consideration, i.e.\ for which $W' > mc^2$. This gives, with the help of \er{51}, the result
+\begin{equation}
+\frac{4\pi h^2W^0}{c^2P^0}\,\frac{b|\me{k}{V}{\vect{p}^0\alpha^0}|^2}{(E'-E_k-a)^2+b^2}.
+\eqn{54}
+\end{equation}
+
+If we suppose $E'$ to vary continuously through the value $E_k$, the main variation of \er{53} or \er{54} will be due to the small denominator $(E'-E_k-a)^2+b^2$. If we neglect the dependence of the other factors in \er{53} and \er{54} on $E'$, then the maximum scattering will occur when $E'$ has the value $E_k+a$ and the scattering will be half its maximum when $E$ differs\ednote{Printed so; $E'$ is meant.} from this value by an amount $b$. The large amount of scattering that occurs for values of the energy of the incident particle that make $E'$ nearly equal to $E_k$ give rise to the phenomenon of an absorption line. The centre of the line is displaced by an amount
+% Source PDF 218
+\origpage{204}%
+$a$ from the resonance energy of the incident particle, i.e.\ the energy which would make the total energy just $E_k$, while the quantity $b$ is what is sometimes called the half-width of the line.
+
+\sect{53}{Emission and absorption}
+For studying emission and absorption we must consider non-stationary states of the system and must use the perturbation method of \sr{44}. To determine the coefficient of spontaneous emission we must take an initial state for which the particle is absorbed, corresponding to a ket $\ket{k}$, and determine the probability that at some later time the particle shall be on its way to infinity with a definite momentum. The method of \sr{46} can now be applied. From the result \er[VII]{39} of that section we see that the probability per unit time per unit range of $\omega$ and $\chi$, of the particle being emitted in any direction $\omega'$, $\chi'$ with the scatterer being left in state $\alpha'$ is
+\begin{equation}
+2\pi\hbar^{-1}|\me{W'\omega'\chi'\alpha'}{V}{k}|^2,
+\eqn{55}
+\end{equation}
+provided, of course, that $\alpha'$ is such that the energy $W'$, given by \er{18}, of the particle is greater than $mc^2$. For values of $\alpha'$ that do not satisfy this condition there is no emission possible. The matrix element $\me{W'\omega'\chi'\alpha'}{V}{k}$ here must refer to a representation in which $W$, $\omega$, $\chi$, and $\alpha$ are diagonal with the weight function unity. The matrix elements of $V$ appearing in the three preceding sections refer to a representation in which $p_x$, $p_y$, $p_z$ are diagonal with the weight function unity, or $P$, $\omega$, $\chi$ are diagonal with the weight function $P^2\sin\omega$. They would thus refer to a representation in which $W$, $\omega$, $\chi$ are diagonal with the weight function $dP/dW\,.\,P^2\sin\omega = WP/c^2\,.\,\sin\omega$. Thus the matrix element $\me{W'\omega'\chi'\alpha'}{V}{k}$ in \er{55} is equal to $(W'P'/c^2\,.\,\sin\omega')^{\half}$ times our previous matrix element $\me{W'\omega'\chi'\alpha'}{V}{k}$ or $\me{\vect{p}'\alpha'}{V}{k}$, so that \er{55} is equal to
+\[
+\frac{2\pi}{\hbar}\,\frac{W'P'}{c^2}\sin\omega'|\me{\vect{p}'\alpha'}{V}{k}|^2.
+\]
+The probability of emission per unit solid angle per unit time, with the scatterer simultaneously dropping to state $\alpha'$, is thus
+\begin{equation}
+\frac{2\pi}{\hbar}\,\frac{W'P'}{c^2}|\me{\vect{p}'\alpha'}{V}{k}|^2.
+\eqn{56}
+\end{equation}
+
+To obtain the total probability per unit time of the particle being emitted in any direction, with any final state for the scatterer, we
+% Source PDF 219
+\origpage{205}%
+must integrate \er{56} over all angles $\omega'$, $\chi'$ and sum over all states $\alpha'$ whose energy $H_s(\alpha')$ is such that $H_s(\alpha')+mc^2 < E_k$. The result is just $2b/\hbar$, where $b$ is defined by \er{51}. \emph{There is thus this simple relation between the total emission coefficient and the half-width $b$ of the absorption line.}
+
+Let us now consider absorption. This requires that we shall take an initial state for which the particle is certainly not absorbed but is incident with a definite momentum. Thus the ket corresponding to the initial state must be of the form \er{19}. We must now determine the probability of the particle being absorbed after time $t$. Since our final state $k$ is not one of a continuous range, we cannot use directly the result \er[VII]{39} of \sr{46}. If, however, we take
+\begin{equation}
+\ket{0} = \ket{\vect{p}^0\alpha^0},
+\eqn{57}
+\end{equation}
+as the ket corresponding to the initial state, the analysis of \S\S\,44 and~46 is still applicable as far as equation \er[VII]{36} and shows us that the probability of the particle being absorbed into state $k$ after time $t$ is
+\[
+2|\me{k}{V}{\vect{p}^0\alpha^0}|^2[1-\cos\{(E_k-E')t/\hbar\}]/(E_k-E')^2.
+\]
+This corresponds to a distribution of incident particles of density $h^{-3}$, owing to the omission of the factor $h^{\frac32}$ from \er{57}, as compared with \er{19}. The probability of there being an absorption after time $t$ when there is one incident particle crossing unit area per unit time is therefore
+\begin{equation}
+2h^3W^0/c^2P^0\,.\,|\me{k}{V}{\vect{p}^0\alpha^0}|^2[1-\cos\{(E_k-E')t/\hbar\}]/(E_k-E')^2.
+\eqn{58}
+\end{equation}
+
+To obtain the absorption coefficient we must consider the incident particles not all to have exactly the same energy $W^0 = E'-H_s(\alpha^0)$, but to have a distribution of energy values about the correct value $E_k-H_s(\alpha^0)$ required for absorption. If we take a beam of incident particles consisting of one crossing unit area per unit time per unit energy range, the probability of there being an absorption after time $t$ will be given by the integral of \er{58} with respect to $E'$. This integral may be evaluated in the same way as \er[VII]{37} of \sr{46} and is equal to
+\[
+4\pi^2h^2W^0t/c^2P^0\,.\,|\me{k}{V}{\vect{p}^0\alpha^0}|^2.
+\]
+The probability per unit time of an absorption taking place with an incident beam of one particle per unit area per unit time per unit energy range is therefore
+\begin{equation}
+4\pi^2h^2W^0/c^2P^0\,.\,|\me{k}{V}{\vect{p}^0\alpha^0}|^2,
+\eqn{59}
+\end{equation}
+which is the absorption coefficient.
+
+% Source PDF 220
+\origpage{206}%
+The connexion between the absorption and emission coefficients \er{59} and \er{56} and the resonance scattering coefficients calculated in the preceding section should be noted. When the incident beam does not consist of particles all with the same energy, but consists of a unit distribution of particles per unit energy range crossing unit area per unit time, the total number of incident particles with energies near an absorption line that get scattered will be given by the integral of \er{54} with respect to $E'$. If one neglects the dependence of the numerator of \er{54} on $E'$, this integral will, since
+\[
+\int_{-\infty}^{\infty}\frac{b}{(E'-E_k-a)^2+b^2}\,dE' = \pi,
+\]
+have just the value \er{59}. Thus \emph{the total number of scattered particles in the neighbourhood of an absorption line is equal to the total number absorbed.} We can therefore regard all these scattered particles as absorbed particles that are subsequently re-emitted in a different direction. Further, the number of particles in the neighbourhood of the absorption line that get scattered per unit solid angle about a given direction specified by $\vect{p}'$ and then belong to scatterers in state $\alpha'$ will be given by the integral with respect to $E'$ of \er{53}, which integral has in the same way the value
+\[
+\frac{4\pi^2h^2W^0W'P'}{c^4P^0}\,\frac{\pi}{b}|\me{\vect{p}'\alpha'}{V}{k}|^2|\me{k}{V}{\vect{p}^0\alpha^0}|^2.
+\]
+This is just equal to the absorption coefficient \er{59} multiplied by the emission coefficient \er{56} divided by $2b/\hbar$, the total emission coefficient. This is in agreement with the point of view of regarding the resonance scattered particles as those that are absorbed and then re-emitted, with the absorption and emission processes governed independently each by its own probability law, since this point of view would make the fraction of the total number of absorbed particles that are re-emitted in a unit solid angle about a given direction just the emission coefficient for this direction divided by the total emission coefficient.

@@ -1,0 +1,1060 @@
+% Source PDF 150
+\chapter{Elementary Applications}
+\origpage{136}%
+\sect{34}{The harmonic oscillator}
+\lead{A simple} and interesting example of a dynamical system in quantum mechanics is the harmonic oscillator. This example is of importance for general theory, because it forms a corner-stone in the theory of radiation. The dynamical variables needed for describing the system are just one coordinate $q$ and its conjugate momentum $p$. The Hamiltonian in classical mechanics is
+\begin{equation}
+H=\frac{1}{2m}(p^2+m^2\omega^2q^2),
+\eqn{1}
+\end{equation}
+where $m$ is the mass of the oscillating particle and $\omega$ is $2\pi$ times the frequency. We assume the same Hamiltonian in quantum mechanics. This Hamiltonian, together with the quantum condition \er[IV]{10} of \sr{22}, define the system completely.
+
+The Heisenberg equations of motion are
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+\dot q_t&=[q_t,H]=p_t/m,\\
+\dot p_t&=[p_t,H]=-m\omega^2q_t.
+\end{aligned}
+\end{braced}
+\eqn{2}
+\end{equation}
+It is convenient to introduce the dimensionless complex dynamical variable
+\begin{equation}
+\eta=(2m\hbar\omega)^{-\half}(p+im\omega q).
+\eqn{3}
+\end{equation}
+The equations of motion \er{2} give
+\[
+\dot\eta_t=(2m\hbar\omega)^{-\half}(-m\omega^2q_t+i\omega p_t)=i\omega\eta_t.
+\]
+This equation can be integrated to give
+\begin{equation}
+\eta_t=\eta_0e^{i\omega t},
+\eqn{4}
+\end{equation}
+where $\eta_0$ is a linear operator independent of $t$, and is equal to the value of $\eta_t$ at time $t=0$. The above equations are all as in the classical theory.
+
+We can express $q$ and $p$ in terms of $\eta$ and its conjugate complex $\cc{\eta}$ and may thus work entirely in terms of $\eta$ and $\cc{\eta}$. We have
+\begin{align}
+\hbar\omega\eta\cc{\eta}&=(2m)^{-1}(p+im\omega q)(p-im\omega q)\notag\\
+&=(2m)^{-1}[p^2+m^2\omega^2q^2+im\omega(qp-pq)]\notag\\
+&=H-\half\hbar\omega\eqn{5}
+\end{align}
+and similarly
+\begin{equation}
+\hbar\omega\cc{\eta}\eta=H+\half\hbar\omega.
+\eqn{6}
+\end{equation}
+Thus
+\begin{equation}
+\cc{\eta}\eta-\eta\cc{\eta}=1.
+\eqn{7}
+\end{equation}
+% Source PDF 151
+\origpage{137}%
+Equation \er{5} or \er{6} gives $H$ in terms of $\eta$ and $\cc{\eta}$ and \er{7} gives the commutation relation connecting $\eta$ and $\cc{\eta}$. From \er{5}
+\[
+\hbar\omega\cc{\eta}\eta\cc{\eta}=\cc{\eta}H-\half\hbar\omega\cc{\eta}
+\]
+and from \er{6}
+\[
+\hbar\omega\cc{\eta}\eta\cc{\eta}=H\cc{\eta}+\half\hbar\omega\cc{\eta}.
+\]
+Thus
+\begin{equation}
+\cc{\eta}H-H\cc{\eta}=\hbar\omega\cc{\eta}.
+\eqn{8}
+\end{equation}
+Also, \er{7} leads to
+\begin{equation}
+\cc{\eta}\eta^n-\eta^n\cc{\eta}=n\eta^{n-1}
+\eqn{9}
+\end{equation}
+for any positive integer $n$, as may be verified by induction, since, by multiplying \er{9} by $\eta$ on the left, we can deduce \er{9} with $n+1$ for $n$.
+
+Let $H'$ be an eigenvalue of $H$ and $\ket{H'}$ an eigenket belonging to it. From \er{5}
+\[
+\hbar\omega\me{H'}{\eta\cc{\eta}}{H'}=\me{H'}{H-\half\hbar\omega}{H'}=(H'-\half\hbar\omega)\braket{H'}{H'}.
+\]
+Now $\me{H'}{\eta\cc{\eta}}{H'}$ is the square of the length of the ket $\cc{\eta}\ket{H'}$, and hence
+\[
+\me{H'}{\eta\cc{\eta}}{H'}\geqslant0,
+\]
+the case of equality occurring only if $\cc{\eta}\ket{H'}=0$. Also $\braket{H'}{H'}>0$. Thus
+\begin{equation}
+H'\geqslant\half\hbar\omega,
+\eqn{10}
+\end{equation}
+the case of equality occurring only if $\cc{\eta}\ket{H'}=0$. From the form \er{1} of $H$ as a sum of squares, we should expect its eigenvalues to be all positive or zero (since the average value of $H$ for any state must be positive or zero). We now have the more stringent condition \er{10}.
+
+From \er{8}
+\begin{equation}
+H\cc{\eta}\ket{H'}=(\cc{\eta}H-\hbar\omega\cc{\eta})\ket{H'}=(H'-\hbar\omega)\cc{\eta}\ket{H'}.
+\eqn{11}
+\end{equation}
+Now if $H'\ne\half\hbar\omega$, $\cc{\eta}\ket{H'}$ is not zero and is then according to \er{11} an eigenket of $H$ belonging to the eigenvalue $H'-\hbar\omega$. Thus, with $H'$ any eigenvalue of $H$ not equal to $\half\hbar\omega$, $H'-\hbar\omega$ is another eigenvalue of $H$. We can repeat the argument and infer that, if $H'-\hbar\omega\ne\half\hbar\omega$, $H'-2\hbar\omega$ is another eigenvalue of $H$. Continuing in this way, we obtain the series of eigenvalues $H'$, $H'-\hbar\omega$, $H'-2\hbar\omega$, $H'-3\hbar\omega,\dots$, which cannot extend to infinity, because then it would contain eigenvalues contradicting \er{10}, and can terminate only with the value $\half\hbar\omega$. Again, from the conjugate complex of equation \er{8}
+\[
+H\eta\ket{H'}=(\eta H+\hbar\omega\eta)\ket{H'}=(H'+\hbar\omega)\eta\ket{H'},
+\]
+showing that $H'+\hbar\omega$ is another eigenvalue of $H$, with $\eta\ket{H'}$ as an eigenket belonging to it, unless $\eta\ket{H'}=0$. The latter alternative can be ruled out, since it would lead to
+\[
+0=\hbar\omega\cc{\eta}\eta\ket{H'}=(H+\half\hbar\omega)\ket{H'}=(H'+\half\hbar\omega)\ket{H'},
+\]
+% Source PDF 152
+\origpage{138}%
+which contradicts \er{10}. Thus $H'+\hbar\omega$ is always another eigenvalue of $H$, and so are $H'+2\hbar\omega$, $H'+3\hbar\omega$ and so on. Hence the eigenvalues of $H$ are the series of numbers
+\begin{equation}
+\half\hbar\omega,\qquad \tfrac32\hbar\omega,\qquad \tfrac52\hbar\omega,\qquad \tfrac72\hbar\omega,\qquad \dots.
+\eqn{12}
+\end{equation}
+extending to infinity. These are the possible energy values for the harmonic oscillator.
+
+Let $\ket{0}$ be an eigenket of $H$ belonging to the lowest eigenvalue $\half\hbar\omega$, so that
+\begin{equation}
+\cc{\eta}\ket{0}=0,
+\eqn{13}
+\end{equation}
+and form the sequence of kets
+\begin{equation}
+\ket{0},\qquad \eta\ket{0},\qquad \eta^2\ket{0},\qquad \eta^3\ket{0},\qquad \dots.
+\eqn{14}
+\end{equation}
+These kets are all eigenkets of $H$, belonging to the sequence of eigenvalues \er{12} respectively. From \er{9} and \er{13}
+\begin{equation}
+\cc{\eta}\eta^n\ket{0}=n\eta^{n-1}\ket{0}
+\eqn{15}
+\end{equation}
+for any non-negative integer $n$. Thus the set of kets \er{14} is such that $\eta$ or $\cc{\eta}$ applied to any one of the set gives a ket dependent on the set. Now all the dynamical variables in our problem are expressible in terms of $\eta$ and $\cc{\eta}$, so the kets \er{14} must form a complete set (otherwise there would be some more dynamical variables). There is just one of these kets for each eigenvalue \er{12} of $H$, so $H$ by itself forms a complete commuting set of observables. The kets \er{14} correspond to the various stationary states of the oscillator. The stationary state with energy $(n+\half)\hbar\omega$, corresponding to $\eta^n\ket{0}$, is called the $n$th quantum state.
+
+The square of the length of the ket $\eta^n\ket{0}$ is
+\[
+\me{0}{\cc{\eta}^n\eta^n}{0}=n\me{0}{\cc{\eta}^{n-1}\eta^{n-1}}{0}
+\]
+with the help of \er{15}. By induction, we find that
+\begin{equation}
+\me{0}{\cc{\eta}^n\eta^n}{0}=n!
+\eqn{16}
+\end{equation}
+provided $\ket{0}$ is normalized. Thus the kets \er{14} multiplied by the coefficients $n!^{-\half}$ with $n=0,1,2,\dots$, respectively form the basic kets of a representation, namely the representation with $H$ diagonal. Any ket $\ket{x}$ can be expanded in the form
+\begin{equation}
+\ket{x}=\sum_0^\infty x_n\eta^n\ket{0},
+\eqn{17}
+\end{equation}
+where the $x_n$'s are numbers. In this way the ket $\ket{x}$ is put into correspondence with a power series $\sum x_n\eta^n$ in the variable $\eta$, the various terms in the power series corresponding to the various stationary states. If $\ket{x}$ is normalized, it defines a state for which
+% Source PDF 153
+\origpage{139}%
+the probability of the oscillator being in the $n$th quantum state, i.e.\ the probability of $H$ having the value $(n+\half)\hbar\omega$, is
+\begin{equation}
+P_n=n!\,|x_n|^2,
+\eqn{18}
+\end{equation}
+as follows from the same argument which led to \er[III]{51} of \sr{18}.
+
+We may consider the ket $\ket{0}$ as a standard ket and the power series in $\eta$ as a wave function, since any ket can be expressed as such a wave function multiplied into this standard ket. We get a kind of wave function differing from the usual kind, introduced by equations \er[III]{62} of \sr{20}, in that it is a function of the complex dynamical variable $\eta$ instead of observables. It was first introduced by V.~Fock, so we shall call the representation Fock's representation. It is for many purposes the most convenient representation for describing states of the harmonic oscillator. The standard ket $\ket{0}$ satisfies the condition \er{13}, which replaces the conditions \er[IV]{43} of \sr{22} for the standard ket in Schrödinger's representation.
+
+Let us introduce Schrödinger's representation with $q$ diagonal and obtain the representatives of the stationary states. From \er{13} and \er{3}
+\[
+(p-im\omega q)\ket{0}=0,
+\]
+so
+\[
+\me{q'}{p-im\omega q}{0}=0.
+\]
+With the help of \er[IV]{45} of \sr{22}, this gives
+\begin{equation}
+\hbar\pd{}{q'}\braket{q'}{0}+m\omega q'\braket{q'}{0}=0.
+\eqn{19}
+\end{equation}
+The solution of this differential equation is
+\begin{equation}
+\braket{q'}{0}=(m\omega/\pi\hbar)^{\frac14}e^{-m\omega q'^2/2\hbar},
+\eqn{20}
+\end{equation}
+the numerical coefficient being chosen so as to make $\ket{0}$ normalized. We have here the representative of the \emph{normal state}, as the state of lowest energy is called. The representatives of the other stationary states can be obtained from it. We have from \er{3}
+\begin{align}
+\me{q'}{\eta^n}{0}&=(2m\hbar\omega)^{-n/2}\me{q'}{(p+im\omega q)^n}{0}\notag\\
+&=(2m\hbar\omega)^{-n/2}i^n\left(-\hbar\pd{}{q'}+m\omega q'\right)^n\braket{q'}{0}\notag\\
+&=i^n(2m\hbar\omega)^{-n/2}(m\omega/\pi\hbar)^{\frac14}\left(-\hbar\pd{}{q'}+m\omega q'\right)^ne^{-m\omega q'^2/2\hbar}.\eqn{21}
+\end{align}
+This may easily be worked out for small values of $n$. The result is of the form of $e^{-m\omega q'^2/2\hbar}$ times a power series of degree $n$ in $q'$. A further factor $n!^{-\half}$ must be inserted in \er{21} to get the normalized representative of the $n$th quantum state. The phase factor $i^n$ may be discarded.
+
+% Source PDF 154
+\origpage{140}%
+\sect{35}{Angular momentum}
+Let us consider a particle described by the three Cartesian coordinates $x$, $y$, $z$ and their conjugate momenta $p_x$, $p_y$, $p_z$. Its angular momentum about the origin is defined as in the classical theory, by
+\begin{equation}
+m_x=yp_z-zp_y,\qquad m_y=zp_x-xp_z,\qquad m_z=xp_y-yp_x,
+\eqn{22}
+\end{equation}
+or by the vector equation
+\[
+\vect{m}=\vect{x}\times\vect{p}.
+\]
+We must evaluate the P.B.s of the angular momentum components with the dynamical variables $x$, $p_x$, etc., and with each other. This we can do most conveniently with the help of the laws \er[IV]{4} and \er[IV]{5} of \sr{21}, thus
+\begin{gather}
+\begin{braced}
+\begin{aligned}
+[m_z,x]&=[xp_y-yp_x,x]=-y[p_x,x]=y,\\
+[m_z,y]&=[xp_y-yp_x,y]=x[p_y,y]=-x,
+\end{aligned}
+\end{braced}
+\eqn{23}\\
+[m_z,z]=[xp_y-yp_x,z]=0,\eqn{24}
+\end{gather}
+and similarly,
+\begin{gather}
+[m_z,p_x]=p_y,\qquad [m_z,p_y]=-p_x,\eqn{25}\\
+[m_z,p_z]=0,\eqn{26}
+\end{gather}
+with corresponding relations for $m_x$ and $m_y$. Again
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+[m_y,m_z]&=[zp_x-xp_z,m_z]=z[p_x,m_z]-[x,m_z]p_z\\
+&=-zp_y+yp_z=m_x,\\
+[m_z,m_x]&=m_y,\qquad [m_x,m_y]=m_z.
+\end{aligned}
+\end{braced}
+\eqn{27}
+\end{equation}
+These results are all the same as in the classical theory. The sign in the results \er{23}, \er{25}, and \er{27} may easily be remembered from the rule that the $+$ sign occurs when the three dynamical variables, consisting of the two in the P.B.\ on the left-hand side and the one forming the result on the right, are in the cyclic order $(xyz)$ and the $-$ sign occurs otherwise. Equations \er{27} may be put in the vector form
+\begin{equation}
+\vect{m}\times\vect{m}=i\hbar\vect{m}.
+\eqn{28}
+\end{equation}
+
+Now suppose we have several particles with angular momenta $\vect{m}_1$, $\vect{m}_2,\dots$. Each of these angular momentum vectors will satisfy \er{28}, thus
+\[
+\vect{m}_r\times\vect{m}_r=i\hbar\vect{m}_r,
+\]
+and any one of them will commute with any other, so that
+\[
+\vect{m}_r\times\vect{m}_s+\vect{m}_s\times\vect{m}_r=0\quad(r\ne s).
+\]
+
+% Source PDF 155
+\origpage{141}%
+Hence if $\vect{M}=\sum\limits_r\vect{m}_r$ is the total angular momentum,
+\begin{align}
+\vect{M}\times\vect{M}&=\sum_{rs}\vect{m}_r\times\vect{m}_s=\sum_r\vect{m}_r\times\vect{m}_r+\sum_{r<s}(\vect{m}_r\times\vect{m}_s+\vect{m}_s\times\vect{m}_r)\notag\\
+&=i\hbar\sum_r\vect{m}_r=i\hbar\vect{M}.\eqn{29}
+\end{align}
+This result is of the same form as \er{28}, so that the components of the total angular momentum $\vect{M}$ of any number of particles satisfy the same commutation relations as those of the angular momentum of a single particle.
+
+Let $A_x$, $A_y$, $A_z$ denote the three coordinates of any one of the particles, or else the three components of momentum of one of the particles. The $A$'s will commute with the angular momenta of the other particles, and hence from \er{23}, \er{24}, \er{25}, and \er{26}
+\begin{equation}
+[M_z,A_x]=A_y,\qquad [M_z,A_y]=-A_x,\qquad [M_z,A_z]=0.
+\eqn{30}
+\end{equation}
+If $B_x$, $B_y$, $B_z$ are a second set of three quantities denoting the coordinates or momentum components of one of the particles, they will satisfy similar relations to \er{30}. We shall then have
+\begin{align*}
+[M_z,A_xB_x+A_yB_y+A_zB_z]
+&=[M_z,A_x]B_x+A_x[M_z,B_x]+[M_z,A_y]B_y+A_y[M_z,B_y]\\
+&=A_yB_x+A_xB_y-A_xB_y-A_yB_x\\
+&=0.
+\end{align*}
+Thus the scalar product $A_xB_x+A_yB_y+A_zB_z$ commutes with $M_z$, and similarly with $M_x$ and $M_y$. Introduce the vector product
+\[
+\vect{A}\times\vect{B}=\vect{C}
+\]
+or
+\[
+A_yB_z-A_zB_y=C_x,\qquad A_zB_x-A_xB_z=C_y,\qquad A_xB_y-A_yB_x=C_z.
+\]
+We have
+\[
+[M_z,C_x]=-A_xB_z+A_zB_x=C_y
+\]
+and similarly
+\[
+[M_z,C_y]=-C_x,\qquad [M_z,C_z]=0.
+\]
+These equations are again of the form \er{30}, with $\vect{C}$ for $\vect{A}$. We can conclude from this work that equations of the form \er{30} hold for the three components of any vector that we can construct from our dynamical variables, and that any scalar commutes with $\vect{M}$.
+
+We can introduce linear operators $R$ referring to rotations about the origin in the same way in which we introduced the linear operators $D$ in \sr{25} referring to displacements. Taking a rotation through an
+% Source PDF 156
+\origpage{142}%
+angle $\delta\phi$ about the $z$-axis and making $\delta\phi$ infinitesimal, we can obtain the limit operator corresponding to \er[IV]{64} of \sr{25},
+\[
+\lim_{\delta\phi\to0}(R-1)/\delta\phi,
+\]
+which we shall call the \emph{rotation operator} about the $z$-axis and denote by $r_z$. Like the displacement operators, $r_z$ is a pure imaginary linear operator and is undetermined to the extent of an arbitrary additive pure imaginary number. Corresponding to \er[IV]{66} of \sr{25}, the change in any dynamical variable $v$ caused by a rotation through a small angle $\delta\phi$ about the $z$-axis is
+\begin{equation}
+\delta\phi(r_zv-vr_z),
+\eqn{31}
+\end{equation}
+to the first order in $\delta\phi$. Now the changes produced in the three components $A_x$, $A_y$, $A_z$ of a vector by a (right-handed) rotation $\delta\phi$ about the $z$-axis applied to all measuring apparatus are $\delta\phi A_y$, $-\delta\phi A_x$, and $0$ respectively, and any scalar quantity is unchanged by the rotation. Equating these changes to \er{31}, we find that
+\begin{gather*}
+r_zA_x-A_xr_z=A_y,\qquad r_zA_y-A_yr_z=-A_x,\\
+r_zA_z-A_zr_z=0,
+\end{gather*}
+and $r_z$ commutes with any scalar. Comparing these results with \er{30}, we see that $i\hbar r_z$ satisfies the same commutation relations as $M_z$. Their difference, $M_z-i\hbar r_z$, commutes with all the dynamical variables and must therefore be a number. This number, which is necessarily real since $M_z$ and $i\hbar r_z$ are real, may be made zero by a suitable choice of the arbitrary pure imaginary number that can be added to $r_z$. We then have the result
+\begin{equation}
+M_z=i\hbar r_z.
+\eqn{32}
+\end{equation}
+Similar equations hold for $M_x$ and $M_y$. They are the analogues of \er[IV]{69} of \sr{25}. Thus \emph{the total angular momentum is connected with the rotation operators as the total momentum is connected with the displacement operators.} This conclusion is valid for any point as origin.
+
+The above argument applies to the angular momentum arising from the motion of particles, defined by \er{22} for each particle. There is another kind of angular momentum occurring in atomic theory, \emph{spin angular momentum}. The former kind of angular momentum will be called \emph{orbital angular momentum}, to distinguish it. The spin angular momentum of a particle should be pictured as due to some internal motion of the particle, so that it is associated with different degrees of freedom from those describing the motion of the particle as a whole,
+% Source PDF 157
+\origpage{143}%
+and hence the dynamical variables that describe the spin must commute with $x$, $y$, $z$, $p_x$, $p_y$, and $p_z$. The spin does not correspond very closely to anything in classical mechanics, so the method of classical analogy is not suitable for studying it. However, we can build up a theory of the spin simply from the assumption that the components of the spin angular momentum are connected with the rotation operators in the same way as we had above for orbital angular momentum, i.e.\ equation \er{32} holds with $M_z$ as the $z$ component of the spin angular momentum of a particle and $r_z$ as the rotation operator about the $z$-axis referring to states of spin of that particle. With this assumption, the commutation relations connecting the components of the spin angular momentum $\vect{M}$ with any vector $\vect{A}$ referring to the spin must be of the standard form \er{30}, and hence, taking $\vect{A}$ to be the spin angular momentum itself, we have equation \er{29} holding also for the spin. We now have \er{29} holding quite generally, for any sum of spin and orbital angular momenta, and also \er{30} will hold generally, for $\vect{M}$ the total spin and orbital angular momentum and $\vect{A}$ any vector dynamical variable, and the connexion between angular momentum and rotation operators will be always valid.
+
+As an immediate consequence of this connexion, we can deduce the \emph{law of conservation of angular momentum}. For an isolated system, the Hamiltonian must be unchanged by any rotation about the origin, in other words it must be a scalar, so it must commute with the angular momentum about the origin. Thus the angular momentum is a constant of the motion. For this argument the origin may be any point.
+
+As a second immediate consequence, we can deduce that \emph{a state with zero total angular momentum is spherically symmetrical.} The state will correspond to a ket $\ket{S}$, say, satisfying
+\begin{equation}
+M_x\ket{S}=M_y\ket{S}=M_z\ket{S}=0,
+\eqn{33}
+\end{equation}
+and hence
+\[
+r_x\ket{S}=r_y\ket{S}=r_z\ket{S}=0.
+\]
+This shows that the ket $\ket{S}$ is unaltered by infinitesimal rotations, and it must therefore be unaltered by finite rotations, since the latter can be built up from infinitesimal ones. Thus the state is spherically symmetrical. The result may be understood in this way: if a state has zero total angular momentum, the dynamical system is equally likely to have any orientation, and hence spherical symmetry occurs. It is
+% Source PDF 158
+\origpage{144}%
+analogous to stating that if a state has zero total linear momentum, the system is equally likely to be anywhere in space.
+
+The converse result is also true, \emph{a spherically symmetrical state has zero total angular momentum.} This is obvious physically, since angular momentum is of the nature of a vector and, if it is not zero, its existence must destroy the spherical symmetry.
+
+It should be noted that in \er{33} we have a ket $\ket{S}$ that is a simultaneous eigenket for non-commuting observables. This is usually not possible, but it is possible in the present special case, because the three equations \er{33} together with the commutation relations \er{29} do not lead to any inconsistency.
+
+\sect{36}{Properties of angular momentum}
+There are some general properties of angular momentum, deducible simply from the commutation relations between the three components. These properties must hold equally for spin and orbital angular momentum. Let $m_x$, $m_y$, $m_z$ be the three components of an angular momentum, and introduce the quantity $\beta$ defined by
+\[
+\beta=m_x^2+m_y^2+m_z^2.
+\]
+Since $\beta$ is a scalar it must commute with $m_x$, $m_y$, and $m_z$. Let us suppose we have a dynamical system for which $m_x$, $m_y$, $m_z$ are the only dynamical variables. Then $\beta$ commutes with everything and must be a number. We can study this dynamical system on much the same lines as we used for the harmonic oscillator in \sr{34}.
+
+Put
+\[
+m_x-im_y=\eta.
+\]
+From the commutation relations \er{27} we get
+\begin{align}
+\cc{\eta}\eta=(m_x+im_y)(m_x-im_y)&=m_x^2+m_y^2-i(m_xm_y-m_ym_x)\notag\\
+&=\beta-m_z^2+\hbar m_z\eqn{34}
+\end{align}
+and similarly
+\begin{equation}
+\eta\cc{\eta}=\beta-m_z^2-\hbar m_z.
+\eqn{35}
+\end{equation}
+Thus
+\begin{equation}
+\cc{\eta}\eta-\eta\cc{\eta}=2\hbar m_z.
+\eqn{36}
+\end{equation}
+Also
+\begin{equation}
+m_z\eta-\eta m_z=i\hbar m_y-\hbar m_x=-\hbar\eta.
+\eqn{37}
+\end{equation}
+We assume that the components of an angular momentum are observables and thus $m_z$ has eigenvalues. Let $m_z'$ be one of them, and $\ket{m_z'}$ an eigenket belonging to it. From \er{34}
+\[
+\me{m_z'}{\cc{\eta}\eta}{m_z'}=\me{m_z'}{\beta-m_z^2+\hbar m_z}{m_z'}=(\beta-m_z'^2+\hbar m_z')\braket{m_z'}{m_z'}.
+\]
+% Source PDF 159
+\origpage{145}%
+The left-hand side here is the square of the length of the ket $\eta\ket{m_z'}$ and is thus greater than or equal to zero, the case of equality occurring if and only if $\eta\ket{m_z'}=0$. Hence
+\[
+\beta-m_z'^2+\hbar m_z'\geqslant0,
+\]
+or
+\begin{equation}
+\beta+\tfrac14\hbar^2\geqslant(m_z'-\half\hbar)^2.
+\eqn{38}
+\end{equation}
+Thus
+\[
+\beta+\tfrac14\hbar^2\geqslant0.
+\]
+Defining the number $k$ by
+\begin{equation}
+k+\half\hbar=(\beta+\tfrac14\hbar^2)^{\half}=(m_x^2+m_y^2+m_z^2+\tfrac14\hbar^2)^{\half},
+\eqn{39}
+\end{equation}
+so that $k\geqslant-\half\hbar$, the inequality \er{38} becomes
+\[
+k+\half\hbar\geqslant|m_z'-\half\hbar|
+\]
+or
+\begin{equation}
+k+\hbar\geqslant m_z'\geqslant-k.
+\eqn{40}
+\end{equation}
+An equality occurs if and only if $\eta\ket{m_z'}=0$. Similarly from \er{35}
+\[
+\me{m_z'}{\eta\cc{\eta}}{m_z'}=(\beta-m_z'^2-\hbar m_z')\braket{m_z'}{m_z'},
+\]
+showing that
+\[
+\beta-m_z'^2-\hbar m_z'\geqslant0
+\]
+or
+\[
+k\geqslant m_z'\geqslant-k-\hbar,
+\]
+with an equality occurring if and only if $\cc{\eta}\ket{m_z'}=0$. This result combined with \er{40} shows that $k\geqslant0$ and
+\begin{equation}
+k\geqslant m_z'\geqslant-k,
+\eqn{41}
+\end{equation}
+with $m_z'=k$ if $\cc{\eta}\ket{m_z'}=0$ and $m_z'=-k$ if $\eta\ket{m_z'}=0$.
+
+From \er{37}
+\[
+m_z\eta\ket{m_z'}=(\eta m_z-\hbar\eta)\ket{m_z'}=(m_z'-\hbar)\eta\ket{m_z'}.
+\]
+Now if $m_z'\ne-k$, $\eta\ket{m_z'}$ is not zero and is then an eigenket of $m_z$ belonging to the eigenvalue $m_z'-\hbar$. Similarly, if $m_z'-\hbar\ne-k$, $m_z'-2\hbar$ is another eigenvalue of $m_z$, and so on. We get in this way a series of eigenvalues $m_z'$, $m_z'-\hbar$, $m_z'-2\hbar,\dots$, which must terminate from \er{41}, and can terminate only with the value $-k$. Again, from the conjugate complex of equation \er{37}
+\[
+m_z\cc{\eta}\ket{m_z'}=(\cc{\eta}m_z+\hbar\cc{\eta})\ket{m_z'}=(m_z'+\hbar)\cc{\eta}\ket{m_z'},
+\]
+showing that $m_z'+\hbar$ is another eigenvalue of $m_z$ unless $\cc{\eta}\ket{m_z'}=0$, in which case $m_z'=k$. Continuing in this way we get a series of eigenvalues $m_z'$, $m_z'+\hbar$, $m_z'+2\hbar,\dots$, which must terminate from \er{41}, and can terminate only with the value $k$. We can conclude that $2k$ is an integral multiple of $\hbar$ and that the eigenvalues of $m_z$ are
+\begin{equation}
+k,\quad k-\hbar,\quad k-2\hbar,\quad \dots,\quad -k+\hbar,\quad -k.
+\eqn{42}
+\end{equation}
+% Source PDF 160
+\origpage{146}%
+The eigenvalues of $m_x$ and $m_y$ are the same, from symmetry. These eigenvalues are all integral or half odd integral multiples of $\hbar$, according to whether $2k$ is an even or odd multiple of $\hbar$.
+
+Let $\ket{\mathrm{max}}$ be an eigenket of $m_z$ belonging to the maximum eigenvalue $k$, so that
+\begin{equation}
+\cc{\eta}\ket{\mathrm{max}}=0,
+\eqn{43}
+\end{equation}
+and form the sequence of kets
+\begin{equation}
+\ket{\mathrm{max}},\quad \eta\ket{\mathrm{max}},\quad \eta^2\ket{\mathrm{max}},\quad \dots,\quad \eta^{2k/\hbar}\ket{\mathrm{max}}.
+\eqn{44}
+\end{equation}
+These kets are all eigenkets of $m_z$, belonging to the sequence of eigenvalues \er{42} respectively. The set of kets \er{44} is such that the operator $\eta$ applied to any one of them gives a ket dependent on the set ($\eta$ applied to the last gives zero), and from \er{36} and \er{43} one sees that $\cc{\eta}$ applied to any one of the set also gives a ket dependent on the set. All the dynamical variables for the system we are now dealing with are expressible in terms of $\eta$ and $\cc{\eta}$, so the set of kets \er{44} is a complete set. There is just one of these kets for each eigenvalue \er{42} of $m_z$, so $m_z$ by itself forms a complete commuting set of observables.
+
+It is convenient to define the magnitude of the angular momentum vector $\vect{m}$ to be $k$, given by \er{39}, rather than $\beta^{\half}$, because the possible values for $k$ are
+\begin{equation}
+0,\quad \half\hbar,\quad \hbar,\quad \tfrac32\hbar,\quad 2\hbar,\quad \dots,
+\eqn{45}
+\end{equation}
+extending to infinity, while the possible values for $\beta^{\half}$ are a more complicated set of numbers.
+
+For a dynamical system involving other dynamical variables besides $m_x$, $m_y$, and $m_z$, there may be variables that do not commute with $\beta$. Then $\beta$ is no longer a number, but a general linear operator. This happens for any orbital angular momentum \er{22}, as $x$, $y$, $z$, $p_x$, $p_y$, and $p_z$ do not commute with $\beta$. We shall assume that $\beta$ is always an observable, and $k$ can then be defined by \er{39} with the positive square root function and is also an observable. We shall call $k$ so defined the magnitude of the angular momentum vector $\vect{m}$ in the general case. The above analysis by which we obtained the eigenvalues of $m_z$ is still valid if we replace $\ket{m_z'}$ by a simultaneous eigenket $\ket{k'm_z'}$ of the commuting observables $k$ and $m_z$, and leads to the result that the possible eigenvalues for $k$ are the numbers \er{45}, and for each eigenvalue $k'$ of $k$ the eigenvalues of $m_z$ are the numbers \er{42} with $k'$ substituted for $k$. We have here an example of a phenomenon which we have not met with previously, namely that with two commuting observables, the eigenvalues of one depend on what eigenvalue we
+% Source PDF 161
+\origpage{147}%
+assign to the other. This phenomenon may be understood as the two observables being not altogether independent, but partially functions of one another. The number of independent simultaneous eigenkets of $k$ and $m_z$ belonging to the eigenvalues $k'$ and $m_z'$ must be independent of $m_z'$, since for each independent $\ket{k'm_z'}$ we can obtain an independent $\ket{k'm_z''}$, for any $m_z''$ in the sequence \er{42}, by multiplying $\ket{k'm_z'}$ by a suitable power of $\eta$ or $\cc{\eta}$.
+
+As an example let us consider a dynamical system with two angular momenta $\vect{m}_1$ and $\vect{m}_2$, which commute with one another. If there are no other dynamical variables, then all the dynamical variables commute with the magnitudes $k_1$ and $k_2$ of $\vect{m}_1$ and $\vect{m}_2$, so $k_1$ and $k_2$ are numbers. However, the magnitude $K$ of the resultant angular momentum $\vect{M}=\vect{m}_1+\vect{m}_2$ is not a number (it does not commute with the components of $\vect{m}_1$ and $\vect{m}_2$) and it is interesting to work out the eigenvalues of $K$. This can be done most simply by a method of counting independent kets. There is one independent simultaneous eigenket of $m_{1z}$ and $m_{2z}$ belonging to any eigenvalue $m_{1z}'$ having one of the values $k_1$, $k_1-\hbar$, $k_1-2\hbar,\dots$, $-k_1$ and any eigenvalue $m_{2z}'$ having one of the values $k_2$, $k_2-\hbar$, $k_2-2\hbar,\dots$, $-k_2$, and this ket is an eigenket of $M_z$ belonging to the eigenvalue $M_z'=m_{1z}'+m_{2z}'$. The possible values of $M_z'$ are thus $k_1+k_2$, $k_1+k_2-\hbar$, $k_1+k_2-2\hbar,\dots$, $-k_1-k_2$, and the number of times each of them occurs is given by the following scheme (if we assume for definiteness that $k_1\geqslant k_2$),
+\begin{equation}
+\begin{braced}
+\begin{array}{@{}l@{}}
+\begin{array}{@{}c@{\;\,}c@{\;\,}c@{\;\,}c@{\;\,}c@{\;\,}c@{\;\,}c@{}}
+k_1+k_2,&k_1+k_2-\hbar,&k_1+k_2-2\hbar,&\dots,&k_1-k_2,&k_1-k_2-\hbar,&\dots\\
+1&2&3&\dots&2k_2+1&2k_2+1&\dots
+\end{array}\\[3ex]
+\hspace{6em}\begin{array}{@{}c@{\;\,}c@{\;\,}c@{\;\,}c@{\;\,}c@{}}
+\dots&-k_1+k_2,&-k_1+k_2-\hbar,&\dots,&-k_1-k_2\\
+\dots&2k_2+1&2k_2&\dots&1
+\end{array}
+\end{array}
+\end{braced}
+\eqn{46}
+\end{equation}
+Now each eigenvalue $K'$ of $K$ will be associated with the eigenvalues $K'$, $K'-\hbar$, $K'-2\hbar,\dots$, $-K'$ for $M_z$, with the same number of independent simultaneous eigenkets of $K$ and $M_z$ for each of them. The total number of independent eigenkets of $M_z$ belonging to any eigenvalue $M_z'$ must be the same, whether we take them to be simultaneous eigenkets of $m_{1z}$ and $m_{2z}$ or simultaneous eigenkets of $K$ and $M_z$, i.e.\ it is always given by the scheme \er{46}. It follows that the eigenvalues for $K$ are
+\begin{equation}
+k_1+k_2,\quad k_1+k_2-\hbar,\quad k_1+k_2-2\hbar,\quad \dots,\quad k_1-k_2,
+\eqn{47}
+\end{equation}
+and that for each of these eigenvalues for $K$ and an eigenvalue for
+% Source PDF 162
+\origpage{148}%
+$M_z$ going with it there is just one independent simultaneous eigenket of $K$ and $M_z$.
+
+The effect of rotations on eigenkets of angular momentum variables should be noted. Take any eigenket $\ket{M_z'}$ of the $z$ component of total angular momentum for any dynamical system, and apply to it a small rotation through an angle $\delta\phi$ about the $z$-axis. It will change into
+\[
+(1+\delta\phi r_z)\ket{M_z'}=(1-i\delta\phi M_z/\hbar)\ket{M_z'}
+\]
+with the help of \er{32}. This equals
+\[
+(1-i\delta\phi M_z'/\hbar)\ket{M_z'}=e^{-i\delta\phi M_z'/\hbar}\ket{M_z'}
+\]
+to the first order in $\delta\phi$. Thus $\ket{M_z'}$ gets multiplied by the numerical factor $e^{-i\delta\phi M_z'/\hbar}$. By applying a succession of these small rotations, we find that the application of a finite rotation through an angle $\phi$ about the $z$-axis causes $\ket{M_z'}$ to get multiplied by $e^{-i\phi M_z'/\hbar}$. Putting $\phi=2\pi$, we find that an application of one revolution about the $z$-axis leaves $\ket{M_z'}$ unchanged if the eigenvalue $M_z'$ is an integral multiple of $\hbar$ and causes $\ket{M_z'}$ to change sign if $M_z'$ is half an odd integral multiple of $\hbar$. Now consider an eigenket $\ket{K'}$ of the magnitude $K$ of the total angular momentum. If the eigenvalue $K'$ is an integral multiple of $\hbar$, the possible eigenvalues of $M_z$ are all integral multiples of $\hbar$ and the application of one revolution about the $z$-axis must leave $\ket{K'}$ unchanged. Conversely, if $K'$ is half an odd integral multiple of $\hbar$, the possible eigenvalues of $M_z$ are all half odd integral multiples of $\hbar$ and the revolution must change the sign of $\ket{K'}$. From symmetry, the application of a revolution about any other axis must have the same effect on $\ket{K'}$ as one about the $z$-axis. We thus get the general result, \emph{the application of one revolution about any axis leaves a ket unchanged or changes its sign according to whether it belongs to eigenvalues of the magnitude of the total angular momentum which are integral or half odd integral multiples of $\hbar$.} A state, of course, is always unaffected by the revolution, since a state is unaffected by a change of sign of the ket corresponding to it.
+
+For a dynamical system involving only orbital angular momenta, a ket must be unchanged by a revolution about an axis, since we can set up Schrödinger's representation, with the coordinates of all the particles diagonal, and the Schrödinger representative of a ket will get brought back to its original value by the revolution. It follows that \emph{the eigenvalues of the magnitude of an orbital angular momentum are always integral multiples of $\hbar$.} The eigenvalues of a component
+% Source PDF 163
+\origpage{149}%
+of an orbital angular momentum are also always integral multiples of $\hbar$. For a spin angular momentum, Schrödinger's representation does not exist and both kinds of eigenvalue are possible.
+
+\sect{37}{The spin of the electron}
+Electrons, and also some of the other fundamental particles (protons, neutrons) have a spin whose magnitude is $\half\hbar$. This is found from experimental evidence, and also there are theoretical reasons showing that this spin value is more elementary than any other, even spin zero (see Chapter XI). The study of this particular spin is therefore of special importance.
+
+For dealing with an angular momentum $\vect{m}$ whose magnitude is $\half\hbar$, it is convenient to put
+\begin{equation}
+\vect{m}=\half\hbar\bvec{\sigma}.
+\eqn{48}
+\end{equation}
+The components of the vector $\bvec{\sigma}$ then satisfy, from \er{27},
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+\sigma_y\sigma_z-\sigma_z\sigma_y&=2i\sigma_x,\\
+\sigma_z\sigma_x-\sigma_x\sigma_z&=2i\sigma_y,\\
+\sigma_x\sigma_y-\sigma_y\sigma_x&=2i\sigma_z.
+\end{aligned}
+\end{braced}
+\eqn{49}
+\end{equation}
+The eigenvalues of $m_z$ are $\half\hbar$ and $-\half\hbar$, so the eigenvalues of $\sigma_z$ are $1$ and $-1$, and $\sigma_z^2$ has just the one eigenvalue $1$. It follows that $\sigma_z^2$ must equal $1$, and similarly for $\sigma_x^2$ and $\sigma_y^2$, i.e.
+\begin{equation}
+\sigma_x^2=\sigma_y^2=\sigma_z^2=1.
+\eqn{50}
+\end{equation}
+We can get equations \er{49} and \er{50} into a simpler form by means of some straightforward non-commutative algebra. From \er{50}
+\[
+\sigma_y^2\sigma_z-\sigma_z\sigma_y^2=0
+\]
+or
+\[
+\sigma_y(\sigma_y\sigma_z-\sigma_z\sigma_y)+(\sigma_y\sigma_z-\sigma_z\sigma_y)\sigma_y=0
+\]
+or
+\[
+\sigma_y\sigma_x+\sigma_x\sigma_y=0
+\]
+with the help of the first of equations \er{49}. This means $\sigma_x\sigma_y=-\sigma_y\sigma_x$. Two dynamical variables or linear operators like these which satisfy the commutative law of multiplication except for a minus sign will be said to \emph{anticommute}. Thus $\sigma_x$ anticommutes with $\sigma_y$. From symmetry each of the three dynamical variables $\sigma_x$, $\sigma_y$, $\sigma_z$ must anticommute with any other. Equations \er{49} may now be written
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+\sigma_y\sigma_z&=i\sigma_x=-\sigma_z\sigma_y,\\
+\sigma_z\sigma_x&=i\sigma_y=-\sigma_x\sigma_z,\\
+\sigma_x\sigma_y&=i\sigma_z=-\sigma_y\sigma_x,
+\end{aligned}
+\end{braced}
+\eqn{51}
+\end{equation}
+and also from \er{50}
+\begin{equation}
+\sigma_x\sigma_y\sigma_z=i.
+\eqn{52}
+\end{equation}
+% Source PDF 164
+\origpage{150}%
+Equations \er{50}, \er{51}, \er{52} are the fundamental equations satisfied by the spin variables $\sigma$ describing a spin whose magnitude is $\half\hbar$.
+
+Let us set up a matrix representation for the $\sigma$'s and let us take $\sigma_z$ to be diagonal. If there are no other independent dynamical variables besides the $m$'s or $\sigma$'s in our dynamical system, then $\sigma_z$ by itself forms a complete set of commuting observables, since the form of equations \er{50} and \er{51} is such that we cannot construct out of $\sigma_x$, $\sigma_y$, and $\sigma_z$ any new dynamical variable that commutes with $\sigma_z$. The diagonal elements of the matrix representing $\sigma_z$ being the eigenvalues $1$ and $-1$ of $\sigma_z$, the matrix itself will be
+\[
+\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+\]
+Let $\sigma_x$ be represented by
+\[
+\begin{pmatrix}a_1&a_2\\a_3&a_4\end{pmatrix}.
+\]
+This matrix must be Hermitian, so that $a_1$ and $a_4$ must be real and $a_2$ and $a_3$ conjugate complex numbers. The equation $\sigma_z\sigma_x=-\sigma_x\sigma_z$ gives us
+\[
+\begin{pmatrix}a_1&a_2\\-a_3&-a_4\end{pmatrix}=-\begin{pmatrix}a_1&-a_2\\a_3&-a_4\end{pmatrix},
+\]
+so that $a_1=a_4=0$. Hence $\sigma_x$ is represented by a matrix of the form
+\[
+\begin{pmatrix}0&a_2\\a_3&0\end{pmatrix}.
+\]
+The equation $\sigma_x^2=1$ now shows that $a_2a_3=1$. Thus $a_2$ and $a_3$, being conjugate complex numbers, must be of the form $e^{i\alpha}$ and $e^{-i\alpha}$ respectively, where $\alpha$ is a real number, so that $\sigma_x$ is represented by a matrix of the form
+\[
+\begin{pmatrix}0&e^{i\alpha}\\e^{-i\alpha}&0\end{pmatrix}.
+\]
+Similarly it may be shown that $\sigma_y$ is also represented by a matrix of this form. By suitably choosing the phase factors in the representation, which is not completely determined by the condition that $\sigma_z$ shall be diagonal, we can arrange that $\sigma_x$ shall be represented by the matrix
+\[
+\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+\]
+The representative of $\sigma_y$ is then determined by the equation $\sigma_y=i\sigma_x\sigma_z$. We thus obtain finally the three matrices
+\begin{equation}
+\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+\begin{pmatrix}0&-i\\i&0\end{pmatrix},\quad
+\begin{pmatrix}1&0\\0&-1\end{pmatrix},
+\eqn{53}
+\end{equation}
+% Source PDF 165
+\origpage{151}%
+to represent $\sigma_x$, $\sigma_y$, and $\sigma_z$ respectively, which matrices satisfy all the algebraic relations \er{49}, \er{50}, \er{51}, \er{52}. The component of the vector $\bvec{\sigma}$ in an arbitrary direction specified by the direction cosines $l$, $m$, $n$, namely $l\sigma_x+m\sigma_y+n\sigma_z$, is represented by
+\begin{equation}
+\begin{pmatrix}n&l-im\\l+im&-n\end{pmatrix}.
+\eqn{54}
+\end{equation}
+
+The representative of a ket vector will consist of just two numbers, corresponding to the two values $+1$ and $-1$ for $\sigma_z'$. These two numbers form a function of the variable $\sigma_z'$ whose domain consists of only the two points $+1$ and $-1$. The state for which $\sigma_z$ has the value unity will be represented by the function, $f_\alpha(\sigma_z')$ say, consisting of the pair of numbers $1$, $0$ and that for which $\sigma_z$ has the value $-1$ will be represented by the function, $f_\beta(\sigma_z')$ say, consisting of the pair $0$, $1$. Any function of the variable $\sigma_z'$, i.e.\ any pair of numbers, can be expressed as a linear combination of these two. Thus \emph{any state can be obtained by superposition of the two states for which $\sigma_z$ equals $+1$ and $-1$ respectively.} For example, the state for which the component of $\bvec{\sigma}$ in the direction $l$, $m$, $n$, represented by \er{54}, has the value $+1$ is represented by the pair of numbers $a$, $b$ which satisfy
+\[
+\begin{pmatrix}n&l-im\\l+im&-n\end{pmatrix}\begin{pmatrix}a\\b\end{pmatrix}=\begin{pmatrix}a\\b\end{pmatrix}
+\]
+or
+\begin{align*}
+na+(l-im)b&=a,\\
+(l+im)a-nb&=b.
+\end{align*}
+Thus
+\[
+\frac ab=\frac{l-im}{1-n}=\frac{1+n}{l+im}.
+\]
+This state can be regarded as a superposition of the two states for which $\sigma_z$ equals $+1$ and $-1$, the relative weights in the superposition process being as
+\begin{equation}
+|a|^2:|b|^2=|l-im|^2:(1-n)^2=1+n:1-n.
+\eqn{55}
+\end{equation}
+
+For the complete description of an electron (or other elementary particle with spin $\half\hbar$) we require the spin dynamical variables $\sigma$, whose connexion with the spin angular momentum is given by \er{48}, together with the Cartesian coordinates $x$, $y$, $z$ and momenta $p_x$, $p_y$, $p_z$. The spin dynamical variables commute with these coordinates and momenta. Thus a complete set of commuting observables for a system consisting of a single electron will be $x$, $y$, $z$, $\sigma_z$. In a representation in which these are diagonal, the representative of any state
+% Source PDF 166
+\origpage{152}%
+will be a function of four variables $x'$, $y'$, $z'$, $\sigma_z'$. Since $\sigma_z'$ has a domain consisting of only two points, namely $1$ and $-1$, this function of four variables is the same as two functions of three variables, namely the two functions
+\begin{equation}
+\braket{x'y'z'}{}_+=\braket{x',y',z',+1}{},\qquad \braket{x'y'z'}{}_-=\braket{x',y',z',-1}{}.
+\eqn{56}
+\end{equation}
+Thus \emph{the presence of the spin may be considered either as introducing a new variable into the representative of a state or as giving this representative two components.}
+
+\sect{38}{Motion in a central field of force}
+An atom consists of a massive positively charged nucleus together with a number of electrons moving round, under the influence of the attractive force of the nucleus and their own mutual repulsions. An exact treatment of this dynamical system is a very difficult mathematical problem. One can, however, gain some insight into the main features of the system by making the rough approximation of regarding each electron as moving independently in a certain \emph{central} field of force, namely that of the nucleus, assumed fixed, together with some kind of average of the forces due to the other electrons. Thus our present problem of the motion of a particle in a central field of force forms a corner-stone in the theory of the atom.
+
+Let the Cartesian coordinates of the particle, referred to a system of axes with the centre of force as origin, be $x$, $y$, $z$ and the corresponding components of momentum $p_x$, $p_y$, $p_z$. The Hamiltonian, with neglect of relativistic mechanics, will be of the form
+\begin{equation}
+H=1/2m\,.\,(p_x^2+p_y^2+p_z^2)+V,
+\eqn{57}
+\end{equation}
+where $V$, the potential energy, is a function only of $(x^2+y^2+z^2)$. To develop the theory it is convenient to introduce polar dynamical variables. We introduce first the radius $r$, defined as the positive square root
+\[
+r=(x^2+y^2+z^2)^{\half}.
+\]
+Its eigenvalues go from $0$ to $\infty$. If we evaluate its P.B.s with $p_x$, $p_y$, and $p_z$, we obtain, with the help of formula \er[IV]{32} of \sr{22},
+\[
+[r,p_x]=\pd rx=\frac xr,\qquad [r,p_y]=\frac yr,\qquad [r,p_z]=\frac zr,
+\]
+the same as in the classical theory. We introduce also the dynamical variable $p_r$ defined by
+\begin{equation}
+p_r=r^{-1}(xp_x+yp_y+zp_z).
+\eqn{58}
+\end{equation}
+% Source PDF 167
+\origpage{153}%
+Its P.B.\ with $r$ is given by
+\begin{align*}
+r[r,p_r]=[r,rp_r]&=[r,xp_x+yp_y+zp_z]\\
+&=x[r,p_x]+y[r,p_y]+z[r,p_z]\\
+&=x\,.\,x/r+y\,.\,y/r+z\,.\,z/r=r.
+\end{align*}
+Hence
+\[
+[r,p_r]=1
+\]
+or
+\[
+rp_r-p_rr=i\hbar.
+\]
+
+The commutation relation between $r$ and $p_r$ is just the one for a canonical coordinate and momentum, namely equation \er[IV]{10} of \sr{22}. This makes $p_r$ like the momentum conjugate to the $r$ coordinate, but it is not exactly equal to this momentum because it is not real, its conjugate complex being
+\begin{align}
+\cc{p}_r=(p_xx+p_yy+p_zz)r^{-1}&=(xp_x+yp_y+zp_z-3i\hbar)r^{-1}\notag\\
+&=(rp_r-3i\hbar)r^{-1}=p_r-2i\hbar r^{-1}.\eqn{59}
+\end{align}
+Thus $p_r-i\hbar r^{-1}$ is real and is the true momentum conjugate to $r$.
+
+The angular momentum $\vect{m}$ of the particle about the origin is given by \er{22} and its magnitude $k$ is given by \er{39}. Since $r$ and $p_r$ are scalars, they commute with $\vect{m}$, and therefore also with $k$.
+
+We can express the Hamiltonian in terms of $r$, $p_r$, and $k$. We have, if $\sum\limits_{xyz}$ denotes a sum over cyclic permutations of the suffixes $x$, $y$, $z$,
+\begin{align*}
+k(k+\hbar)&=\sum_{xyz}m_z^2=\sum_{xyz}(xp_y-yp_x)^2\\
+&=\sum_{xyz}(xp_yxp_y+yp_xyp_x-xp_yyp_x-yp_xxp_y)\\
+&=\sum_{xyz}(x^2p_y^2+y^2p_x^2-xp_xp_yy-yp_yp_xx+x^2p_x^2-xp_xp_xx-2i\hbar xp_x)\\
+&=(x^2+y^2+z^2)(p_x^2+p_y^2+p_z^2)-(xp_x+yp_y+zp_z)(p_xx+p_yy+p_zz+2i\hbar)\\
+&=r^2(p_x^2+p_y^2+p_z^2)-rp_r(\cc{p}_rr+2i\hbar)\\
+&=r^2(p_x^2+p_y^2+p_z^2)-rp_r^2r.
+\end{align*}
+from \er{59}. Hence
+\begin{equation}
+H=\frac{1}{2m}\left(\frac1rp_r^2r+\frac{k(k+\hbar)}{r^2}\right)+V.
+\eqn{60}
+\end{equation}
+This form for $H$ is such that $k$ commutes not only with $H$, as is necessary since $k$ is a constant of the motion, but also with every dynamical variable occurring in $H$, namely $r$, $p_r$, and $V$, which is a
+% Source PDF 168
+\origpage{154}%
+function of $r$. In consequence, a simple treatment becomes possible, namely, we may consider an eigenstate of $k$ belonging to an eigenvalue $k'$ and then we can substitute $k'$ for $k$ in \er{60} and get a problem in one degree of freedom $r$.
+
+Let us introduce Schrödinger's representation with $x$, $y$, $z$ diagonal. Then $p_x$, $p_y$, $p_z$ are equal to the operators $-i\hbar\,\partial/\partial x$, $-i\hbar\,\partial/\partial y$, $-i\hbar\,\partial/\partial z$ respectively. A state is represented by a wave function $\psi(xyzt)$ satisfying Schrödinger's wave equation \er[V]{7} of \sr{27}, which now reads, with $H$ given by \er{57},
+\begin{equation}
+i\hbar\pd{\psi}{t}=\left\{-\frac{\hbar^2}{2m}\left(\pd{^2}{x^2}+\pd{^2}{y^2}+\pd{^2}{z^2}\right)+V\right\}\psi.
+\eqn{61}
+\end{equation}
+We may pass from the Cartesian coordinates $x$, $y$, $z$ to the polar coordinates $r$, $\theta$, $\phi$ by means of the equations
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+x&=r\sin\theta\cos\phi,\\
+y&=r\sin\theta\sin\phi,\\
+z&=r\cos\theta,
+\end{aligned}
+\end{braced}
+\eqn{62}
+\end{equation}
+and may express the wave function in terms of the polar coordinates, so that it reads $\psi(r\theta\phi t)$. The equations \er{62} give the operator equation
+\[
+\pd{}{r}=\pd xr\pd{}{x}+\pd yr\pd{}{y}+\pd zr\pd{}{z}=\frac xr\pd{}{x}+\frac yr\pd{}{y}+\frac zr\pd{}{z},
+\]
+which shows, on being compared with \er{58}, that $p_r=-i\hbar\,\partial/\partial r$. Thus Schrödinger's wave equation reads, with the form \er{60} for $H$,
+\begin{equation}
+i\hbar\pd{\psi}{t}=\left\{\frac{\hbar^2}{2m}\left(-\frac1r\pd{^2}{r^2}r+\frac{k(k+\hbar)}{\hbar^2r^2}\right)+V\right\}\psi.
+\eqn{63}
+\end{equation}
+Here $k$ is a certain linear operator which, since it commutes with $r$ and $\partial/\partial r$, can involve only $\theta$, $\phi$, $\partial/\partial\theta$, and $\partial/\partial\phi$. From the formula
+\begin{equation}
+k(k+\hbar)=m_x^2+m_y^2+m_z^2,
+\eqn{64}
+\end{equation}
+which comes from \er{39}, and from \er{62} one can work out the form of $k(k+\hbar)$ and one finds
+\begin{equation}
+\frac{k(k+\hbar)}{\hbar^2}=-\frac{1}{\sin\theta}\pd{}{\theta}\sin\theta\pd{}{\theta}-\frac{1}{\sin^2\theta}\pd{^2}{\phi^2}.
+\eqn{65}
+\end{equation}
+This operator is well known in mathematical physics. Its eigenfunctions are called \emph{spherical harmonics} and its eigenvalues are $n(n+1)$ where $n$ is an integer. Thus the theory of spherical harmonics provides an alternative proof that the eigenvalues of $k$ are integral multiples of $\hbar$.
+
+% Source PDF 169
+\origpage{155}%
+For an eigenstate of $k$ belonging to the eigenvalue $n\hbar$ ($n$ a non-negative integer) the wave function will be of the form
+\begin{equation}
+\psi=r^{-1}\chi(rt)S_n(\theta\phi),
+\eqn{66}
+\end{equation}
+where $S_n(\theta\phi)$ satisfies
+\begin{equation}
+k(k+\hbar)S_n(\theta\phi)=n(n+1)\hbar^2S_n(\theta\phi),
+\eqn{67}
+\end{equation}
+i.e.\ from \er{65} $S_n$ is a spherical harmonic of order $n$. The factor $r^{-1}$ is inserted in \er{66} for convenience. Substituting \er{66} into \er{63}, we get as the equation for $\chi$
+\begin{equation}
+i\hbar\pd{\chi}{t}=\left\{\frac{\hbar^2}{2m}\left(-\pd{^2}{r^2}+\frac{n(n+1)}{r^2}\right)+V\right\}\chi.
+\eqn{68}
+\end{equation}
+If the state is a stationary state belonging to the energy value $H'$, $\chi$ will be of the form
+\[
+\chi(rt)=\chi_0(r)e^{-iH't/\hbar}
+\]
+and \er{68} will reduce to
+\begin{equation}
+H'\chi_0=\left\{\frac{\hbar^2}{2m}\left(-\od{^2}{r^2}+\frac{n(n+1)}{r^2}\right)+V\right\}\chi_0.
+\eqn{69}
+\end{equation}
+This equation may be used to determine the energy-levels $H'$ of the system. For each solution $\chi_0$ of \er{69}, arising from a given $n$, there will be $2n+1$ independent states, because there are $2n+1$ independent solutions of \er{67} corresponding to the $2n+1$ different values that a component of the angular momentum, $m_z$ say, can take on.
+
+The probability of the particle being in an element of volume $dxdydz$ is proportional to $|\psi|^2\,dxdydz$. With $\psi$ of the form \er{66} this becomes $r^{-2}|\chi|^2|S_n|^2\,dxdydz$. The probability of the particle being in a spherical shell between $r$ and $r+dr$ is then proportional to $|\chi|^2\,dr$. It now becomes clear that, in solving equation \er{68} or \er{69}, we must impose a boundary condition on the function $\chi$ at $r=0$, namely the function must be such that the integral to the origin $\int_0|\chi|^2\,dr$ is convergent. If this integral were not convergent, the wave function would represent a state for which the chances are infinitely in favour of the particle being at the origin and such a state would not be physically admissible.
+
+The boundary condition at $r=0$ obtained by the above consideration of probabilities is, however, not sufficiently stringent. We get a more stringent condition by verifying that the wave function obtained by solving the wave equation in polar coordinates \er{63} really satisfies the wave equation in Cartesian coordinates \er{61}. Let us take the case
+% Source PDF 170
+\origpage{156}%
+of $V=0$, giving us the problem of the free particle. Applied to a stationary state with energy $H'=0$, equation \er{61} gives
+\begin{equation}
+\nabla^2\psi=0,
+\eqn{70}
+\end{equation}
+where $\nabla^2$ is written for the Laplacian operator $\partial^2/\partial x^2+\partial^2/\partial y^2+\partial^2/\partial z^2$, and equation \er{63} gives
+\begin{equation}
+\left(\frac1r\pd{^2}{r^2}r-\frac{k(k+\hbar)}{\hbar^2r^2}\right)\psi=0.
+\eqn{71}
+\end{equation}
+A solution of \er{71} for $k=0$ is $\psi=r^{-1}$. This does not satisfy \er{70}, since, although $\nabla^2r^{-1}$ vanishes for any finite value of $r$, its integral through a volume containing the origin is $-4\pi$ (as may be verified by transforming this volume integral to a surface integral by means of Gauss's theorem), and hence
+\begin{equation}
+\nabla^2r^{-1}=-4\pi\,\delta(x)\delta(y)\delta(z).
+\eqn{72}
+\end{equation}
+Thus not every solution of \er{71} gives a solution of \er{70}, and more generally, not every solution of \er{63} is a solution of \er{61}. We must impose on the solution of \er{63} the condition that it shall not tend to infinity as rapidly as $r^{-1}$ when $r\to0$ in order that, when substituted into \er{61}, it shall not give a $\delta$ function on the right like the right-hand side of \er{72}. Only when equation \er{63} is supplemented with this condition does it become equivalent to equation \er{61}. We thus have the boundary condition $r\psi\to0$ or $\chi\to0$ as $r\to0$.
+
+There are also boundary conditions for the wave function at $r=\infty$. If we are interested only in `closed' states, i.e.\ states for which the particle does not go off to infinity, we must restrict the integral to infinity $\int^\infty|\chi(r)|^2\,dr$ to be convergent. These closed states, however, are not the only ones that are physically permissible, as we can also have states in which the particle arrives from infinity, is scattered by the central field of force, and goes off to infinity again. For these states the wave function may remain finite as $r\to\infty$. Such states will be dealt with in Chapter VIII under the heading of collision problems. In any case the wave function must not tend to infinity as $r\to\infty$, or it will represent a state that has no physical meaning.
+
+\sect{39}{Energy-levels of the hydrogen atom}
+The above analysis may be applied to the problem of the hydrogen atom with neglect of relativistic mechanics and the spin of the
+% Source PDF 171
+\origpage{157}%
+electron. The potential energy $V$ is now\fn{The $e$ here, denoting minus the charge on an electron, is, of course, to be distinguished from the $e$ denoting the base of exponentials.} $-e^2/r$, so that equation \er{69} becomes
+\begin{equation}
+\left\{\od{^2}{r^2}-\frac{n(n+1)}{r^2}+\frac{2me^2}{\hbar^2}\frac1r\right\}\chi_0=-\frac{2mH'}{\hbar^2}\chi_0.
+\eqn{73}
+\end{equation}
+A thorough investigation of this equation has been given by Schrödinger.\fn{Schrödinger, \emph{Ann. d. Physik}, \textbf{79} (1926), 361.} We shall here obtain its eigenvalues $H'$ by an elementary argument.
+
+It is convenient to put
+\begin{equation}
+\chi_0=f(r)e^{-r/a},
+\eqn{74}
+\end{equation}
+introducing the new function $f(r)$, where $a$ is one or other of the square roots
+\begin{equation}
+a=\pm\surd(-\hbar^2/2mH').
+\eqn{75}
+\end{equation}
+Equation \er{73} now becomes
+\begin{equation}
+\left\{\od{^2}{r^2}-\frac2a\od{}{r}-\frac{n(n+1)}{r^2}+\frac{2me^2}{\hbar^2}\frac1r\right\}f(r)=0.
+\eqn{76}
+\end{equation}
+We look for a solution of this equation in the form of a power series
+\begin{equation}
+f(r)=\sum_sc_sr^s,
+\eqn{77}
+\end{equation}
+in which consecutive values for $s$ differ by unity although these values themselves need not be integers. On substituting \er{77} in \er{76} we obtain
+\[
+\sum_sc_s\{s(s-1)r^{s-2}-(2s/a)r^{s-1}-n(n+1)r^{s-2}+(2me^2/\hbar^2)r^{s-1}\}=0,
+\]
+which gives, on equating to zero the coefficient of $r^{s-2}$, the following relation between successive coefficients $c_s$,
+\begin{equation}
+c_s[s(s-1)-n(n+1)]=c_{s-1}[2(s-1)/a-2me^2/\hbar^2].
+\eqn{78}
+\end{equation}
+We saw in the preceding section that only those eigenfunctions $\chi$ are allowed that tend to zero with $r$ and hence, from \er{74}, $f(r)$ must tend to zero with $r$. The series \er{77} must therefore terminate on the side of small $s$ and the minimum value of $s$ must be greater than zero. Now the only possible minimum values of $s$ are those that make the coefficient of $c_s$ in \er{78} vanish, i.e.\ $n+1$ and $-n$, and the second of these is negative or zero. Thus the minimum value of $s$ must be $n+1$. Since $n$ is always an integer, the values of $s$ will all be integers.
+% Source PDF 172
+\origpage{158}%
+The series \er{77} will in general extend to infinity on the side of large $s$. For large values of $s$ the ratio of successive terms is
+\[
+\frac{c_s}{c_{s-1}}r=\frac{2r}{sa}
+\]
+according to \er{78}. Thus the series \er{77} will always converge, as the ratios of the higher terms to one another are the same as for the series
+\begin{equation}
+\sum_s\frac{1}{s!}\left(\frac{2r}{a}\right)^s,
+\eqn{79}
+\end{equation}
+which converges to $e^{2r/a}$.
+
+We must now examine how our solution $\chi_0$ behaves for large values of $r$. We must distinguish between the two cases of $H'$ positive and $H'$ negative. For $H'$ negative, $a$ given by \er{75} will be real. Suppose we take the positive value for $a$. Then as $r\to\infty$ the sum of the series \er{77} will tend to infinity according to the same law as the sum of the series \er{79}, i.e.\ the law $e^{2r/a}$. Thus, from \er{74}, $\chi_0$ will tend to infinity according to the law $e^{r/a}$ and will not represent a physically possible state. There is therefore in general no permissible solution of \er{73} for negative values of $H'$. An exception arises, however, whenever the series \er{77} terminates on the side of large $s$, in which case the boundary conditions are all satisfied. The condition for this termination of the series is that the coefficient of $c_{s-1}$ in \er{78} shall vanish for some value of the suffix $s-1$ not less than its minimum value $n+1$, which is the same as the condition that
+\[
+\frac sa-\frac{me^2}{\hbar^2}=0
+\]
+for some integer $s$ not less than $n+1$. With the help of \er{75} this condition becomes
+\begin{equation}
+H'=-\frac{me^4}{2s^2\hbar^2},
+\eqn{80}
+\end{equation}
+and is thus a condition for the energy-level $H'$. Since $s$ may be any positive integer, the formula \er{80} gives a discrete set of negative energy-levels for the hydrogen atom. These are in agreement with experiment. For each of them (except the lowest one $s=1$) there are several independent states, as there are various possible values for $n$, namely any positive or zero integer less than $s$. This multiplicity of states belonging to an energy-level is in addition to that mentioned in the preceding section arising from the various possible
+% Source PDF 173
+\origpage{159}%
+values for a component of angular momentum, which latter multiplicity occurs with any central field of force. The $n$ multiplicity occurs only with an inverse square law of force and even then is removed when one takes relativistic mechanics into account, as will be found in Chapter XI. The solution $\chi_0$ of \er{73} when $H'$ satisfies \er{80} tends to zero exponentially as $r\to\infty$ and thus represents a closed state (corresponding to an elliptic orbit in Bohr's theory).
+
+For any positive values of $H'$, $a$ given by \er{75} will be pure imaginary. The series \er{77}, which is like the series \er{79} for large $r$, will now have a sum that remains finite as $r\to\infty$. Thus $\chi_0$ given by \er{74} will now remain finite as $r\to\infty$ and will therefore be a permissible solution of \er{73}, giving a wave function $\psi$ that tends to zero according to the law $r^{-1}$ as $r\to\infty$. Hence in addition to the discrete set of negative energy-levels \er{80}, all positive energy-levels are allowed. The states of positive energy are not closed, since for them the integral to infinity $\int^\infty|\chi_0|^2\,dr$ does not converge. (These states correspond to the hyperbolic orbits of Bohr's theory.)
+
+\sect{40}{Selection rules}
+If a dynamical system is set up in a certain stationary state, it will remain in that stationary state so long as it is not acted upon by outside forces. Any atomic system in practice, however, frequently gets acted upon by external electromagnetic fields, under whose influence it is liable to cease to be in one stationary state and to make a transition to another. The theory of such transitions will be developed in \S\S\,44 and~45. A result of this theory is that, to a high degree of accuracy, transitions between two states cannot occur under the influence of electromagnetic radiation if, in a Heisenberg representation with these two stationary states as two of the basic states, the matrix element, referring to these two states, of the representative of the total electric displacement $\vect{D}$ of the system vanishes. Now it happens for many atomic systems that the great majority of the matrix elements of $\vect{D}$ in a Heisenberg representation do vanish, and hence there are severe limitations on the possibilities for transitions. The rules that express these limitations are called \emph{selection rules}.
+
+The idea of selection rules can be refined by a more detailed application of the theory of \S\S\,44 and~45, according to which the matrix elements of the different Cartesian components of the vector $\vect{D}$ are associated with different states of polarization of the
+% Source PDF 174
+\origpage{160}%
+electromagnetic radiation. The nature of this association is just what one would get if one considered the matrix elements, or rather their real parts, as the amplitudes of harmonic oscillators which interact with the field of radiation according to classical electrodynamics.
+
+There is a general method for obtaining all selection rules, as follows. Let us call the constants of the motion which are diagonal in the Heisenberg representation $\alpha$'s and let $D$ be one of the Cartesian components of $\vect{D}$. We must obtain an algebraic equation connecting $D$ and the $\alpha$'s which does not involve any dynamical variables other than $D$ and the $\alpha$'s and which is linear in $D$. Such an equation will be of the form
+\begin{equation}
+\sum_rf_rDg_r=0,
+\eqn{81}
+\end{equation}
+where the $f_r$'s and $g_r$'s are functions of the $\alpha$'s only. If this equation is expressed in terms of representatives, it gives us
+\[
+\sum_rf_r(\alpha')\me{\alpha'}{D}{\alpha''}g_r(\alpha'')=0,
+\]
+or
+\[
+\me{\alpha'}{D}{\alpha''}\sum_rf_r(\alpha')g_r(\alpha'')=0,
+\]
+which shows that $\me{\alpha'}{D}{\alpha''}=0$ unless
+\begin{equation}
+\sum_rf_r(\alpha')g_r(\alpha'')=0.
+\eqn{82}
+\end{equation}
+This last equation, giving the connexion which must exist between $\alpha'$ and $\alpha''$ in order that $\me{\alpha'}{D}{\alpha''}$ may not vanish, constitutes the selection rule, so far as the component $D$ of $\vect{D}$ is concerned.
+
+Our work on the harmonic oscillator in \sr{34} provides an example of a selection rule. Equation \er{8} is of the form \er{81} with $\cc{\eta}$ for $D$ and $H$ playing the part of the $\alpha$'s, and it shows that the matrix elements $\me{H'}{\cc{\eta}}{H''}$ of $\cc{\eta}$ all vanish except those for which $H''-H'=\hbar\omega$. The conjugate complex of this result is that the matrix elements $\me{H'}{\eta}{H''}$ of $\eta$ all vanish except those for which $H''-H'=-\hbar\omega$. Since $q$ is a numerical multiple of $\eta-\cc{\eta}$, its matrix elements $\me{H'}{q}{H''}$ all vanish except those for which $H''-H'=\pm\hbar\omega$. If the harmonic oscillator carries an electric charge, its electric displacement $D$ will be proportional to $q$. The selection rule is then that only those transitions can take place in which the energy $H$ changes by a single quantum $\hbar\omega$.
+
+We shall now obtain the selection rules for $m_z$ and $k$ for an electron moving in a central field of force. The components of electric displacement
+% Source PDF 175
+\origpage{161}%
+are here proportional to the Cartesian coordinates $x$, $y$, $z$. Taking first $m_z$, we have that $m_z$ commutes with $z$, or that
+\[
+m_zz-zm_z=0.
+\]
+This is an equation of the required type \er{81}, giving us the selection rule
+\[
+m_z'-m_z''=0
+\]
+for the $z$-component of the displacement. Again, from equations \er{23} we have
+\[
+[m_z,[m_z,x]]=[m_z,y]=-x
+\]
+or
+\[
+m_z^2x-2m_zxm_z+xm_z^2-\hbar^2x=0,
+\]
+which is also of the type \er{81} and gives us the selection rule
+\[
+m_z'^2-2m_z'm_z''+m_z''^2-\hbar^2=0
+\]
+or
+\[
+(m_z'-m_z''-\hbar)(m_z'-m_z''+\hbar)=0
+\]
+for the $x$-component of the displacement. The selection rule for the $y$-component is the same. Thus our selection rules for $m_z$ are that \emph{in transitions associated with radiation with a polarization corresponding to an electric dipole in the $z$-direction, $m_z'$ cannot change, while in transitions associated with a polarization corresponding to an electric dipole in the $x$-direction or $y$-direction, $m_z'$ must change by $\pm\hbar$.}
+
+We can determine more accurately the state of polarization of the radiation associated with a transition in which $m_z'$ changes by $\pm\hbar$, by considering the condition for the non-vanishing of matrix elements of $x+iy$ and $x-iy$. We have
+\[
+[m_z,x+iy]=y-ix=-i(x+iy)
+\]
+or
+\[
+m_z(x+iy)-(x+iy)(m_z+\hbar)=0,
+\]
+which is again of the type \er{81}. It gives
+\[
+m_z'-m_z''-\hbar=0
+\]
+as the condition that $\me{m_z'}{x+iy}{m_z''}$ shall not vanish. Similarly,
+\[
+m_z'-m_z''+\hbar=0
+\]
+is the condition that $\me{m_z'}{x-iy}{m_z''}$ shall not vanish. Hence
+\[
+\me{m_z'}{x-iy}{m_z'-\hbar}=0
+\]
+or
+\[
+\me{m_z'}{x}{m_z'-\hbar}=i\me{m_z'}{y}{m_z'-\hbar}=(a+ib)e^{i\omega t}
+\]
+say, $a$, $b$, and $\omega$ being real. The conjugate complex of this is
+\[
+\me{m_z'-\hbar}{x}{m_z'}=-i\me{m_z'-\hbar}{y}{m_z'}=(a-ib)e^{-i\omega t}.
+\]
+Thus the vector $\half\{\me{m_z'}{\vect{D}}{m_z'-\hbar}+\me{m_z'-\hbar}{\vect{D}}{m_z'}\}$, which determines
+% Source PDF 176
+\origpage{162}%
+the state of polarization of the radiation associated with transitions for which $m_z''=m_z'-\hbar$, has the following three components
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+&\half\{\me{m_z'}{x}{m_z'-\hbar}+\me{m_z'-\hbar}{x}{m_z'}\}\\
+&\qquad=\half\{(a+ib)e^{i\omega t}+(a-ib)e^{-i\omega t}\}=a\cos\omega t-b\sin\omega t,\\
+&\half\{\me{m_z'}{y}{m_z'-\hbar}+\me{m_z'-\hbar}{y}{m_z'}\}\\
+&\qquad=\half i\{-(a+ib)e^{i\omega t}+(a-ib)e^{-i\omega t}\}=a\sin\omega t+b\cos\omega t,\\
+&\half\{\me{m_z'}{z}{m_z'-\hbar}+\me{m_z'-\hbar}{z}{m_z'}\}=0.
+\end{aligned}
+\end{braced}
+\eqn{83}
+\end{equation}
+From the form of these components we see that the associated radiation moving in the $z$-direction will be circularly polarized, that moving in any direction in the $xy$-plane will be linearly polarized in this plane, and that moving in intermediate directions will be elliptically polarized. The direction of circular polarization for radiation moving in the $z$-direction will depend on whether $\omega$ is positive or negative, and this will depend on which of the two states $m_z'$ or $m_z''=m_z'-\hbar$ has the greater energy.
+
+We shall now determine the selection rule for $k$. We have
+\begin{align*}
+[k(k+\hbar),z]&=[m_x^2,z]+[m_y^2,z]\\
+&=-ym_x-m_xy+xm_y+m_yx\\
+&=2(m_yx-m_xy+i\hbar z)\\
+&=2(m_yx-ym_x)=2(xm_y-m_xy).
+\end{align*}
+Similarly,
+\[
+[k(k+\hbar),x]=2(ym_z-m_yz)
+\]
+and
+\[
+[k(k+\hbar),y]=2(m_xz-xm_z).
+\]
+Hence
+\begin{align*}
+&[k(k+\hbar),[k(k+\hbar),z]]\\
+&\qquad=2[k(k+\hbar),m_yx-m_xy+i\hbar z]\\
+&\qquad=2m_y[k(k+\hbar),x]-2m_x[k(k+\hbar),y]+2i\hbar[k(k+\hbar),z]\\
+&\qquad=4m_y(ym_z-m_yz)-4m_x(m_xz-xm_z)+2\{k(k+\hbar)z-zk(k+\hbar)\}\\
+&\qquad=4(m_xx+m_yy+m_zz)m_z-4(m_x^2+m_y^2+m_z^2)z+2\{k(k+\hbar)z-zk(k+\hbar)\}.
+\end{align*}
+From \er{22}
+\begin{equation}
+m_xx+m_yy+m_zz=0
+\eqn{84}
+\end{equation}
+and hence
+\[
+[k(k+\hbar),[k(k+\hbar),z]]=-2\{k(k+\hbar)z+zk(k+\hbar)\},
+\]
+which gives
+\begin{equation}
+k^2(k+\hbar)^2z-2k(k+\hbar)zk(k+\hbar)+zk^2(k+\hbar)^2-2\hbar^2\{k(k+\hbar)z+zk(k+\hbar)\}=0.
+\eqn{85}
+\end{equation}
+% Source PDF 177
+\origpage{163}%
+Similar equations hold for $x$ and $y$. These equations are of the required type \er{81}, and give us the selection rule
+\[
+k'^2(k'+\hbar)^2-2k'(k'+\hbar)k''(k''+\hbar)+k''^2(k''+\hbar)^2-2\hbar^2k'(k'+\hbar)-2\hbar^2k''(k''+\hbar)=0,
+\]
+which reduces to
+\[
+(k'+k''+2\hbar)(k'+k'')(k'-k''+\hbar)(k'-k''-\hbar)=0.
+\]
+A transition can take place between two states $k'$ and $k''$ only if one of these four factors vanishes.
+
+Now the first of the factors, $(k'+k''+2\hbar)$, can never vanish, since the eigenvalues of $k$ are all positive or zero. The second, $(k'+k'')$, can vanish only if $k'=0$ and $k''=0$. But transitions between two states with these values for $k$ cannot occur on account of other selection rules, as may be seen from the following argument. If two states (labelled respectively with a single prime and a double prime) are such that $k'=0$ and $k''=0$, then from \er{41} and the corresponding results for $m_x$ and $m_y$, $m_x'=m_y'=m_z'=0$ and $m_x''=m_y''=m_z''=0$. The selection rule for $m_z$ now shows that the matrix elements of $x$ and $y$ referring to the two states must vanish, as the value of $m_z$ does not change during the transition, and the similar selection rule for $m_x$ or $m_y$ shows that the matrix element of $z$ also vanishes. Thus transitions between the two states cannot occur. Our selection rule for $k$ now reduces to
+\[
+(k'-k''+\hbar)(k'-k''-\hbar)=0,
+\]
+showing that \emph{$k$ must change by $\pm\hbar$.} This selection rule may be written
+\[
+k'^2-2k'k''+k''^2-\hbar^2=0,
+\]
+and since this is the condition that a matrix element $\me{k'}{z}{k''}$ shall not vanish, we get the equation
+\[
+k^2z-2kzk+zk^2-\hbar^2z=0
+\]
+or
+\begin{equation}
+[k,[k,z]]=-z,
+\eqn{86}
+\end{equation}
+a result which could not easily be obtained in a more direct way.
+
+As a final example we shall obtain the selection rule for the magnitude $K$ of the total angular momentum $\vect{M}$ of a general atomic system. Let $x$, $y$, $z$ be the coordinates of one of the electrons. We must obtain the condition that the $(K',K'')$ matrix element of $x$, $y$, or $z$ shall not vanish. This is evidently the same as the condition that the $(K',K'')$ matrix element of $\lambda_1$, $\lambda_2$, or $\lambda_3$ shall not vanish, where $\lambda_1$, $\lambda_2$, and $\lambda_3$
+% Source PDF 178
+\origpage{164}%
+are any three independent linear functions of $x$, $y$, and $z$ with numerical coefficients, or more generally with any coefficients that commute with $K$ and are thus represented by matrices which are diagonal with respect to $K$. Let
+\begin{align*}
+\lambda_0&=M_xx+M_yy+M_zz,\\
+\lambda_x&=M_yz-M_zy-i\hbar x,\\
+\lambda_y&=M_zx-M_xz-i\hbar y,\\
+\lambda_z&=M_xy-M_yx-i\hbar z.
+\end{align*}
+We have
+\begin{align}
+M_x\lambda_x+M_y\lambda_y+M_z\lambda_z&=\sum_{xyz}(M_xM_yz-M_xM_zy-i\hbar M_xx)\notag\\
+&=\sum_{xyz}(M_xM_y-M_yM_x-i\hbar M_z)z=0\eqn{87}
+\end{align}
+from \er{29}. Thus $\lambda_x$, $\lambda_y$, and $\lambda_z$ are not linearly independent functions of $x$, $y$, and $z$. Any two of them, however, together with $\lambda_0$ are three linearly independent functions of $x$, $y$, and $z$ and may be taken as the above $\lambda_1$, $\lambda_2$, $\lambda_3$, since the coefficients $M_x$, $M_y$, $M_z$ all commute with $K$. Our problem thus reduces to finding the condition that the $(K',K'')$ matrix elements of $\lambda_0$, $\lambda_x$, $\lambda_y$, and $\lambda_z$ shall not vanish. The physical meanings of these $\lambda$'s are that $\lambda_0$ is proportional to the component of the vector $(x,y,z)$ in the direction of the vector $\vect{M}$, and $\lambda_x$, $\lambda_y$, $\lambda_z$ are proportional to the Cartesian components of the component of $(x,y,z)$ perpendicular to $\vect{M}$.
+
+Since $\lambda_0$ is a scalar it must commute with $K$. It follows that only the diagonal elements $\me{K'}{\lambda_0}{K'}$ of $\lambda_0$ can differ from zero, so the selection rule is that $K$ cannot change so far as $\lambda_0$ is concerned. Applying \er{30} to the vector $\lambda_x$, $\lambda_y$, $\lambda_z$, we have
+\[
+[M_z,\lambda_x]=\lambda_y,\qquad [M_z,\lambda_y]=-\lambda_x,\qquad [M_z,\lambda_z]=0.
+\]
+These relations between $M_z$ and $\lambda_x$, $\lambda_y$, $\lambda_z$ are of exactly the same form as the relations \er{23}, \er{24} between $m_z$ and $x$, $y$, $z$, and also \er{87} is of the same form as \er{84}. The dynamical variables $\lambda_x$, $\lambda_y$, $\lambda_z$ thus have the same properties relative to the angular momentum $\vect{M}$ as $x$, $y$, $z$ have relative to $\vect{m}$. The deduction of the selection rule for $k$ when the electric displacement is proportional to $(x,y,z)$ can therefore be taken over and applied to the selection rule for $K$ when the electric displacement is proportional to $(\lambda_x,\lambda_y,\lambda_z)$. We find in this way that, so far as $\lambda_x$, $\lambda_y$, $\lambda_z$ are concerned, the selection rule for $K$ is that it must change by $\pm\hbar$.
+
+Collecting results, we have as the selection rule for $K$ that it must change by $0$ or $\pm\hbar$. We have considered the electric displacement
+% Source PDF 179
+\origpage{165}%
+produced by only one of the electrons, but the same selection rule must hold for each electron and thus also for the total electric displacement.
+
+\sect{41}{The Zeeman effect for the hydrogen atom}
+We shall now consider the system of a hydrogen atom in a uniform magnetic field. The Hamiltonian \er{57} with $V=-e^2/r$, which describes the hydrogen atom in no external field, gets modified by the magnetic field, the modification, according to classical mechanics, consisting in the replacement of the components of momentum, $p_x$, $p_y$, $p_z$, by $p_x+e/c\,.\,A_x$, $p_y+e/c\,.\,A_y$, $p_z+e/c\,.\,A_z$, where $A_x$, $A_y$, $A_z$ are the components of the vector potential describing the field. For a uniform field of magnitude $\mathcal{H}$ in the direction of the $z$-axis we may take $A_x=-\half\mathcal{H}y$, $A_y=\half\mathcal{H}x$, $A_z=0$. The classical Hamiltonian will then be
+\[
+H=\frac{1}{2m}\left\{\left(p_x-\frac12\frac ec\mathcal{H}y\right)^2+\left(p_y+\frac12\frac ec\mathcal{H}x\right)^2+p_z^2\right\}-\frac{e^2}{r}.
+\]
+This classical Hamiltonian may be taken over into the quantum theory if we add on to it a term giving the effect of the spin of the electron. According to experimental evidence and according to the theory of Chapter XI, the electron has a magnetic moment $-e\hbar/2mc\,.\,\bvec{\sigma}$, where $\bvec{\sigma}$ is the spin vector of \sr{37}. The energy of this magnetic moment in the magnetic field will be $e\hbar\mathcal{H}/2mc\,.\,\sigma_z$. Thus the total quantum Hamiltonian will be
+\begin{equation}
+H=\frac{1}{2m}\left\{\left(p_x-\frac12\frac ec\mathcal{H}y\right)^2+\left(p_y+\frac12\frac ec\mathcal{H}x\right)^2+p_z^2\right\}-\frac{e^2}{r}+\frac{e\hbar\mathcal{H}}{2mc}\sigma_z.
+\eqn{88}
+\end{equation}
+There ought strictly to be other terms in this Hamiltonian giving the interaction of the magnetic moment of the electron with the electric field of the nucleus of the atom, but this effect is small, of the same order of magnitude as the correction one gets by taking relativistic mechanics into account, and will be neglected here. It will be taken into account in the relativistic theory of the electron given in Chapter XI.
+
+If the magnetic field is not too large, we can neglect terms involving $\mathcal{H}^2$, so that the Hamiltonian \er{88} reduces to
+\begin{align}
+H&=\frac{1}{2m}(p_x^2+p_y^2+p_z^2)-\frac{e^2}{r}+\frac{e\mathcal{H}}{2mc}(xp_y-yp_x)+\frac{e\hbar\mathcal{H}}{2mc}\sigma_z\notag\\
+&=\frac{1}{2m}(p_x^2+p_y^2+p_z^2)-\frac{e^2}{r}+\frac{e\mathcal{H}}{2mc}(m_z+\hbar\sigma_z).\eqn{89}
+\end{align}
+% Source PDF 180
+\origpage{166}%
+The extra terms due to the magnetic field are now $e\mathcal{H}/2mc\,.\,(m_z+\hbar\sigma_z)$. But these extra terms commute with the total Hamiltonian and are thus constants of the motion. This makes the problem very easy. The stationary states of the system, i.e.\ the eigenstates of the Hamiltonian \er{89}, will be those eigenstates of the Hamiltonian for no field that are simultaneously eigenstates of the observables $m_z$ and $\sigma_z$, or at least of the one observable $m_z+\hbar\sigma_z$, and the energy-levels of the system will be those for the system with no field, given by \er{80} if one considers only closed states, increased by an eigenvalue of $e\mathcal{H}/2mc\,.\,(m_z+\hbar\sigma_z)$. Thus stationary states of the system with no field for which $m_z$ has the numerical value $m_z'$, an integral multiple of $\hbar$, and for which also $\sigma_z$ has the numerical value $\sigma_z'=\pm1$, will still be stationary states when the field is applied. Their energy will be increased by an amount consisting of the sum of two parts, a part $e\mathcal{H}/2mc\,.\,m_z'$ arising from the orbital motion, which part may be considered as due to an orbital magnetic moment $-em_z'/2mc$, and a part $e\mathcal{H}/2mc\,.\,\hbar\sigma_z'$ arising from the spin. The ratio of the orbital magnetic moment to the orbital angular momentum $m_z'$ is $-e/2mc$, which is half the ratio of the spin magnetic moment to the spin angular momentum. This fact is sometimes referred to as the magnetic anomaly of the spin.
+
+Since the energy-levels now involve $m_z$, the selection rule for $m_z$ obtained in the preceding section becomes capable of direct comparison with experiment. We take a Heisenberg representation in which, among other constants of the motion, $m_z$ and $\sigma_z$ are diagonal. The selection rule for $m_z$ now requires $m_z$ to change by $\hbar$, $0$, or $-\hbar$, while $\sigma_z$, since it commutes with the electric displacement, will not change at all. Thus the energy difference between the two states taking part in the transition process will differ by an amount $e\hbar\mathcal{H}/2mc$, $0$, or $-e\hbar\mathcal{H}/2mc$ from its value for no magnetic field. Hence, from Bohr's frequency condition, the frequency of the associated electromagnetic radiation will differ by $e\mathcal{H}/4\pi mc$, $0$, or $-e\mathcal{H}/4\pi mc$ from that for no magnetic field. This means that each spectral line for no magnetic field gets split up by the field into three components. If one considers radiation moving in the $z$-direction, then from \er{83} the two outer components will be circularly polarized, while the central undisplaced one will be of zero intensity. These results are in agreement with experiment and also with the classical theory of the Zeeman effect.

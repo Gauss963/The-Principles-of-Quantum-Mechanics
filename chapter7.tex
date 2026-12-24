@@ -1,0 +1,481 @@
+% Source PDF 181
+\chapter{Perturbation Theory}
+\origpage{167}%
+\sect{42}{General remarks}
+\lead{In} the preceding chapter exact treatments were given of some simple dynamical systems in the quantum theory. Most quantum problems, however, cannot be solved exactly with the present resources of mathematics, as they lead to equations whose solutions cannot be expressed in finite terms with the help of the ordinary functions of analysis. For such problems one can often use a perturbation method. This consists in splitting up the Hamiltonian into two parts, one of which must be simple and the other small. The first part may then be considered as the Hamiltonian of a simplified or unperturbed system, which can be dealt with exactly, and the addition of the second will then require small corrections, of the nature of a perturbation, in the solution for the unperturbed system. The requirement that the first part shall be simple requires in practice that it shall not involve the time explicitly. If the second part contains a small numerical factor $\epsilon$, we can obtain the solution of our equations for the perturbed system in the form of a power series in $\epsilon$, which, provided it converges, will give the answer to our problem with any desired accuracy. Even when the series does not converge, the first approximation obtained by means of it is usually fairly accurate.
+
+There are two distinct methods in perturbation theory. In one of these the perturbation is considered as causing \emph{a modification of the states of motion} of the unperturbed system. In the other we do not consider any modification to be made in the states of the unperturbed system, but we suppose that the perturbed system, instead of remaining permanently in \emph{one} of these states, is continually changing from one to another, or \emph{making transitions}, under the influence of the perturbation. Which method is to be used in any particular case depends on the nature of the problem to be solved. The first method is useful usually only when the perturbing energy (the correction in the Hamiltonian for the undisturbed system) does not involve the time explicitly, and is then applied to the stationary states. It can be used for calculating things that do not refer to any definite time, such as the energy-levels of the stationary states of the perturbed system, or, in the case of collision problems, the probability of scattering through
+% Source PDF 182
+\origpage{168}%
+a given angle. The second method must, on the other hand, be used for solving all problems involving a consideration of time, such as those about the transient phenomena that occur when the perturbation is suddenly applied, or more generally problems in which the perturbation varies with the time in any way (i.e.\ in which the perturbing energy involves the time explicitly). Again, this second method must be used in collision problems, even though the perturbing energy does not here involve the time explicitly, if one wishes to calculate absorption and emission probabilities, since these probabilities, unlike a scattering probability, cannot be defined without reference to a state of affairs that varies with the time.
+
+One can summarize the distinctive features of the two methods by saying that, with the first method, one compares the stationary states of the perturbed system with those of the unperturbed system; with the second method one takes a stationary state of the unperturbed system and sees how it varies with time under the influence of the perturbation.
+
+\shorthead{Change in the energy-levels}
+\sect{43}{The change in the energy-levels caused by a perturbation}
+The first of the above-mentioned methods will now be applied to the calculation of the changes in the energy-levels of a system caused by a perturbation. We assume the perturbing energy, like the Hamiltonian for the unperturbed system, not to involve the time explicitly. Our problem has a meaning, of course, only provided the energy-levels of the unperturbed system are discrete and the differences between them are large compared with the changes in them caused by the perturbation. This circumstance results in the treatment of perturbation problems by the first method having some different features according to whether the energy-levels of the unperturbed system are discrete or continuous.
+
+Let the Hamiltonian of the perturbed system be
+\begin{equation}
+H = E+V,
+\eqn{1}
+\end{equation}
+$E$ being the Hamiltonian of the unperturbed system and $V$ the small perturbing energy. By hypothesis each eigenvalue $H'$ of $H$ lies very close to one and only one eigenvalue $E'$ of $E$. We shall use the same number of primes to specify any eigenvalue of $H$ and the eigenvalue of $E$ to which it lies very close. Thus we shall have $H''$ differing from $E''$ by a small quantity of order $V$ and differing from $E'$ by a quantity that is not small unless $E' = E''$. We must now take care always to
+% Source PDF 183
+\origpage{169}%
+use different numbers of primes to specify eigenvalues of $H$ and $E$ which we do not want to lie very close together.
+
+To obtain the eigenvalues of $H$, we have to solve the equation
+\[
+H\ket{H'} = H'\ket{H'}
+\]
+or
+\begin{equation}
+(H'-E)\ket{H'} = V\ket{H'}.
+\eqn{2}
+\end{equation}
+Let $\ket{0}$ be an eigenket of $E$ belonging to the eigenvalue $E'$ and suppose the $\ket{H'}$ and $H'$ that satisfy \er{2} to differ from $\ket{0}$ and $E'$ only by small quantities and to be expressed as
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+\ket{H'} &= \ket{0}+\ket{1}+\ket{2}+\dots,\\
+H' &= E'+a_1+a_2+\dots,
+\end{aligned}
+\end{braced}
+\eqn{3}
+\end{equation}
+where $\ket{1}$ and $a_1$ are of the first order of smallness (i.e.\ the same order as $V$), $\ket{2}$ and $a_2$ are of the second order, and so on. Substituting these expressions in \er{2}, we obtain
+\[
+\{E'-E+a_1+a_2+\dots\}\{\ket{0}+\ket{1}+\ket{2}+\dots\} = V\{\ket{0}+\ket{1}+\dots\}.
+\]
+If we now separate the terms of zero order, of the first order, of the second order, and so on, we get the following set of equations,
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+(E'-E)\ket{0} &= 0,\\
+(E'-E)\ket{1}+a_1\ket{0} &= V\ket{0},\\
+(E'-E)\ket{2}+a_1\ket{1}+a_2\ket{0} &= V\ket{1},
+\end{aligned}\\
+.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.
+\end{braced}
+\eqn{4}
+\end{equation}
+The first of these equations tells us, what we have already assumed, that $\ket{0}$ is an eigenket of $E$ belonging to the eigenvalue $E'$. The others enable us to calculate the various corrections $\ket{1}$, $\ket{2}$,\dots, $a_1$, $a_2$,\dots.
+
+For the further discussion of these equations it is convenient to introduce a representation in which $E$ is diagonal, i.e.\ a Heisenberg representation for the unperturbed system, and to take $E$ itself as one of the observables whose eigenvalues label the representatives. Let the others, in the event of others being necessary, as is the case when there is more than one eigenstate of $E$ belonging to any eigenvalue, be called $\beta$'s. A basic bra is then $\bra{E''\beta''}$. Since $\ket{0}$ is an eigenket of $E$ belonging to the eigenvalue $E'$, we have
+\begin{equation}
+\braket{E''\beta''}{0} = \delta_{E''E'}f(\beta''),
+\eqn{5}
+\end{equation}
+where $f(\beta'')$ is some function of the variables $\beta''$. With the help of this result the second of equations \er{4}, written in terms of representatives, becomes
+\begin{equation}
+(E'-E'')\braket{E''\beta''}{1}+a_1\delta_{E''E'}f(\beta'') = \sum_{\beta'}\me{E''\beta''}{V}{E'\beta'}f(\beta').
+\eqn{6}
+\end{equation}
+% Source PDF 184
+\origpage{170}%
+Putting $E'' = E'$ here, we get
+\begin{equation}
+a_1f(\beta'') = \sum_{\beta'}\me{E'\beta''}{V}{E'\beta'}f(\beta').
+\eqn{7}
+\end{equation}
+
+Equation \er{7} is of the form of the standard equation in the theory of eigenvalues, so far as the variables $\beta'$ are concerned. It shows that the various possible values for $a_1$ are the eigenvalues of the matrix $\me{E'\beta''}{V}{E'\beta'}$. This matrix is a part of the representative of the perturbing energy in the Heisenberg representation for the unperturbed system, namely, the part consisting of those elements that refer to the same unperturbed energy-level $E'$ for their row and column. Each of these values for $a_1$ gives, to the first order, an energy-level of the perturbed system lying close to the energy-level $E'$ of the unperturbed system.\fn{To distinguish these energy-levels one from another we should require some more elaborate notation, since according to the present notation they must all be specified by the same number of primes, namely by the number of primes specifying the energy-level of the unperturbed system from which they arise. For our present purposes, however, this more elaborate notation is not required.} There may thus be several energy-levels of the perturbed system lying close to the one energy-level $E'$ of the unperturbed system, their number being anything not exceeding the number of independent states of the unperturbed system belonging to the energy-level $E'$. In this way the perturbation may cause a separation or partial separation of the energy-levels that coincide at $E'$ for the unperturbed system.
+
+Equation \er{7} also determines, to the zero order, the representatives $\braket{E''\beta''}{0}$ of the stationary states of the perturbed system belonging to energy-levels lying close to $E'$, any solution $f(\beta')$ of \er{7} substituted in \er{5} giving one such representative. Each of these stationary states of the perturbed system approximates to one of the stationary states of the unperturbed system, but the converse, that each stationary state of the unperturbed system approximates to one of the stationary states of the perturbed system, is not true, since the general stationary state of the unperturbed system belonging to the energy-level $E'$ is represented by the right-hand side of \er{5} with an arbitrary function $f(\beta'')$. The problem of finding which stationary states of the unperturbed system approximate to stationary states of the perturbed system, i.e.\ the problem of finding the solutions $f(\beta')$ of \er{7}, corresponds to the problem of `secular perturbations' in classical mechanics. It should be noted that the above results are independent of the values of all those matrix elements of the perturbing
+% Source PDF 185
+\origpage{171}%
+energy which refer to two different energy-levels of the unperturbed system.
+
+Let us see what the above results become in the specially simple case when there is only one stationary state of the unperturbed system belonging to each energy-level.\fn{A system with only one stationary state belonging to each energy-level is often called \emph{non-degenerate} and one with two or more stationary states belonging to an energy-level is called \emph{degenerate}, although these words are not very appropriate from the modern point of view.} In this case $E$ alone fixes the representation, no $\beta$'s being required. The sum in \er{7} now reduces to a single term and we get
+\begin{equation}
+a_1 = \me{E'}{V}{E'}.
+\eqn{8}
+\end{equation}
+There is only one energy-level of the perturbed system lying close to any energy-level of the unperturbed system and \emph{the change in energy is equal, in the first order, to the corresponding diagonal element of the perturbing energy in the Heisenberg representation for the unperturbed system, or to the average value of the perturbing energy for the corresponding unperturbed state.} The latter formulation of the result is the same as in classical mechanics when the unperturbed system is multiply periodic.
+
+We shall proceed to calculate the second-order correction $a_2$ in the energy-level for the case when the unperturbed system is non-degenerate. Equation \er{5} for this case reads
+\[
+\braket{E''}{0} = \delta_{E''E'},
+\]
+with neglect of an unimportant numerical factor, and equation \er{6} reads
+\[
+(E'-E'')\braket{E''}{1}+a_1\delta_{E''E'} = \me{E''}{V}{E'}.
+\]
+This gives us the value of $\braket{E''}{1}$ when $E'' \neq E'$, namely
+\begin{equation}
+\braket{E''}{1} = \frac{\me{E''}{V}{E'}}{E'-E''}.
+\eqn{9}
+\end{equation}
+The third of equations \er{4}, written in terms of representatives, becomes
+\[
+(E'-E'')\braket{E''}{2}+a_1\braket{E''}{1}+a_2\delta_{E''E'} = \sum_{E'''}\me{E''}{V}{E'''}\braket{E'''}{1}.
+\]
+Putting $E'' = E'$ here, we get
+\[
+a_1\braket{E'}{1}+a_2 = \sum_{E'''}\me{E'}{V}{E'''}\braket{E'''}{1},
+\]
+which reduces, with the help of \er{8}, to
+\[
+a_2 = \sum_{E''\neq E'}\me{E'}{V}{E''}\braket{E''}{1}.
+\]
+% Source PDF 186
+\origpage{172}%
+Substituting for $\braket{E''}{1}$ from \er{9}, we obtain finally
+\[
+a_2 = \sum_{E''\neq E'}\frac{\me{E'}{V}{E''}\me{E''}{V}{E'}}{E'-E''},
+\]
+giving for the total energy change to the second order
+\begin{equation}
+a_1+a_2 = \me{E'}{V}{E'}+\sum_{E''\neq E'}\frac{\me{E'}{V}{E''}\me{E''}{V}{E'}}{E'-E''}.
+\eqn{10}
+\end{equation}
+
+The method may be developed for the calculation of the higher approximations if required. General recurrence formulas giving the $n$th order corrections in terms of those of lower order have been obtained by Born, Heisenberg, and Jordan.\fn{\emph{Z. f. Physik}, \textbf{35} (1925), 565.}
+
+\shorthead{Perturbation causing transitions}
+\sect{44}{The perturbation considered as causing transitions}
+We shall now consider the second of the two perturbation methods mentioned in \sr{42}. We suppose again that we have an unperturbed system governed by a Hamiltonian $E$ which does not involve the time explicitly, and a perturbing energy $V$ which can now be an arbitrary function of the time. The Hamiltonian for the perturbed system is again $H = E+V$. For the present method it does not make any essential difference whether the energy-levels of the unperturbed system, i.e.\ the eigenvalues of $E$, form a discrete or continuous set. We shall, however, take the discrete case, for definiteness. We shall again work with a Heisenberg representation for the unperturbed system, but as there will now be no advantage in taking $E$ itself as one of the observables whose eigenvalues label the representatives, we shall suppose we have a general set of $\alpha$'s to label the representatives.
+
+Let us suppose that at the initial time $t_0$ the system is in a state for which the $\alpha$'s certainly have the values $\alpha'$. The ket corresponding to this state is the basic ket $\ket{\alpha'}$. If there were no perturbation, i.e.\ if the Hamiltonian were $E$, this state would be stationary. The perturbation causes the state to change. At time $t$ the ket corresponding to the state in Schrödinger's picture will be $T\ket{\alpha'}$, according to equation \er[V]{1} of \sr{27}. The probability of the $\alpha$'s then having the values $\alpha''$ is
+\begin{equation}
+P(\alpha'\alpha'') = |\me{\alpha''}{T}{\alpha'}|^2.
+\eqn{11}
+\end{equation}
+For $\alpha'' \neq \alpha'$, $P(\alpha'\alpha'')$ is the probability of a transition taking place from state $\alpha'$ to state $\alpha''$ during the time interval $t_0 \to t$, while $P(\alpha'\alpha')$
+% Source PDF 187
+\origpage{173}%
+is the probability of no transition taking place at all. The sum of $P(\alpha'\alpha'')$ for all $\alpha''$ is, of course, unity.
+
+Let us now suppose that initially the system, instead of being certainly in the state $\alpha'$, is in one or other of various states $\alpha'$ with the probability $P_{\alpha'}$ for each. The Gibbs density corresponding to this distribution is, according to \er[V]{68} of \sr{33}
+\begin{equation}
+\rho = \sum_{\alpha'}\ket{\alpha'}P_{\alpha'}\bra{\alpha'}.
+\eqn{12}
+\end{equation}
+At time $t$, each ket $\ket{\alpha'}$ will have changed to $T\ket{\alpha'}$ and each bra $\bra{\alpha'}$ to $\bra{\alpha'}\cc{T}$, so $\rho$ will have changed to
+\begin{equation}
+\rho_t = \sum_{\alpha'}T\ket{\alpha'}P_{\alpha'}\bra{\alpha'}\cc{T}.
+\eqn{13}
+\end{equation}
+The probability of the $\alpha$'s then having the values $\alpha''$ will be, from \er[V]{73} of \sr{33},
+\begin{align}
+\me{\alpha''}{\rho_t}{\alpha''} &= \sum_{\alpha'}\me{\alpha''}{T}{\alpha'}P_{\alpha'}\me{\alpha'}{\cc{T}}{\alpha''} \notag\\
+&= \sum_{\alpha'}P_{\alpha'}P(\alpha'\alpha'')
+\eqn{14}
+\end{align}
+with the help of \er{11}. This result expresses that the probability of the system being in the state $\alpha''$ at time $t$ is the sum of the probabilities of the system being initially in any state $\alpha' \neq \alpha''$, and making a transition from state $\alpha'$ to state $\alpha''$ and the probability of its being initially in the state $\alpha''$ and making no transition. Thus the various transition probabilities act independently of one another, according to the ordinary laws of probability.
+
+The whole problem of calculating transitions thus reduces to the determination of the probability amplitudes $\me{\alpha''}{T}{\alpha'}$. These can be worked out from the differential equation for $T$, equation \er[V]{6} of \sr{27}, or
+\begin{equation}
+i\hbar\,dT/dt = HT = (E+V)T.
+\eqn{15}
+\end{equation}
+The calculation can be simplified by working with
+\begin{equation}
+T^{*} = e^{iE(t-t_0)/\hbar}T.
+\eqn{16}
+\end{equation}
+We have
+\begin{align}
+i\hbar\,dT^{*}/dt &= e^{iE(t-t_0)/\hbar}(-ET+i\hbar\,dT/dt) \notag\\
+&= e^{iE(t-t_0)/\hbar}VT = V^{*}T^{*},
+\eqn{17}
+\end{align}
+where
+\begin{equation}
+V^{*} = e^{iE(t-t_0)/\hbar}Ve^{-iE(t-t_0)/\hbar},
+\eqn{18}
+\end{equation}
+i.e.\ $V^{*}$ is the result of applying a certain unitary transformation to $V$. Equation \er{17} is of a more convenient form than \er{15}, because \er{17} makes the change in $T^{*}$ depend entirely on the perturbation $V$, and
+% Source PDF 188
+\origpage{174}%
+for $V = 0$ it would make $T^{*}$ equal its initial value, namely unity. We have from \er{16}
+\[
+\me{\alpha''}{T^{*}}{\alpha'} = e^{iE''(t-t_0)/\hbar}\me{\alpha''}{T}{\alpha'},
+\]
+so that
+\begin{equation}
+P(\alpha'\alpha'') = |\me{\alpha''}{T^{*}}{\alpha'}|^2,
+\eqn{19}
+\end{equation}
+showing that $T^{*}$ and $T$ are equally good for determining transition probabilities.
+
+Our work up to the present has been exact. We now assume $V$ is a small quantity of the first order and express $T^{*}$ in the form
+\begin{equation}
+T^{*} = 1+T_1^{*}+T_2^{*}+\dots,
+\eqn{20}
+\end{equation}
+where $T_1^{*}$ is of the first order, $T_2^{*}$ is of the second, and so on. Substituting \er{20} into \er{17} and equating terms of equal order, we get
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+i\hbar\,dT_1^{*}/dt &= V^{*},\\
+i\hbar\,dT_2^{*}/dt &= V^{*}T_1^{*},
+\end{aligned}\\
+.\quad.\quad.\quad.\quad.\quad.
+\end{braced}
+\eqn{21}
+\end{equation}
+From the first of these equations we obtain
+\begin{equation}
+T_1^{*} = -i\hbar^{-1}\int_{t_0}^{t}V^{*}(t')\,dt',
+\eqn{22}
+\end{equation}
+from the second we obtain
+\begin{equation}
+T_2^{*} = -\hbar^{-2}\int_{t_0}^{t}V^{*}(t')\,dt'\int_{t_0}^{t'}V^{*}(t'')\,dt'',
+\eqn{23}
+\end{equation}
+and so on. For many practical problems it is sufficiently accurate to retain only the term $T_1^{*}$, which gives for the transition probability $P(\alpha'\alpha'')$ with $\alpha'' \neq \alpha'$
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+P(\alpha'\alpha'') &= \hbar^{-2}\left|\langle\alpha''|\int_{t_0}^{t}V^{*}(t')\,dt'\,|\alpha'\rangle\right|^2\\
+&= \hbar^{-2}\left|\int_{t_0}^{t}\me{\alpha''}{V^{*}(t')}{\alpha'}\,dt'\right|^2
+\end{aligned}
+\end{braced}
+\eqn{24}
+\end{equation}
+We obtain in this way the transition probability to the second order of accuracy. The result depends only on the matrix element $\me{\alpha''}{V^{*}(t')}{\alpha'}$ of $V^{*}(t')$ referring to the two states concerned, with $t'$ going from $t_0$ to $t$. Since $V^{*}$ is real, like $V$,
+\[
+\me{\alpha''}{V^{*}(t')}{\alpha'} = \cc{\me{\alpha'}{V^{*}(t')}{\alpha''}}
+\]
+and hence
+\begin{equation}
+P(\alpha'\alpha'') = P(\alpha''\alpha')
+\eqn{25}
+\end{equation}
+to the second order of accuracy.
+
+% Source PDF 189
+\origpage{175}%
+Sometimes one is interested in a transition $\alpha' \to \alpha''$ such that the matrix element $\me{\alpha''}{V^{*}}{\alpha'}$ vanishes, or is small compared with other matrix elements of $V^{*}$. It is then necessary to work to a higher accuracy. If we retain only the terms $T_1^{*}$ and $T_2^{*}$, we get, for $\alpha'' \neq \alpha'$,
+\begin{equation}
+\begin{split}
+P(\alpha'\alpha'') = \hbar^{-2}\Biggl|&\int_{t_0}^{t}\me{\alpha''}{V^{*}(t')}{\alpha'}\,dt'\\
+&-i\hbar^{-1}\sum_{\alpha'''\neq\alpha',\alpha''}\int_{t_0}^{t}\me{\alpha''}{V^{*}(t')}{\alpha'''}\,dt'\int_{t_0}^{t'}\me{\alpha'''}{V^{*}(t'')}{\alpha'}\,dt''\Biggr|^2.
+\end{split}
+\eqn{26}
+\end{equation}
+The terms $\alpha''' = \alpha'$ and $\alpha''' = \alpha''$ are omitted from the sum since they are small compared with other terms of the sum, on account of the smallness of $\me{\alpha''}{V^{*}}{\alpha'}$. To interpret the result \er{26}, we may suppose that the term
+\begin{equation}
+\int_{t_0}^{t}\me{\alpha''}{V^{*}(t')}{\alpha'}\,dt'
+\eqn{27}
+\end{equation}
+gives rise to a transition directly from state $\alpha'$ to state $\alpha''$, while the term
+\begin{equation}
+-i\hbar^{-1}\int_{t_0}^{t}\me{\alpha''}{V^{*}(t')}{\alpha'''}\,dt'\int_{t_0}^{t'}\me{\alpha'''}{V^{*}(t'')}{\alpha'}\,dt''
+\eqn{28}
+\end{equation}
+gives rise to a transition from state $\alpha'$ to state $\alpha'''$, followed by a transition from state $\alpha'''$ to state $\alpha''$. The state $\alpha'''$ is called an \emph{intermediate state} in this interpretation. We must add the term \er{27} to the various terms \er{28} corresponding to different intermediate states and then take the square of the modulus of the sum, which means that there is interference between the different transition processes---the direct one and those involving intermediate states---and one cannot give a meaning to the probability for one of these processes by itself. For each of these processes, however, there is a probability amplitude. If one carries out the perturbation method to a higher degree of accuracy, one obtains a result which can be interpreted similarly, with the help of more complicated transition processes involving a succession of intermediate states.
+
+\sect{45}{Application to radiation}
+In the preceding section a general theory of the perturbation of an atomic system was developed, in which the perturbing energy could vary with the time in an arbitrary way. A perturbation of this kind can be realized in practice by allowing incident electromagnetic
+% Source PDF 190
+\origpage{176}%
+radiation to fall on the system. Let us see what our result \er{24} reduces to in this case.
+
+If we neglect the effects of the magnetic field of the incident radiation, and if we further assume that the wave-lengths of the harmonic components of this radiation are all large compared with the dimensions of the atomic system, then the perturbing energy is simply the scalar product
+\begin{equation}
+V = (\vect{D},\bvec{\mathcal{E}}),
+\eqn{29}
+\end{equation}
+where $\vect{D}$ is the total electric displacement of the system and $\bvec{\mathcal{E}}$ is the electric force of the incident radiation. We suppose $\bvec{\mathcal{E}}$ to be a given function of the time. If we take for simplicity the case when the incident radiation is plane polarized with its electric vector in a certain direction and let $D$ denote the Cartesian component of $\vect{D}$ in this direction, the expression \er{29} for $V$ reduces to the ordinary product
+\[
+V = D\mathcal{E},
+\]
+where $\mathcal{E}$ is the magnitude of the vector $\bvec{\mathcal{E}}$. The matrix elements of $V$ are
+\[
+\me{\alpha''}{V}{\alpha'} = \me{\alpha''}{D}{\alpha'}\mathcal{E},
+\]
+since $\mathcal{E}$ is a number. The matrix element $\me{\alpha''}{D}{\alpha'}$ is independent of $t$. From \er{18}
+\[
+\me{\alpha''}{V^{*}(t)}{\alpha'} = \me{\alpha''}{D}{\alpha'}e^{i(E''-E')(t-t_0)/\hbar}\mathcal{E}(t),
+\]
+and hence the expression \er{24} for the transition probability becomes
+\begin{equation}
+P(\alpha'\alpha'') = \hbar^{-2}|\me{\alpha''}{D}{\alpha'}|^2\left|\int_{t_0}^{t}e^{i(E''-E')(t'-t_0)/\hbar}\mathcal{E}(t')\,dt'\right|^2.
+\eqn{30}
+\end{equation}
+
+If the incident radiation during the time interval $t_0$ to $t$ is resolved into its Fourier components, the energy crossing unit area per unit frequency range about the frequency $\nu$ will be, according to classical electrodynamics,
+\begin{equation}
+E_\nu = \frac{c}{2\pi}\left|\int_{t_0}^{t}e^{2\pi i\nu(t'-t_0)}\mathcal{E}(t')\,dt'\right|^2.
+\eqn{31}
+\end{equation}
+Comparing this with \er{30}, we obtain
+\begin{equation}
+P(\alpha'\alpha'') = 2\pi c^{-1}\hbar^{-2}|\me{\alpha''}{D}{\alpha'}|^2E_\nu,
+\eqn{32}
+\end{equation}
+where
+\begin{equation}
+\nu = |E''-E'|/h.
+\eqn{33}
+\end{equation}
+
+From this result we see in the first place that the transition probability depends only on that Fourier component of the incident radiation whose frequency $\nu$ is connected with the change of energy by \er{33}.
+% Source PDF 191
+\origpage{177}%
+This gives us \emph{Bohr's Frequency Condition} and shows how the ideas of Bohr's atomic theory, which was the forerunner of quantum mechanics, can be fitted in with quantum mechanics.
+
+The present elementary theory does not tell us anything about the energy of the field of radiation. It would be reasonable to assume, though, that the energy absorbed or liberated by the atomic system in the transition process comes from or goes into the component of the radiation with frequency $\nu$ given by \er{33}. This assumption will be justified by the more complete theory of radiation given in Chapter X. The result \er{32} is then to be interpreted as the probability of the system, if initially in the state of lower energy, absorbing radiation and being carried to the upper state, and if initially in the upper state, being \emph{stimulated} by the incident radiation to emit and fall to the lower state. The present theory does not account for the experimental fact that the system, if in the upper state with no incident radiation, can emit spontaneously and fall to the lower state, but this also will be accounted for by the more complete theory of Chapter X.
+
+The existence of the phenomenon of stimulated emission was inferred by Einstein,\fn{Einstein, \emph{Phys. Zeits.} \textbf{18} (1917), 121.} long before the discovery of quantum mechanics, from a consideration of statistical equilibrium between atoms and a field of black-body radiation satisfying Planck's law. Einstein showed that the transition probability for stimulated emission must equal that for absorption between the same pair of states, in agreement with the present quantum theory, and deduced also a relation connecting this transition probability with that for spontaneous emission, which relation is in agreement with the theory of Chapter X.
+
+The matrix element $\me{\alpha''}{D}{\alpha'}$ in \er{32} plays the part of the amplitude of one of the Fourier components of $D$ in the classical theory of a multiply-periodic system interacting with radiation. In fact it was the idea of replacing classical Fourier components by matrix elements which led Heisenberg to the discovery of quantum mechanics in 1925. Heisenberg assumed that the formulas describing the interaction with radiation of a system in the quantum theory can be obtained from the classical formulas by substituting for the Fourier components of the total electric displacement of the system the corresponding matrix elements. According to this assumption applied to spontaneous emission, a system having an electric moment $\vect{D}$ will, when in the state
+% Source PDF 192
+\origpage{178}%
+$\alpha'$, spontaneously emit radiation of frequency $\nu = (E'-E'')/h$, where $E''$ is an energy-level, less than $E'$, of some state $\alpha''$, at the rate
+\begin{equation}
+\frac{4}{3}\,\frac{(2\pi\nu)^4}{c^3}\,|\me{\alpha''}{\vect{D}}{\alpha'}|^2.
+\eqn{34}
+\end{equation}
+The distribution of this radiation over the different directions of emission and its state of polarization for each direction will be the same as that for a classical electric dipole of moment equal to the real part of $\me{\alpha''}{\vect{D}}{\alpha'}$. To interpret this rate of emission of radiant energy as a transition probability, we must divide it by the quantum of energy of this frequency, namely $h\nu$, and call it the probability per unit time of this quantum being spontaneously emitted, with the atomic system simultaneously dropping to the state $\alpha''$ of lower energy. These assumptions of Heisenberg are justified by the present radiation theory, supplemented by the spontaneous transition theory of Chapter X.
+
+\shorthead{Transition probabilities}
+\sect{46}{Transitions caused by a perturbation independent of the time}
+The perturbation method of \sr{44} is still valid when the perturbing energy $V$ does not involve the time $t$ explicitly. Since the total Hamiltonian $H$ in this case does not involve $t$ explicitly, we could now, if desired, deal with the system by the perturbation method of \sr{43} and find its stationary states. Whether this method would be convenient or not would depend on what we want to find out about the system. If what we have to calculate makes an explicit reference to the time, e.g.\ if we have to calculate the probability of the system being in a certain state at one time when we are given that it is in a certain state at another time, the method of \sr{44} would be the more convenient one.
+
+Let us see what the result \er{24} for the transition probability becomes when $V$ does not involve $t$ explicitly and let us take $t_0 = 0$ to simplify the writing. The matrix element $\me{\alpha''}{V}{\alpha'}$ is now independent of $t$, and from \er{18}
+\begin{equation}
+\me{\alpha''}{V^{*}(t')}{\alpha'} = \me{\alpha''}{V}{\alpha'}e^{i(E''-E')t'/\hbar},
+\eqn{35}
+\end{equation}
+so
+\[
+\int_{0}^{t}\me{\alpha''}{V^{*}(t')}{\alpha'}\,dt' = \me{\alpha''}{V}{\alpha'}\,\frac{e^{i(E''-E')t/\hbar}-1}{i(E''-E')/\hbar},
+\]
+provided $E'' \neq E'$. Thus the transition probability \er{24} becomes
+\begin{align}
+P(\alpha'\alpha'') &= |\me{\alpha''}{V}{\alpha'}|^2[e^{i(E''-E')t/\hbar}-1][e^{-i(E''-E')t/\hbar}-1]/(E''-E')^2 \notag\\
+&= 2|\me{\alpha''}{V}{\alpha'}|^2[1-\cos\{(E''-E')t/\hbar\}]/(E''-E')^2.
+\eqn{36}
+\end{align}
+
+% Source PDF 193
+\origpage{179}%
+If $E''$ differs appreciably from $E'$ this transition probability is small and remains so for all values of $t$. This result is required by the law of the conservation of energy. The total energy $H$ is constant and hence the proper-energy $E$ (i.e.\ the energy with neglect of the part $V$ due to the perturbation), being approximately equal to $H$, must be approximately constant. This means that if $E$ initially has the numerical value $E'$, at any later time there must be only a small probability of its having a numerical value differing considerably from $E'$.
+
+On the other hand, when the initial state $\alpha'$ is such that there exists another state $\alpha''$ having the same or very nearly the same proper-energy $E$, the probability of a transition to the final state $\alpha''$ may be quite large. The case of physical interest now is that in which there is a continuous range of final states $\alpha''$ having a continuous range of proper-energy levels $E''$ passing through the value $E'$ of the proper-energy of the initial state. The initial state must not be one of the continuous range of final states, but may be either a separate discrete state or one of another continuous range of states. We shall now have, remembering the rules of \sr{18} for the interpretation of probability amplitudes with continuous ranges of states, that, with $P(\alpha'\alpha'')$ having the value \er{36}, the probability of a transition to a final state within the small range $\alpha''$ to $\alpha''+d\alpha''$ will be $P(\alpha'\alpha'')\,d\alpha''$ if the initial state $\alpha'$ is discrete and will be proportional to this quantity if $\alpha'$ is one of a continuous range.
+
+We may suppose that the $\alpha$'s describing the final state consist of $E$ together with a number of other dynamical variables $\beta$, so that we have a representation like that of \sr{43} for the degenerate case. (The $\beta$'s, however, need have no meaning for the initial state $\alpha'$.) We shall suppose for definiteness that the $\beta$'s have only discrete eigenvalues. The total probability of a transition to a final state $\alpha''$ for which the $\beta$'s have the values $\beta''$ and $E$ has any value (there will be a strong probability of its having a value near the initial value $E'$) will now be (or be proportional to)
+\begin{align}
+\int P(\alpha'\alpha'')\,dE'' &= 2\int_{-\infty}^{\infty}|\me{E''\beta''}{V}{\alpha'}|^2[1-\cos\{(E''-E')t/\hbar\}]/(E''-E')^2\,dE''
+\eqn{37}\\
+&= 2t\hbar^{-1}\int_{-\infty}^{\infty}|\me{E'+\hbar x/t,\beta''}{V}{\alpha'}|^2[1-\cos x]/x^2\,dx \notag
+\end{align}
+% Source PDF 194
+\origpage{180}%
+if one makes the substitution $(E''-E')t/\hbar = x$. For large values of $t$ this reduces to
+\begin{equation}
+2t\hbar^{-1}|\me{E'\beta''}{V}{\alpha'}|^2\int_{-\infty}^{\infty}[1-\cos x]/x^2\,dx = 2\pi t\hbar^{-1}|\me{E'\beta''}{V}{\alpha'}|^2.
+\eqn{38}
+\end{equation}
+Thus the total probability up to time $t$ of a transition to a final state for which the $\beta$'s have the values $\beta''$ is proportional to $t$. There is therefore a definite \emph{probability coefficient}, or probability per unit time, for the transition process under consideration, having the value
+\begin{equation}
+2\pi\hbar^{-1}|\me{E'\beta''}{V}{\alpha'}|^2.
+\eqn{39}
+\end{equation}
+It is proportional to the square of the modulus of the matrix element, associated with this transition, of the perturbing energy.
+
+If the matrix element $\me{E'\beta''}{V}{\alpha'}$ is small compared with other matrix elements of $V$, we must work with the more accurate formula \er{26}. We have from \er{35}
+\begin{align*}
+\int_{0}^{t}\me{\alpha''}{V^{*}(t')}{\alpha'''}\,dt'&\int_{0}^{t'}\me{\alpha'''}{V^{*}(t'')}{\alpha'}\,dt''\\
+&= \me{\alpha''}{V}{\alpha'''}\me{\alpha'''}{V}{\alpha'}\int_{0}^{t}e^{i(E''-E''')t'/\hbar}\,dt'\int_{0}^{t'}e^{i(E'''-E')t''/\hbar}\,dt''\\
+&= \frac{\me{\alpha''}{V}{\alpha'''}\me{\alpha'''}{V}{\alpha'}}{i(E'''-E')/\hbar}\int_{0}^{t}\{e^{i(E''-E')t'/\hbar}-e^{i(E''-E''')t'/\hbar}\}\,dt'.
+\end{align*}
+For $E''$ close to $E'$, only the first term in the integrand here gives rise to a transition probability of physical importance and the second term may be discarded. Using this result in \er{26} we get
+\[
+P(\alpha'\alpha'') = 2\left|\me{\alpha''}{V}{\alpha'}-\sum_{\alpha'''\neq\alpha',\alpha''}\frac{\me{\alpha''}{V}{\alpha'''}\me{\alpha'''}{V}{\alpha'}}{E'''-E'}\right|^2\frac{1-\cos\{(E''-E')t/\hbar\}}{(E''-E')^2},
+\]
+which replaces \er{36}. Proceeding as before, we obtain for the transition probability per unit time to a final state for which the $\beta$'s have the values $\beta''$ and $E$ has a value close to its initial value $E'$
+\begin{equation}
+\frac{2\pi}{\hbar}\left|\me{E'\beta''}{V}{\alpha'}-\sum_{\alpha'''\neq\alpha',\alpha''}\frac{\me{E'\beta''}{V}{\alpha'''}\me{\alpha'''}{V}{\alpha'}}{E'''-E'}\right|^2.
+\eqn{40}
+\end{equation}
+This formula shows how intermediate states, differing from the initial state and final state, play a role in the determination of a probability coefficient.
+
+% Source PDF 195
+\origpage{181}%
+In order that the approximations used in deriving \er{39} and \er{40} may be valid, the time $t$ must be not too small and not too large. It must be large compared with the periods of the atomic system in order that the approximate evaluation of the integral \er{37} leading to the result \er{38} may be valid, while it must not be excessively large or else the general formula \er{24} or \er{26} will break down. In fact one could make the probability \er{38} greater than unity by taking $t$ large enough. The upper limit to $t$ is fixed by the condition that the probability \er{24} or \er{26}, or $t$ times \er{39} or \er{40}, must be small compared with unity. There is no difficulty in $t$ satisfying both these conditions simultaneously provided the perturbing energy $V$ is sufficiently small.
+
+\sect{47}{The anomalous Zeeman effect}
+One of the simplest examples of the perturbation method of \sr{43} is the calculation of the first-order change in the energy-levels of an atom caused by a uniform magnetic field. The problem of a hydrogen atom in a uniform magnetic field has already been dealt with in \sr{41} and was so simple that perturbation theory was unnecessary. The case of a general atom is not much more complicated when we make a few approximations such that we can set up a simple model for the atom.
+
+We first of all consider the atom in the absence of the magnetic field and look for constants of the motion or quantities that are approximately constants of the motion. The total angular momentum of the atom, the vector $\vect{j}$ say, is certainly a constant of the motion. This angular momentum may be regarded as the sum of two parts, the total orbital angular momentum of all the electrons, $\vect{l}$ say, and the total spin angular momentum, $\vect{s}$ say. Thus we have $\vect{j} = \vect{l}+\vect{s}$. Now the effect of the spin magnetic moments on the motion of the electrons is small compared with the effect of the Coulomb forces and may be neglected as a first approximation. With this approximation the spin angular momentum of each electron is a constant of the motion, there being no forces tending to change its orientation. Thus $\vect{s}$, and hence also $\vect{l}$, will be constants of the motion. The magnitudes, $l$, $s$, and $j$ say, of $\vect{l}$, $\vect{s}$, and $\vect{j}$ will be given by
+\begin{align*}
+l+\half\hbar &= (l_x^2+l_y^2+l_z^2+\tfrac14\hbar^2)^{\half},\\
+s+\half\hbar &= (s_x^2+s_y^2+s_z^2+\tfrac14\hbar^2)^{\half},\\
+j+\half\hbar &= (j_x^2+j_y^2+j_z^2+\tfrac14\hbar^2)^{\half},
+\end{align*}
+% Source PDF 196
+\origpage{182}%
+corresponding to equation \er[VI]{39} of \sr{36}. They commute with each other, and from \er[VI]{47} of \sr{36} we see that with given numerical values for $l$ and $s$ the possible numerical values for $j$ are
+\[
+l+s, \quad l+s-\hbar, \quad \dots, \quad |l-s|.
+\]
+
+Let us consider a stationary state for which $l$, $s$, and $j$ have definite numerical values in agreement with the above scheme. The energy of this state will depend on $l$, but one might think that with neglect of the spin magnetic moments it would be independent of $s$, and also of the direction of the vector $\vect{s}$ relative to $\vect{l}$, and thus of $j$. It will be found in Chapter IX, however, that the energy depends very much on the magnitude $s$ of the vector $\vect{s}$, although independent of its direction when one neglects the spin magnetic moments, on account of certain phenomena arising from the fact that the electrons are indistinguishable one from another. There are thus different energy-levels of the system for each different value of $l$ and $s$. This means that $l$ and $s$ are functions of the energy, according to the general definition of a function given in \sr{11}, since the $l$ and $s$ of a stationary state are fixed when the energy of that state is fixed.
+
+We can now take into account the effect of the spin magnetic moments, treating it as a small perturbation according to the method of \sr{43}. The energy of the unperturbed system will still be approximately a constant of the motion and hence $l$ and $s$, being functions of this energy, will still be approximately constants of the motion. The directions of the vectors $\vect{l}$ and $\vect{s}$, however, not being functions of the unperturbed energy, need not now be approximately constants of the motion and may undergo large secular variations. Since the vector $\vect{j}$ is constant, the only possible variation of $\vect{l}$ and $\vect{s}$ is a precession about the vector $\vect{j}$. We thus have an approximate model of the atom consisting of the two vectors $\vect{l}$ and $\vect{s}$ of constant lengths precessing about their sum $\vect{j}$, which is a fixed vector. The energy is determined mainly by the magnitudes of $\vect{l}$ and $\vect{s}$ and depends only slightly on their relative directions, specified by $j$. Thus states with the same $l$ and $s$ and different $j$ will have only slightly different energy-levels, forming what is called a \emph{multiplet} term.
+
+Let us now take this atomic model as our unperturbed system and suppose it to be subjected to a uniform magnetic field of magnitude $\mathcal{H}$ in the direction of the $z$-axis. The extra energy due to this magnetic field will consist of a term
+\begin{equation}
+e\mathcal{H}/2mc\,.\,(m_z+\hbar\sigma_z),
+\eqn{41}
+\end{equation}
+% Source PDF 197
+\origpage{183}%
+like the last term in equation \er[VI]{89} of \sr{41}, contributed by each electron, and will thus be altogether
+\begin{equation}
+e\mathcal{H}/2mc\,.\,\sum(m_z+\hbar\sigma_z) = e\mathcal{H}/2mc\,.\,(l_z+2s_z) = e\mathcal{H}/2mc\,.\,(j_z+s_z).
+\eqn{42}
+\end{equation}
+This is our perturbing energy $V$. We shall now use the method of \sr{43} to determine the changes in the energy-levels caused by this $V$. The method will be legitimate only provided the field is so weak that $V$ is small compared with the energy differences within a multiplet.
+
+Our unperturbed system is degenerate, on account of the direction of the vector $\vect{j}$ being undetermined. We must therefore take, from the representative of $V$ in a Heisenberg representation for the unperturbed system, those matrix elements that refer to one particular energy-level for their row and column, and obtain the eigenvalues of the matrix thus formed. We can do this best by first splitting up $V$ into two parts, one of which is a constant of the unperturbed motion, so that its representative contains only matrix elements referring to the same unperturbed energy-level for their row and column, while the representative of the other contains only matrix elements referring to two different unperturbed energy-levels for their row and column, so that this second part does not affect the first-order perturbation. The term involving $j_z$ in \er{42} is a constant of the unperturbed motion and thus belongs entirely to the first part. For the term involving $s_z$ we have
+\[
+s_z(j_x^2+j_y^2+j_z^2) = j_z(s_xj_x+s_yj_y+s_zj_z)+(s_zj_x-j_zs_x)j_x+(s_zj_y-j_zs_y)j_y
+\]
+or
+\begin{equation}
+s_z = \frac{j_z}{j(j+\hbar)}\half[j(j+\hbar)-l(l+\hbar)+s(s+\hbar)]-[\gamma_yj_x-\gamma_xj_y]\frac{1}{j(j+\hbar)},
+\eqn{43}
+\end{equation}
+where
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+\gamma_x &= s_zj_y-j_zs_y = s_zl_y-l_zs_y = l_ys_z-l_zs_y,\\
+\gamma_y &= j_zs_x-s_zj_x = l_zs_x-s_zl_x = l_zs_x-l_xs_z.
+\end{aligned}
+\end{braced}
+\eqn{44}
+\end{equation}
+The first term in this expression for $s_z$ is a constant of the unperturbed motion and thus belongs entirely to the first part, while the second term, as we shall now see, belongs entirely to the second part.
+
+Corresponding to \er{44} we can introduce
+\[
+\gamma_z = l_xs_y-l_ys_x.
+\]
+It can now easily be verified that
+\[
+j_x\gamma_x+j_y\gamma_y+j_z\gamma_z = 0
+\]
+and from \er[VI]{30} of \sr{35}
+\[
+[j_z,\gamma_x] = \gamma_y, \qquad [j_z,\gamma_y] = -\gamma_x, \qquad [j_z,\gamma_z] = 0.
+\]
+% Source PDF 198
+\origpage{184}%
+These relations connecting $j_x$, $j_y$, $j_z$ and $\gamma_x$, $\gamma_y$, $\gamma_z$ are of the same form as the relations connecting $m_x$, $m_y$, $m_z$ and $x$, $y$, $z$ in the calculation in \sr{40} of the selection rule for the matrix elements of $z$ in a representation with $k$ diagonal. From the result there obtained that all matrix elements of $z$ vanish except those referring to two $k$ values differing by $\pm\hbar$, we can infer that all matrix elements of $\gamma_z$, and similarly of $\gamma_x$ and $\gamma_y$, in a representation with $j$ diagonal, vanish except those referring to two $j$ values differing by $\pm\hbar$. The coefficients of $\gamma_x$ and $\gamma_y$ in the second term on the right-hand side of \er{43} commute with $j$, so the representative of the whole of this term will contain only matrix elements referring to two $j$ values differing by $\pm\hbar$, and thus referring to two different energy-levels of the unperturbed system.
+
+Hence the perturbing energy $V$ becomes, when we neglect that part of it whose representative consists of matrix elements referring to two different unperturbed energy-levels,
+\begin{equation}
+\frac{e\mathcal{H}}{2mc}j_z\left\{1+\frac{j(j+\hbar)-l(l+\hbar)+s(s+\hbar)}{2j(j+\hbar)}\right\}.
+\eqn{45}
+\end{equation}
+The eigenvalues of this give the first-order changes in the energy-levels. We can make the representative of this expression diagonal by choosing our representation such that $j_z$ is diagonal, and it then gives us directly the first-order changes in the energy-levels caused by the magnetic field. This expression is known as Landé's formula.
+
+The result \er{45} holds only provided the perturbing energy $V$ is small compared with the energy differences within a multiplet. For larger values of $V$ a more complicated theory is required. For very strong fields, however, for which $V$ is large compared with the energy differences within a multiplet, the theory is again very simple. We may now neglect altogether the energy of the spin magnetic moments for the atom with no external field, so that for our unperturbed system the vectors $\vect{l}$ and $\vect{s}$ themselves are constants of the motion, and not merely their magnitudes $l$ and $s$. Our perturbing energy $V$, which is still $e\mathcal{H}/2mc\,.\,(j_z+s_z)$, is now a constant of the motion for the unperturbed system, so that its eigenvalues give directly the changes in the energy-levels. These eigenvalues are integral or half-odd integral multiples of $e\mathcal{H}\hbar/2mc$ according to whether the number of electrons in the atom is even or odd.

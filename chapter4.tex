@@ -1,0 +1,1318 @@
+% Source PDF 98
+\chapter{The Quantum Conditions}
+\origpage{84}%
+\sect{21}{Poisson brackets}
+\lead{Our} work so far has consisted in setting up a general mathematical
+scheme connecting states and observables in quantum mechanics.
+One of the dominant features of this scheme is that observables, and
+dynamical variables in general, appear in it as quantities which do
+not obey the commutative law of multiplication. It now becomes
+necessary for us to obtain equations to replace the commutative law
+of multiplication, equations that will tell us the value of $\xi\eta-\eta\xi$ when
+$\xi$ and $\eta$ are any two observables or dynamical variables. Only when
+such equations are known shall we have a complete scheme of
+mechanics with which to replace classical mechanics. These new
+equations are called \emph{quantum conditions} or \emph{commutation relations}.
+
+The problem of finding quantum conditions is not of such a general
+character as those we have been concerned with up to the present. It
+is instead a special problem which presents itself with each particular
+dynamical system one is called upon to study. There is, however,
+a fairly general method of obtaining quantum conditions, applicable
+to a very large class of dynamical systems. This is the method of
+\emph{classical analogy} and will form the main theme of the present chapter.
+Those dynamical systems to which this method is not applicable
+must be treated individually and special considerations used in each
+case.
+
+The value of classical analogy in the development of quantum
+mechanics depends on the fact that classical mechanics provides a
+valid description of dynamical systems under certain conditions,
+when the particles and bodies composing the systems are sufficiently
+massive for the disturbance accompanying an observation to be
+negligible. Classical mechanics must therefore be a limiting case of
+quantum mechanics. We should thus expect to find that important
+concepts in classical mechanics correspond to important concepts in
+quantum mechanics, and, from an understanding of the general
+nature of the analogy between classical and quantum mechanics, we
+may hope to get laws and theorems in quantum mechanics appearing
+as simple generalizations of well-known results in classical mechanics;
+in particular we may hope to get the quantum conditions appearing
+% Source PDF 99
+\origpage{85}%
+as a simple generalization of the classical law that all dynamical
+variables commute.
+
+Let us take a dynamical system composed of a number of particles
+in interaction. As independent dynamical variables for dealing with
+the system we may use the Cartesian coordinates of all the particles
+and the corresponding Cartesian components of velocity of the particles.
+It is, however, more convenient to work with the momentum
+components instead of the velocity components. Let us call the
+coordinates $q_r$, $r$ going from $1$ to three times the number of particles,
+and the corresponding momentum components $p_r$. The $q$'s and $p$'s
+are called \emph{canonical coordinates and momenta}.
+
+The method of Lagrange's equations of motion involves introducing
+coordinates $q_r$ and momenta $p_r$ in a more general way, applicable
+also for a system not composed of particles (e.g.\ a system containing
+rigid bodies). These more general $q$'s and $p$'s are also called canonical
+coordinates and momenta. Any dynamical variable is expressible in
+terms of a set of canonical coordinates and momenta.
+
+An important concept in general dynamical theory is the \emph{Poisson
+Bracket}. Any two dynamical variables $u$ and $v$ have a P.B.\ (Poisson
+Bracket) which we shall denote by $[u,v]$, defined by
+\begin{equation}
+[u,v]=\sum_r\left\{\pd{u}{q_r}\pd{v}{p_r}-\pd{u}{p_r}\pd{v}{q_r}\right\},
+\eqn{1}
+\end{equation}
+$u$ and $v$ being regarded as functions of a set of canonical coordinates
+and momenta $q_r$ and $p_r$ for the purpose of the differentiations. The
+right-hand side of \er{1} is independent of which set of canonical
+coordinates and momenta are used, this being a consequence of the
+general definition of canonical coordinates and momenta, so the
+P.B.\ $[u,v]$ is well defined.
+
+The main properties of P.B.s, which follow at once from their
+definition \er{1}, are
+\begin{gather}
+[u,v]=-[v,u],\eqn{2}\\
+[u,c]=0,\eqn{3}
+\end{gather}
+where $c$ is a number (which may be considered as a special case of a
+dynamical variable),
+\begin{equation}
+\begin{braced}
+[u_1+u_2,v]=[u_1,v]+[u_2,v],\\
+[u,v_1+v_2]=[u,v_1]+[u,v_2],
+\end{braced}
+\eqn{4}
+\end{equation}
+% Source PDF 100
+\origpage{86}%
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+[u_1u_2,v]&=\sum_r\left\{\left(\pd{u_1}{q_r}u_2+u_1\pd{u_2}{q_r}\right)\pd{v}{p_r}
+  -\left(\pd{u_1}{p_r}u_2+u_1\pd{u_2}{p_r}\right)\pd{v}{q_r}\right\}\\
+&=[u_1,v]u_2+u_1[u_2,v],\\
+[u,v_1v_2]&=[u,v_1]v_2+v_1[u,v_2].
+\end{aligned}
+\end{braced}
+\eqn{5}
+\end{equation}
+Also the identity
+\begin{equation}
+[u,[v,w]]+[v,[w,u]]+[w,[u,v]]=0
+\eqn{6}
+\end{equation}
+is easily verified. Equations \er{4} express that the P.B.\ $[u,v]$ involves
+$u$ and $v$ linearly, while equations \er{5} correspond to the ordinary rules
+for differentiating a product.
+
+Let us try to introduce a quantum P.B.\ which shall be the analogue
+of the classical one. We assume the quantum P.B.\ to satisfy all the
+conditions \er{2} to \er{6}, it being now necessary that the order of the
+factors $u_1$ and $u_2$ in the first of equations \er{5} should be preserved
+throughout the equation, as in the way we have here written it, and
+similarly for the $v_1$ and $v_2$ in the second of equations \er{5}. These conditions
+are already sufficient to determine the form of the quantum
+P.B.\ uniquely, as may be seen from the following argument. We can
+evaluate the P.B.\ $[u_1u_2,v_1v_2]$ in two different ways, since we can use
+either of the two formulas \er{5} first, thus,
+\begin{align*}
+[u_1u_2,v_1v_2]&=[u_1,v_1v_2]u_2+u_1[u_2,v_1v_2]\\
+&=\{[u_1,v_1]v_2+v_1[u_1,v_2]\}u_2+u_1\{[u_2,v_1]v_2+v_1[u_2,v_2]\}\\
+&=[u_1,v_1]v_2u_2+v_1[u_1,v_2]u_2+u_1[u_2,v_1]v_2+u_1v_1[u_2,v_2]
+\end{align*}
+and
+\begin{align*}
+[u_1u_2,v_1v_2]&=[u_1u_2,v_1]v_2+v_1[u_1u_2,v_2]\\
+&=[u_1,v_1]u_2v_2+u_1[u_2,v_1]v_2+v_1[u_1,v_2]u_2+v_1u_1[u_2,v_2].
+\end{align*}
+Equating these two results, we obtain
+\[
+[u_1,v_1](u_2v_2-v_2u_2)=(u_1v_1-v_1u_1)[u_2,v_2].
+\]
+Since this condition holds with $u_1$ and $v_1$ quite independent of $u_2$ and
+$v_2$, we must have
+\begin{align*}
+u_1v_1-v_1u_1&=i\hbar[u_1,v_1],\\
+u_2v_2-v_2u_2&=i\hbar[u_2,v_2],
+\end{align*}
+where $\hbar$ must not depend on $u_1$ and $v_1$, nor on $u_2$ and $v_2$, and also
+must commute with $(u_1v_1-v_1u_1)$. It follows that $\hbar$ must be simply
+a number. We want the P.B.\ of two real variables to be real, as in
+the classical theory, which requires from the work at the top of p.~\pr{28},
+that $\hbar$ shall be a real number when introduced, as here, with the
+% Source PDF 101
+\origpage{87}%
+coefficient $i$. We are thus led to the following \emph{definition for the
+quantum P.B.\ $[u,v]$ of any two variables $u$ and $v$},
+\begin{equation}
+uv-vu=i\hbar[u,v],
+\eqn{7}
+\end{equation}
+in which $\hbar$ is a new universal constant. It has the dimensions of
+action. In order that the theory may agree with experiment, we
+must take $\hbar$ equal to $h/2\pi$, where $h$ is the universal constant that
+was introduced by Planck, known as Planck's constant. It is easily
+verified that the quantum P.B.\ satisfies all the conditions \er{2}, \er{3}, \er{4},
+\er{5}, and \er{6}.
+
+The problem of finding quantum conditions now reduces to the
+problem of determining P.B.s in quantum mechanics. The strong
+analogy between the quantum P.B.\ defined by \er{7} and the classical
+P.B.\ defined by \er{1} leads us to make the assumption that the quantum
+P.B.s, or at any rate the simpler ones of them, have the same values
+as the corresponding classical P.B.s. The simplest P.B.s are those
+involving the canonical coordinates and momenta themselves and
+have the following values in the classical theory:
+\begin{equation}
+\begin{braced}
+[q_r,q_s]=0,\qquad [p_r,p_s]=0,\\
+[q_r,p_s]=\delta_{rs}.
+\end{braced}
+\eqn{8}
+\end{equation}
+We therefore assume that the corresponding quantum P.B.s also
+have the values given by \er{8}. By eliminating the quantum P.B.s
+with the help of \er{7}, we obtain the equations
+\begin{equation}
+\begin{braced}
+q_rq_s-q_sq_r=0,\qquad p_rp_s-p_sp_r=0,\\
+q_rp_s-p_sq_r=i\hbar\delta_{rs},
+\end{braced}
+\eqn{9}
+\end{equation}
+which are the \emph{fundamental quantum conditions}. They show us where
+the lack of commutability among the canonical coordinates and
+momenta lies. They also provide us with a basis for calculating commutation
+relations between other dynamical variables. For instance,
+if $\xi$ and $\eta$ are any two functions of the $q$'s and $p$'s expressible as
+power series, we may express $\xi\eta-\eta\xi$ or $[\xi,\eta]$, by repeated applications
+of the laws \er{2}, \er{3}, \er{4}, and \er{5}, in terms of the elementary
+P.B.s given in \er{8} and so evaluate it. The result is often, in simple
+cases, the same as the classical result, or departs from the classical
+result only through requiring a special order for factors in a product,
+this order being, of course, unimportant in the classical theory. Even
+when $\xi$ and $\eta$ are more general functions of the $q$'s and $p$'s not expressible
+as power series, equations \er{9} are still sufficient to fix the
+% Source PDF 102
+\origpage{88}%
+value of $\xi\eta-\eta\xi$, as will become clear from the following work.
+Equations \er{9} thus give the solution of the problem of finding the
+quantum conditions, for all those dynamical systems which have a
+classical analogue and which are describable in terms of canonical
+coordinates and momenta. This does not include all possible systems
+in quantum mechanics.
+
+Equations \er{7} and \er{9} provide the foundation for the analogy
+between quantum mechanics and classical mechanics. They show
+that \emph{classical mechanics may be regarded as the limiting case of quantum
+mechanics when $\hbar$ tends to zero}. A P.B.\ in quantum mechanics is a
+purely algebraic notion and is thus a rather more fundamental concept
+than a classical P.B., which can be defined only with reference to
+a set of canonical coordinates and momenta. For this reason canonical
+coordinates and momenta are of less importance in quantum mechanics
+than in classical mechanics; in fact, we may have a system in quantum
+mechanics for which canonical coordinates and momenta do
+not exist and we can still give a meaning to P.B.s. Such a system
+would be one without a classical analogue and we should not be able
+to obtain its quantum conditions by the method here described.
+
+From equations \er{9} we see that two variables with different suffixes
+$r$ and $s$ always commute. It follows that any function of $q_r$ and $p_r$
+will commute with any function of $q_s$ and $p_s$ when $s$ differs from $r$.
+Different values of $r$ correspond to different degrees of freedom of the
+dynamical system, so we get the result that \emph{dynamical variables
+referring to different degrees of freedom commute}. This law, as we have
+derived it from \er{9}, is proved only for dynamical systems with
+classical analogues, but we assume it to hold generally. In this way
+we can make a start on the problem of finding quantum conditions
+for dynamical systems for which canonical coordinates and momenta
+do not exist, provided we can give a meaning to different degrees of
+freedom, as we may be able to do with the help of physical insight.
+
+We can now see the physical meaning of the division, which was
+discussed in the preceding section, of the dynamical variables into
+sets, any member of one set commuting with any member of another.
+Each set corresponds to certain degrees of freedom, or possibly just
+one degree of freedom. The division may correspond to the physical
+process of resolving the dynamical system into its constituent parts,
+each constituent being capable of existing by itself as a physical
+system, and the various constituents having to be brought into
+% Source PDF 103
+\origpage{89}%
+interaction with one another to produce the original system. Alternatively
+the division may be merely a mathematical procedure of
+resolving the dynamical system into degrees of freedom which cannot
+be separated physically, e.g.\ the system consisting of a particle with
+internal structure may be divided into the degrees of freedom describing
+the motion of the centre of the particle and those describing the
+internal structure.
+
+\sect{22}{Schr\"odinger's representation}
+Let us consider a dynamical system with $n$ degrees of freedom
+having a classical analogue, and thus describable in terms of canonical
+coordinates and momenta $q_r,p_r$ ${(r=1,2,\dots,n)}$. We assume that \emph{the
+coordinates $q_r$ are all observables and have continuous ranges of eigenvalues},
+these assumptions being reasonable from the physical significance
+of the $q$'s. Let us set up a representation with the $q$'s diagonal.
+The question arises whether the $q$'s form a complete commuting set
+for this dynamical system. It seems pretty obvious from inspection
+that they do. We shall here assume that they do, and the assumption
+will be justified later (see top of p.~\pr{92}). With the $q$'s forming a
+complete commuting set, the representation is fixed except for the
+arbitrary phase factors in it.
+
+Let us consider first the case of $n=1$, so that there is only one $q$
+and $p$, satisfying
+\begin{equation}
+qp-pq=i\hbar.
+\eqn{10}
+\end{equation}
+Any ket may be written in the standard ket notation $\psi(q)\stket$. From it
+we can form another ket $d\psi/dq\stket$, whose representative is the derivative
+of the original one. This new ket is a linear function of the
+original one and is thus the result of some linear operator applied to
+the original one. Calling this linear operator $d/dq$, we have
+\begin{equation}
+\od{}{q}\psi\stket=\od{\psi}{q}\stket.
+\eqn{11}
+\end{equation}
+Equation \er{11} holding for all functions $\psi$ defines the linear operator
+$d/dq$. We have
+\begin{equation}
+\od{}{q}\stket=0.
+\eqn{12}
+\end{equation}
+
+Let us treat the linear operator $d/dq$ according to the general theory
+of linear operators of \sr{7}. We should then be able to apply it to a bra
+$\stbra\phi(q)$, the product $\stbra\phi\,d/dq$ being defined, according to \er[II]{3} of \sr{7}, by
+\begin{equation}
+\left\{\stbra\phi\od{}{q}\right\}\psi\stket=\stbra\phi\left\{\od{}{q}\psi\stket\right\}
+\eqn{13}
+\end{equation}
+% Source PDF 104
+\origpage{90}%
+for all functions $\psi(q)$. Taking representatives, we get
+\begin{equation}
+\int\left\langle\phi\od{}{q}\middle|q'\right\rangle dq'\,\psi(q')=\int\phi(q')\,dq'\,\od{\psi(q')}{q'}.
+\eqn{14}
+\end{equation}
+We can transform the right-hand side by partial integration and get
+\begin{equation}
+\int\left\langle\phi\od{}{q}\middle|q'\right\rangle dq'\,\psi(q')=-\int\od{\phi(q')}{q'}\,dq'\,\psi(q'),
+\eqn{15}
+\end{equation}
+provided the contributions from the limits of integration vanish.
+This gives
+\[
+\left\langle\phi\od{}{q}\middle|q'\right\rangle=-\od{\phi(q')}{q'},
+\]
+showing that
+\begin{equation}
+\stbra\phi\od{}{q}=-\stbra\od{\phi}{q}.
+\eqn{16}
+\end{equation}
+\emph{Thus $d/dq$ operating to the left on the conjugate complex of a wave
+function has the meaning of minus differentiation with respect to $q$.}
+
+The validity of this result depends on our being able to make the
+passage from \er{14} to \er{15}, which requires that we must restrict ourselves
+to bras and kets corresponding to wave functions that satisfy
+suitable boundary conditions. The conditions usually holding in
+practice are that they vanish at the boundaries. (Somewhat more
+general conditions will be given in the next section.) These conditions
+do not limit the physical applicability of the theory, but, on the contrary,
+are usually required also on physical grounds. For example,
+if $q$ is a Cartesian coordinate of a particle, its eigenvalues run from
+$-\infty$ to $\infty$, and the physical requirement that the particle has zero
+probability of being at infinity leads to the condition that the wave
+function vanishes for $q=\pm\infty$.
+
+The conjugate complex of the linear operator $d/dq$ can be evaluated
+by noting that the conjugate imaginary of $d/dq\,.\,\psi\stket$ or $d\psi/dq\stket$ is
+$\stbra d\cc{\psi}/dq$, or $-\stbra\cc{\psi}\,d/dq$ from \er{16}. Thus the conjugate complex of $d/dq$
+is $-d/dq$, so \emph{$d/dq$ is a pure imaginary linear operator}.
+
+To get the representative of $d/dq$ we note that, from an application
+of formula \er[III]{63} of \sr{20},
+\begin{equation}
+\ket{q''}=\delta(q-q'')\stket,
+\eqn{17}
+\end{equation}
+so that
+\begin{equation}
+\od{}{q}\ket{q''}=\od{}{q}\delta(q-q'')\stket,
+\eqn{18}
+\end{equation}
+and hence
+\begin{equation}
+\left\langle q'\middle|\od{}{q}\middle|q''\right\rangle=\od{}{q'}\delta(q'-q'').
+\eqn{19}
+\end{equation}
+The representative of $d/dq$ involves the derivative of the $\delta$ function.
+
+% Source PDF 105
+\origpage{91}%
+Let us work out the commutation relation connecting $d/dq$ with $q$.
+We have
+\begin{equation}
+\od{}{q}q\psi\stket=\od{q\psi}{q}\stket=q\od{}{q}\psi\stket+\psi\stket.
+\eqn{20}
+\end{equation}
+Since this holds for any ket $\psi\stket$, we have
+\begin{equation}
+\od{}{q}q-q\od{}{q}=1.
+\eqn{21}
+\end{equation}
+Comparing this result with \er{10}, we see that \emph{$-i\hbar\,d/dq$ satisfies the
+same commutation relation with $q$ that $p$ does}.
+
+To extend the foregoing work to the case of arbitrary $n$, we write
+the general ket as $\psi(q_1\dots q_n)\stket=\psi\stket$ and introduce the $n$ linear operators
+$\partial/\partial q_r$ $(r=1,\dots,n)$, which can operate on it in accordance with
+the formula
+\begin{equation}
+\pd{}{q_r}\psi\stket=\pd{\psi}{q_r}\stket,
+\eqn{22}
+\end{equation}
+corresponding to \er{11}. We have
+\begin{equation}
+\pd{}{q_r}\stket=0
+\eqn{23}
+\end{equation}
+corresponding to \er{12}. Provided we restrict ourselves to bras and
+kets corresponding to wave functions satisfying suitable boundary
+conditions, these linear operators can operate also on bras, in accordance
+with the formula
+\begin{equation}
+\stbra\phi\pd{}{q_r}=-\stbra\pd{\phi}{q_r},
+\eqn{24}
+\end{equation}
+corresponding to \er{16}. Thus $\partial/\partial q_r$ can operate to the left on the
+conjugate complex of a wave function, when it has the meaning of
+minus partial differentiation with respect to $q_r$. We find as before
+that each $\partial/\partial q_r$ is a pure imaginary linear operator. Corresponding
+to \er{21} we have the commutation relations
+\begin{equation}
+\pd{}{q_r}q_s-q_s\pd{}{q_r}=\delta_{rs}.
+\eqn{25}
+\end{equation}
+We have further
+\begin{equation}
+\pd{}{q_r}\pd{}{q_s}\psi\stket=\frac{\partial^2\psi}{\partial q_r\,\partial q_s}\stket=\pd{}{q_s}\pd{}{q_r}\psi\stket,
+\eqn{26}
+\end{equation}
+showing that
+\begin{equation}
+\pd{}{q_r}\pd{}{q_s}=\pd{}{q_s}\pd{}{q_r}.
+\eqn{27}
+\end{equation}
+Comparing \er{25} and \er{27} with \er{9}, we see that \emph{the linear operators
+$-i\hbar\,\partial/\partial q_r$ satisfy the same commutation relations with the $q$'s and with
+each other that the $p$'s do}.
+
+% Source PDF 106
+\origpage{92}%
+It would be possible to take
+\begin{equation}
+p_r=-i\hbar\,\partial/\partial q_r
+\eqn{28}
+\end{equation}
+without getting any inconsistency. This possibility enables us to see
+that the $q$'s must form a complete commuting set of observables,
+since it means that any function of the $q$'s and $p$'s could be taken
+to be a function of the $q$'s and $-i\hbar\,\partial/\partial q$'s and then could not commute
+with all the $q$'s unless it is a function of the $q$'s only.
+
+The equations \er{28} do not necessarily hold. But in any case the
+quantities $p_r+i\hbar\,\partial/\partial q_r$ each commute with all the $q$'s, so each of them
+is a function of the $q$'s, from Theorem 2 of \sr{19}. Thus
+\begin{equation}
+p_r=-i\hbar\,\partial/\partial q_r+f_r(q).
+\eqn{29}
+\end{equation}
+Since $p_r$ and $-i\hbar\,\partial/\partial q_r$ are both real, $f_r(q)$ must be real. For any
+function $f$ of the $q$'s we have
+\[
+\pd{}{q_r}f\psi\stket=f\pd{}{q_r}\psi\stket+\pd{f}{q_r}\psi\stket,
+\]
+showing that
+\begin{equation}
+\pd{}{q_r}f-f\pd{}{q_r}=\pd{f}{q_r}.
+\eqn{30}
+\end{equation}
+With the help of \er{29} we can now deduce the general formula
+\begin{equation}
+p_rf-fp_r=-i\hbar\,\partial f/\partial q_r.
+\eqn{31}
+\end{equation}
+This formula may be written in P.B.\ notation
+\begin{equation}
+[f,p_r]=\partial f/\partial q_r,
+\eqn{32}
+\end{equation}
+when it is the same as in the classical theory, as follows from \er{1}.
+Multiplying \er{27} by $(-i\hbar)^2$ and substituting for $-i\hbar\,\partial/\partial q_r$ and $-i\hbar\,\partial/\partial q_s$
+their values given by \er{29}, we get
+\[
+(p_r-f_r)(p_s-f_s)=(p_s-f_s)(p_r-f_r),
+\]
+which reduces, with the help of the quantum condition $p_rp_s=p_sp_r$, to
+\[
+p_rf_s+f_rp_s=p_sf_r+f_sp_r.
+\]
+This reduces further, with the help of \er{31}, to
+\begin{equation}
+\partial f_s/\partial q_r=\partial f_r/\partial q_s,
+\eqn{33}
+\end{equation}
+showing that the functions $f_r$ are all of the form
+\begin{equation}
+f_r=\partial F/\partial q_r
+\eqn{34}
+\end{equation}
+with $F$ independent of $r$. Equation \er{29} now becomes
+\begin{equation}
+p_r=-i\hbar\,\partial/\partial q_r+\partial F/\partial q_r.
+\eqn{35}
+\end{equation}
+
+We have been working with a representation which is fixed to the
+extent that the $q$'s must be diagonal in it, but which contains arbitrary
+% Source PDF 107
+\origpage{93}%
+phase factors. If the phase factors are changed, the operators $\partial/\partial q_r$
+get changed. It will now be shown that, by a suitable change in the
+phase factors, the function $F$ in \er{35} can be made to vanish, so that
+equations \er{28} are made to hold.
+
+Using stars to distinguish quantities referring to the new representation
+with the new phase factors, we shall have the new basic
+bras connected with the previous ones by
+\begin{equation}
+\bra{q_1'\dots q_n'{}^{*}}=e^{i\gamma'}\bra{q'\dots q_n'}
+\eqn{36}
+\end{equation}
+where\ednote{In equation \er{36} the book prints $q'$, without the suffix $1$, in the bra on the right-hand side; $q_1'$ is evidently meant.}
+$\gamma'=\gamma(q')$ is a real function of the $q'$'s. The new representative
+of a ket is $e^{i\gamma'}$ times the old one, showing that $e^{i\gamma}\psi\stket^{*}=\psi\stket$, so
+we get
+\begin{equation}
+\stket^{*}=e^{-i\gamma}\stket
+\eqn{37}
+\end{equation}
+as the connexion between the new standard ket and the original one.
+The new linear operator $(\partial/\partial q_r)^{*}$ satisfies, corresponding to \er{22},
+\[
+\left(\pd{}{q_r}\right)^{\!*}\psi\stket^{*}=\pd{\psi}{q_r}\stket^{*}=e^{-i\gamma}\pd{\psi}{q_r}\stket
+\]
+with the help of \er{37}. Using \er{22}, this gives
+\[
+\left(\pd{}{q_r}\right)^{\!*}\psi\stket^{*}=e^{-i\gamma}\pd{}{q_r}\psi\stket=e^{-i\gamma}\pd{}{q_r}e^{i\gamma}\psi\stket^{*},
+\]
+showing that
+\begin{equation}
+\left(\pd{}{q_r}\right)^{\!*}=e^{-i\gamma}\pd{}{q_r}e^{i\gamma},
+\eqn{38}
+\end{equation}
+or, with the help of \er{30},
+\begin{equation}
+\left(\pd{}{q_r}\right)^{\!*}=\pd{}{q_r}+i\pd{\gamma}{q_r}.
+\eqn{39}
+\end{equation}
+By choosing $\gamma$ so that
+\begin{equation}
+F=\hbar\gamma+\text{a constant},
+\eqn{40}
+\end{equation}
+\er{35} becomes
+\begin{equation}
+p_r=-i\hbar(\partial/\partial q_r)^{*}.
+\eqn{41}
+\end{equation}
+Equation \er{40} fixes $\gamma$ except for an arbitrary constant, so the representation
+is fixed except for an arbitrary constant phase factor.
+
+In this way we see that a representation can be set up in which
+the $q$'s are diagonal and equations \er{28} hold. This representation is
+a very useful one for many problems. It will be called \emph{Schr\"odinger's
+representation}, as it was the representation in terms of which Schr\"odinger
+gave his original formulation of quantum mechanics in 1926.
+Schr\"odinger's representation exists whenever one has canonical $q$'s
+and $p$'s, and is completely determined by these $q$'s and $p$'s except for
+an arbitrary constant phase factor. It owes its great convenience to
+its allowing one to express immediately any algebraic function of the
+% Source PDF 108
+\origpage{94}%
+$q$'s and $p$'s of the form of a power series in the $p$'s as an operator of
+differentiation, e.g.\ if $f(q_1,\dots,q_n,p_1,\dots,p_n)$ is such a function, we have
+\begin{equation}
+f(q_1,\dots,q_n,p_1,\dots,p_n)=f(q_1,\dots,q_n,-i\hbar\,\partial/\partial q_1,\dots,-i\hbar\,\partial/\partial q_n),
+\eqn{42}
+\end{equation}
+provided we preserve the order of the factors in a product on substituting
+the $-i\hbar\,\partial/\partial q$'s for the $p$'s.
+
+From \er{23} and \er{28}, we have
+\begin{equation}
+p_r\stket=0.
+\eqn{43}
+\end{equation}
+Thus the standard ket in Schr\"odinger's representation is characterized
+by the condition that it is a simultaneous eigenket of all the momenta
+belonging to the eigenvalues zero. Some properties of the basic
+vectors of Schr\"odinger's representation may also be noted. Equation
+\er{22} gives
+\[
+\left\langle q_1'\dots q_n'\middle|\pd{}{q_r}\psi\right\rangle
+=\left\langle q_1'\dots q_n'\middle|\pd{\psi}{q_r}\right\rangle
+=\pd{\psi(q_1'\dots q_n')}{q_r'}
+=\pd{}{q_r'}\braket{q_1'\dots q_n'}{\psi}.
+\]
+Hence
+\begin{equation}
+\bra{q_1'\dots q_n'}\pd{}{q_r}=\pd{}{q_r'}\bra{q_1'\dots q_n'},
+\eqn{44}
+\end{equation}
+so that
+\begin{equation}
+\bra{q_1'\dots q_n'}p_r=-i\hbar\pd{}{q_r'}\bra{q_1'\dots q_n'}.
+\eqn{45}
+\end{equation}
+Similarly, equation \er{24} leads to
+\begin{equation}
+p_r\ket{q_1'\dots q_n'}=i\hbar\pd{}{q_r'}\ket{q_1'\dots q_n'}.
+\eqn{46}
+\end{equation}
+
+\sect{23}{The momentum representation}
+Let us take a system with one degree of freedom, describable in
+terms of a $q$ and $p$ with the eigenvalues of $q$ running from $-\infty$ to $\infty$,
+and let us take an eigenket $\ket{p'}$ of $p$. Its representative in the Schr\"odinger
+representation, $\braket{q'}{p'}$, satisfies
+\[
+p'\braket{q'}{p'}=\me{q'}{p}{p'}=-i\hbar\od{}{q'}\braket{q'}{p'},
+\]
+with the help of \er{45} applied to the case of one degree of freedom.
+The solution of this differential equation for $\braket{q'}{p'}$ is
+\begin{equation}
+\braket{q'}{p'}=c'e^{ip'q'/\hbar},
+\eqn{47}
+\end{equation}
+where $c'=c(p')$ is independent of $q'$, but may involve $p'$.
+
+The representative $\braket{q'}{p'}$ does not satisfy the boundary conditions
+of vanishing at $q'=\pm\infty$. This gives rise to some difficulty, which
+% Source PDF 109
+\origpage{95}%
+shows itself up most directly in the failure of the orthogonality
+theorem. If we take a second eigenket $\ket{p''}$ of $p$ with representative
+\[
+\braket{q'}{p''}=c''e^{ip''q'/\hbar},
+\]
+belonging to a different eigenvalue $p''$, we shall have
+\begin{equation}
+\braket{p'}{p''}=\int_{-\infty}^{\infty}\braket{p'}{q'}\,dq'\,\braket{q'}{p''}
+=\cc{c'}c''\int_{-\infty}^{\infty}e^{-i(p'-p'')q'/\hbar}\,dq'.
+\eqn{48}
+\end{equation}
+This integral does not converge according to the usual definition of
+convergence. To bring the theory into order, we adopt a new definition
+of convergence of an integral whose domain extends to infinity,
+analogous to the Ces\`aro definition of the sum of an infinite series.
+With this new definition, an integral whose value to the upper limit
+$q'$ is of the form $\cos aq'$ or $\sin aq'$, with $a$ a real number not zero, is
+counted as zero when $q'$ tends to infinity, i.e.\ we take the mean value
+of the oscillations, and similarly for the lower limit of $q'$ tending to
+minus infinity. This makes the right-hand side of \er{48} vanish for
+$p''\neq p'$, so that the orthogonality theorem is restored. Also it makes
+the right-hand sides of \er{13} and \er{14}\ednote{So printed; the right-hand sides of \er{14} and \er{15} are evidently meant.}
+equal when $\stbra\phi$ and $\psi\stket$ are eigenvectors
+of $p$, so that eigenvectors of $p$ become permissible vectors to
+use with the operator $d/dq$. Thus the boundary conditions that the
+representative of a permissible bra or ket has to satisfy become
+extended to allow the representative to oscillate like $\cos aq'$ or $\sin aq'$
+as $q'$ goes to infinity or minus infinity.
+
+For $p''$ very close to $p'$, the right-hand side of \er{48} involves a $\delta$
+function. To evaluate it, we need the formula
+\begin{equation}
+\int_{-\infty}^{\infty}e^{iax}\,dx=2\pi\,\delta(a)
+\eqn{49}
+\end{equation}
+for real $a$, which may be proved as follows. The formula evidently
+holds for $a$ different from zero, as both sides are then zero. Further
+we have, for any continuous function $f(a)$,
+\[
+\int_{-\infty}^{\infty}f(a)\,da\int_{-g}^{g}e^{iax}\,dx
+=\int_{-\infty}^{\infty}f(a)\,da\;2a^{-1}\sin ag=2\pi f(0)
+\]
+in the limit when $g$ tends to infinity. A more complicated argument
+shows that we get the same result if instead of the limits $g$ and $-g$
+we put $g_1$ and $-g_2$, and then let $g_1$ and $g_2$ tend to infinity in different
+ways (not too widely different). This shows the equivalence of both
+sides of \er{49} as factors in an integrand, which proves the formula.
+
+% Source PDF 110
+\origpage{96}%
+With the help of \er{49}, \er{48} becomes
+\begin{equation}
+\braket{p'}{p''}=\cc{c'}c''\,2\pi\,\delta[(p'-p'')/\hbar]
+=\cc{c'}c''h\,\delta(p'-p'')=|c'|^2h\,\delta(p'-p'').
+\eqn{50}
+\end{equation}
+
+We have obtained an eigenket of $p$ belonging to any real eigenvalue
+$p'$, its representative being given by \er{47}. Any ket $\ket{X}$ can be expanded
+in terms of these eigenkets of $p$, since its representative
+$\braket{q'}{X}$ can be expanded in terms of the representatives \er{47} by
+Fourier analysis. It follows that \emph{the momentum $p$ is an observable},
+in agreement with the experimental result that momenta can be
+observed.
+
+A symmetry now appears between $q$ and $p$. Each of them is an
+observable with eigenvalues extending from $-\infty$ to $\infty$, and the
+commutation relation connecting $q$ and $p$, equation \er{10}, remains
+invariant if we interchange $q$ and $p$ and write $-i$ for $i$. We have set
+up a representation in which $q$ is diagonal and $p=-i\hbar\,d/dq$. It
+follows from the symmetry that we can also set up a representation
+in which $p$ is diagonal and
+\begin{equation}
+q=i\hbar\,d/dp,
+\eqn{51}
+\end{equation}
+the operator $d/dp$ being defined by a procedure similar to that used
+for $d/dq$. This representation will be called the \emph{momentum representation}.
+It is less useful than the previous Schr\"odinger representation
+because, while the Schr\"odinger representation enables one to express
+as an operator of differentiation any function of $q$ and $p$ that is a
+power series in $p$, the momentum representation enables one so to
+express any function of $q$ and $p$ that is a power series in $q$, and the
+important quantities in dynamics are almost always power series in
+$p$ but are often not power series in $q$. All the same the momentum
+representation is of value for certain problems (see \sr{50}).
+
+Let us calculate the transformation function $\braket{q'}{p'}$ connecting the
+two representations. The basic kets $\ket{p'}$ of the momentum representation
+are eigenkets of $p$ and their Schr\"odinger representatives $\braket{q'}{p'}$
+are given by \er{47} with the coefficients $c'$ suitably chosen. The phase
+factors of these basic kets must be chosen so as to make \er{51} hold.
+The easiest way to bring in this condition is to use the symmetry
+between $q$ and $p$ referred to above, according to which $\braket{q'}{p'}$ must
+go over into $\braket{p'}{q'}$ if we interchange $q'$ and $p'$ and write $-i$ for $i$.
+Now $\braket{q'}{p'}$ is equal to the right-hand side of \er{47} and $\braket{p'}{q'}$ to the
+% Source PDF 111
+\origpage{97}%
+conjugate complex expression, and hence $c'$ must be independent of
+$p'$. Thus $c'$ is just a number $c$. Further, we must have
+\[
+\braket{p'}{p''}=\delta(p'-p''),
+\]
+which shows, on comparison with \er{50}, that $|c|=h^{-\half}$. We can choose
+the arbitrary constant phase factor in either representation so as to
+make $c=h^{-\half}$, and we then get
+\begin{equation}
+\braket{q'}{p'}=h^{-\half}e^{ip'q'/\hbar}
+\eqn{52}
+\end{equation}
+for the transformation function.
+
+The foregoing work may easily be generalized to a system with
+$n$ degrees of freedom, describable in terms of $n$ $q$'s and $p$'s, with the
+eigenvalues of each $q$ running from $-\infty$ to $\infty$. Each $p$ will then be
+an observable with eigenvalues running from $-\infty$ to $\infty$, and there
+will be symmetry between the set of $q$'s and the set of $p$'s, the
+commutation relations remaining invariant if we interchange each $q_r$
+with the corresponding $p_r$ and write $-i$ for $i$. A momentum representation
+can be set up in which the $p$'s are diagonal and each
+\begin{equation}
+q_r=i\hbar\,\partial/\partial p_r.
+\eqn{53}
+\end{equation}
+The transformation function connecting it with the Schr\"odinger
+representation will be given by the product of the transformation
+functions for each degree of freedom separately, as is shown by
+formula \er[III]{67} of \sr{20}, and will thus be
+\begin{equation}
+\begin{split}
+\braket{q_1'q_2'\dots q_n'}{p_1'p_2'\dots p_n'}
+&=\braket{q_1'}{p_1'}\braket{q_2'}{p_2'}\dots\braket{q_n'}{p_n'}\\
+&=h^{-n/2}e^{i(p_1'q_1'+p_2'q_2'+\ldots+p_n'q_n')/\hbar}.
+\end{split}
+\eqn{54}
+\end{equation}
+
+\sect{24}{Heisenberg's principle of uncertainty}
+For a system with one degree of freedom, the Schr\"odinger and the
+momentum representatives of a ket $\ket{X}$ are connected by
+\begin{equation}
+\begin{braced}
+\begin{aligned}
+\braket{p'}{X}&=h^{-\half}\int_{-\infty}^{\infty}e^{-iq'p'/\hbar}\,dq'\,\braket{q'}{X},\\
+\braket{q'}{X}&=h^{-\half}\int_{-\infty}^{\infty}e^{iq'p'/\hbar}\,dp'\,\braket{p'}{X}.
+\end{aligned}
+\end{braced}
+\eqn{55}
+\end{equation}
+These formulas have an elementary significance. They show that
+\emph{either of the representatives is given, apart from numerical coefficients,
+by the amplitudes of the Fourier components of the other}.
+
+It is interesting to apply \er{55} to a ket whose Schr\"odinger representative
+consists of what is called a \emph{wave packet}. This is a function
+% Source PDF 112
+\origpage{98}%
+whose value is very small everywhere outside a certain domain, of
+width $\Delta q'$ say, and inside this domain is approximately periodic with
+a definite frequency.\fn{Frequency here means reciprocal of wave-length.} If a Fourier analysis is made of such a wave
+packet, the amplitude of all the Fourier components will be small,
+except those in the neighbourhood of the definite frequency. The
+components whose amplitudes are not small will fill up a frequency\footnotemark[1]
+band whose width is of the order $1/\Delta q'$, since two components whose
+frequencies differ by this amount, if in phase in the middle of the
+domain $\Delta q'$, will be just out of phase and interfering at the ends of
+this domain. Now in the first of equations \er{55} the variable
+$(2\pi)^{-1}p'/\hbar=p'/h$ plays the part of frequency. Thus with $\braket{q'}{X}$ of the
+form of a wave packet, the function $\braket{p'}{X}$, being composed of the
+amplitudes of the Fourier components of the wave packet, will be
+small everywhere in the $p'$-space outside a certain domain of width
+$\Delta p'=h/\Delta q'$.
+
+Let us now apply the physical interpretation of the square of the
+modulus of the representative of a ket as a probability. We find that
+our wave packet represents a state for which a measurement of $q$ is
+almost certain to lead to a result lying in a domain of width $\Delta q'$ and
+a measurement of $p$ is almost certain to lead to a result lying in a
+domain of width $\Delta p'$. We may say that for this state $q$ has a definite
+value with an error of order $\Delta q'$ and $p$ has a definite value with an
+error of order $\Delta p'$. The product of these two errors is
+\begin{equation}
+\Delta q'\Delta p'=h.
+\eqn{56}
+\end{equation}
+Thus the more accurately one of the variables $q,p$ has a definite
+value, the less accurately the other has a definite value. For a system
+with several degrees of freedom, equation \er{56} applies to each degree
+of freedom separately.
+
+Equation \er{56} is known as \emph{Heisenberg's Principle of Uncertainty}.
+It shows clearly the limitations in the possibility of simultaneously
+assigning numerical values, for any particular state, to two non-commuting
+observables, when those observables are a canonical coordinate
+and momentum, and provides a plain illustration of how
+observations in quantum mechanics may be incompatible. It also
+shows how classical mechanics, which assumes that numerical values
+can be assigned simultaneously to all observables, may be a valid
+approximation when $h$ can be considered as small enough to be
+% Source PDF 113
+\origpage{99}%
+negligible. Equation \er{56} holds only in the most favourable case,
+which occurs when the representative of the state is of the form of a
+wave packet. Other forms of representative would lead to a $\Delta q'$ and
+$\Delta p'$ whose product is larger than $h$.
+
+Heisenberg's principle of uncertainty shows that, in the limit when
+either $q$ or $p$ is completely determined, the other is completely
+undetermined. This result can also be obtained directly from the
+transformation function $\braket{q'}{p'}$. According to the end of \sr{18},
+$|\braket{q'}{p'}|^2\,dq'$ is proportional to the probability of $q$ having a value in
+the small range from $q'$ to $q'+dq'$ for the state for which $p$ certainly
+has the value $p'$, and from \er{52} this probability is independent of $q'$
+for a given $dq'$. Thus if $p$ certainly has a definite value $p'$, all values
+of $q$ are equally probable. Similarly, if $q$ certainly has a definite value
+$q'$, all values of $p$ are equally probable.
+
+It is evident physically that a state for which all values of $q$ are
+equally probable, or one for which all values of $p$ are equally probable,
+cannot be attained in practice, in the first case because of limitations
+of size and in the second because of limitations of energy. Thus an
+eigenstate of $p$ or an eigenstate of $q$ cannot be attained in practice.
+The argument at the end of \sr{12} already showed that such eigenstates
+are unattainable, because of the infinite precision that would be
+needed to set them up, and we now have another argument leading
+to the same conclusion.
+
+\sect{25}{Displacement operators}
+We get a new insight into the meaning of some of the quantum conditions
+by making a study of displacement operators. These appear
+in the theory when we take into consideration that the scheme of
+relations between states and dynamical variables given in Chapter II
+is essentially a \emph{physical} scheme, so that if certain states and dynamical
+variables are connected by some relation, on our displacing them all
+in a definite way (for example, displacing them all through a distance
+$\delta x$ in the direction of the $x$-axis of Cartesian coordinates), the new
+states and dynamical variables would have to be connected by the
+same relation.
+
+The displacement of a state or observable is a perfectly definite
+process physically. Thus to displace a state or observable through a
+distance $\delta x$ in the direction of the $x$-axis, we should merely have to
+displace all the apparatus used in preparing the state, or all the
+% Source PDF 114
+\origpage{100}%
+apparatus required to measure the observable, through the distance
+$\delta x$ in the direction of the $x$-axis, and the displaced apparatus would
+define the displaced state or observable. The displacement of a
+dynamical variable must be just as definite as the displacement of
+an observable, because of the close mathematical connexion between
+dynamical variables and observables. A displaced state or dynamical
+variable is uniquely determined by the undisplaced state or dynamical
+variable together with the direction and magnitude of the displacement.
+
+The displacement of a ket vector is not such a definite thing though.
+If we take a certain ket vector, it will represent a certain state and we
+may displace this state and get a perfectly definite new state, but this
+new state will not determine our displaced ket, but only the direction
+of our displaced ket. We help to fix our displaced ket by requiring
+that it shall have the same length as the undisplaced ket, but even
+then it is not completely determined, but can still be multiplied by
+an arbitrary phase factor. One would think at first sight that each
+ket one displaces would have a different arbitrary phase factor,
+but with the help of the following argument, we see that it must be
+the same for them all. We make use of the law that superposition
+relationships between states remain invariant under the displacement.
+A superposition relationship between states is expressed
+mathematically by a linear equation between the kets corresponding
+to those states, for example
+\begin{equation}
+\ket{R}=c_1\ket{A}+c_2\ket{B},
+\eqn{57}
+\end{equation}
+where $c_1$ and $c_2$ are numbers, and the invariance of the superposition
+relationship requires that the displaced states correspond to kets
+with the same linear equation between them---in our example they
+would correspond to $\ket{Rd}$, $\ket{Ad}$, $\ket{Bd}$ say, satisfying
+\begin{equation}
+\ket{Rd}=c_1\ket{Ad}+c_2\ket{Bd}.
+\eqn{58}
+\end{equation}
+We take these kets to be our displaced kets, rather than these kets
+multiplied by arbitrary independent phase factors, which latter
+kets would satisfy a linear equation with different coefficients $c_1,c_2$.
+The only arbitrariness now left in the displaced kets is that of a single
+arbitrary phase factor to be multiplied into all of them.
+
+The condition that linear equations between the kets remain invariant
+under the displacement and that an equation such as \er{58}
+holds whenever the corresponding \er{57} holds, means that the displaced
+% Source PDF 115
+\origpage{101}%
+kets are linear functions of the undisplaced kets and thus each
+displaced ket $\ket{Pd}$ is the result of some linear operator applied to the
+corresponding undisplaced ket $\ket{P}$. In symbols,
+\begin{equation}
+\ket{Pd}=D\ket{P},
+\eqn{59}
+\end{equation}
+where $D$ is a linear operator independent of $\ket{P}$ and depending only
+on the displacement. The arbitrary phase factor by which all the
+displaced kets may be multiplied results in $D$ being undetermined
+to the extent of an arbitrary numerical factor of modulus unity.
+
+With the displacement of kets made definite in the above manner
+and the displacement of bras, of course, made equally definite,
+through their being the conjugate imaginaries of the kets, we can
+now assert that any symbolic equation between kets, bras, and
+dynamical variables must remain invariant under the displacement
+of every symbol occurring in it, on account of such an equation
+having some physical significance which will not get changed by the
+displacement.
+
+Take as an example the equation
+\[
+\braket{Q}{P}=c,
+\]
+$c$ being a number. Then we must have
+\begin{equation}
+\braket{Qd}{Pd}=c=\braket{Q}{P}.
+\eqn{60}
+\end{equation}
+From the conjugate imaginary of \er{59} with $Q$ instead of $P$,
+\begin{equation}
+\bra{Qd}=\bra{Q}\cc{D}.
+\eqn{61}
+\end{equation}
+Hence \er{60} gives
+\[
+\me{Q}{\cc{D}D}{P}=\braket{Q}{P}.
+\]
+Since this holds for arbitrary $\bra{Q}$ and $\ket{P}$, we must have
+\begin{equation}
+\cc{D}D=1,
+\eqn{62}
+\end{equation}
+giving us a general condition which $D$ has to satisfy.
+
+Take as a second example the equation
+\[
+v\ket{P}=\ket{R},
+\]
+where $v$ is any dynamical variable. Then, using $v_d$ to denote the
+displaced dynamical variable, we must have
+\[
+v_d\ket{Pd}=\ket{Rd}.
+\]
+With the help of \er{59} we get
+\[
+v_d\ket{Pd}=D\ket{R}=Dv\ket{P}=DvD^{-1}\ket{Pd}.
+\]
+Since $\ket{Pd}$ can be any ket, we must have
+\begin{equation}
+v_d=DvD^{-1},
+\eqn{63}
+\end{equation}
+% Source PDF 116
+\origpage{102}%
+which shows that the linear operator $D$ determines the displacement
+of dynamical variables as well as that of kets and bras. Note that
+the arbitrary numerical factor of modulus unity in $D$ does not affect
+$v_d$, and also it does not affect the validity of \er{62}.
+
+Let us now pass to an infinitesimal displacement, i.e.\ taking the
+displacement through the distance $\delta x$ in the direction of the $x$-axis,
+let us make $\delta x\to0$. From physical continuity we should expect
+a displaced ket $\ket{Pd}$ to tend to the original $\ket{P}$ and we may further
+expect the limit
+\[
+\lim_{\delta x\to0}\frac{\ket{Pd}-\ket{P}}{\delta x}=\lim_{\delta x\to0}\frac{D-1}{\delta x}\ket{P}
+\]
+to exist. This requires that the limit
+\begin{equation}
+\lim_{\delta x\to0}(D-1)/\delta x
+\eqn{64}
+\end{equation}
+shall exist. This limit is a linear operator which we shall call the
+\emph{displacement operator} for the $x$-direction and denote by $d_x$. The
+arbitrary numerical factor $e^{i\gamma}$ with $\gamma$ real which we may multiply
+into $D$ must be made to tend to unity as $\delta x\to0$ and then introduces
+an arbitrariness in $d_x$, namely, $d_x$ may be replaced by
+\[
+\lim_{\delta x\to0}(De^{i\gamma}-1)/\delta x=\lim_{\delta x\to0}(D-1+i\gamma)/\delta x=d_x+ia_x,
+\]
+where $a_x$ is the limit of $\gamma/\delta x$. Thus $d_x$ contains an arbitrary additive
+pure imaginary number.
+
+For $\delta x$ small
+\begin{equation}
+D=1+\delta x\,d_x.
+\eqn{65}
+\end{equation}
+Substituting this into \er{62}, we get
+\[
+(1+\delta x\,\cc{d}_x)(1+\delta x\,d_x)=1,
+\]
+which reduces, with neglect of $\delta x^2$, to
+\[
+\delta x(\cc{d}_x+d_x)=0.
+\]
+Thus $d_x$ is a pure imaginary linear operator. Substituting \er{65} into
+\er{63} we get, with neglect of $\delta x^2$ again,
+\begin{equation}
+v_d=(1+\delta x\,d_x)v(1-\delta x\,d_x)=v+\delta x(d_xv-v\,d_x),
+\eqn{66}
+\end{equation}
+showing that
+\begin{equation}
+\lim_{\delta x\to0}(v_d-v)/\delta x=d_xv-v\,d_x.
+\eqn{67}
+\end{equation}
+
+We may describe any dynamical system in terms of the following
+dynamical variables: the Cartesian coordinates $x,y,z$ of the centre of
+mass of the system, the components $p_x,p_y,p_z$ of the total momentum
+of the system, which are the canonical momenta conjugate to $x,y,z$
+respectively, and any dynamical variables needed for describing
+% Source PDF 117
+\origpage{103}%
+internal degrees of freedom of the system. If we suppose a piece
+of apparatus which has been set up to measure $x$, to be displaced a
+distance $\delta x$ in the direction of the $x$-axis, it will measure $x-\delta x$, hence
+\[
+x_d=x-\delta x.
+\]
+Comparing this with \er{66} for $v=x$, we obtain
+\begin{equation}
+d_xx-x\,d_x=-1.
+\eqn{68}
+\end{equation}
+This is the quantum condition connecting $d_x$ with $x$. From similar
+arguments we find that $y,z,p_x,p_y,p_z$ and the internal dynamical variables,
+which are unaffected by the displacement, must commute with
+$d_x$. Comparing these results with \er{9}, we see that $i\hbar\,d_x$ satisfies just
+the same quantum conditions as $p_x$. Their difference, $p_x-i\hbar\,d_x$,
+commutes with all the dynamical variables and must therefore be a
+number. This number, which is necessarily real since $p_x$ and $i\hbar\,d_x$ are
+both real, may be made zero by a suitable choice of the arbitrary,
+pure imaginary number that can be added to $d_x$. We then have the
+result
+\begin{equation}
+p_x=i\hbar\,d_x,
+\eqn{69}
+\end{equation}
+or \emph{the $x$-component of the total momentum of the system is $i\hbar$ times the
+displacement operator $d_x$}.
+
+This is a fundamental result, which gives a new significance to
+displacement operators. There is a corresponding result, of course,
+also for the $y$ and $z$ displacement operators $d_y$ and $d_z$. The quantum
+conditions which state that $p_x$, $p_y$ and $p_z$ commute with each other
+are now seen to be connected with the fact that displacements in
+different directions are commutable operations.
+
+\sect{26}{Unitary transformations}
+Let $U$ be any linear operator that has a reciprocal $U^{-1}$ and consider
+the equation
+\begin{equation}
+\alpha^{*}=U\alpha U^{-1},
+\eqn{70}
+\end{equation}
+$\alpha$ being an arbitrary linear operator. This equation may be regarded
+as expressing a transformation from any linear operator $\alpha$ to a
+corresponding linear operator $\alpha^{*}$, and as such it has rather remarkable
+properties. In the first place it should be noted that each $\alpha^{*}$ has the
+same eigenvalues as the corresponding $\alpha$; since, if $\alpha'$ is any eigenvalue
+of $\alpha$ and $\ket{\alpha'}$ is an eigenket belonging to it, we have
+\[
+\alpha\ket{\alpha'}=\alpha'\ket{\alpha'}
+\]
+and hence
+\[
+\alpha^{*}U\ket{\alpha'}=U\alpha U^{-1}U\ket{\alpha'}=U\alpha\ket{\alpha'}=\alpha'U\ket{\alpha'},
+\]
+% Source PDF 118
+\origpage{104}%
+showing that $U\ket{\alpha'}$ is an eigenket of $\alpha^{*}$ belonging to the same eigenvalue
+$\alpha'$, and similarly any eigenvalue of $\alpha^{*}$ may be shown to be also
+an eigenvalue of $\alpha$. Further, if we take several $\alpha$'s that are connected
+by algebraic equations and transform them all according to \er{70}, the
+corresponding $\alpha^{*}$'s will be connected by the same algebraic equations.
+This result follows from the fact that the fundamental algebraic processes
+of addition and multiplication are left invariant by the transformation
+\er{70}, as is shown by the following equations:
+\begin{align*}
+(\alpha_1+\alpha_2)^{*}&=U(\alpha_1+\alpha_2)U^{-1}=U\alpha_1U^{-1}+U\alpha_2U^{-1}=\alpha_1^{*}+\alpha_2^{*},\\
+(\alpha_1\alpha_2)^{*}&=U\alpha_1\alpha_2U^{-1}=U\alpha_1U^{-1}U\alpha_2U^{-1}=\alpha_1^{*}\alpha_2^{*}.
+\end{align*}
+
+Let us now see what condition would be imposed on $U$ by the
+requirement that any real $\alpha$ transforms into a real $\alpha^{*}$. Equation
+\er{70} may be written
+\begin{equation}
+\alpha^{*}U=U\alpha.
+\eqn{71}
+\end{equation}
+Taking the conjugate complex of both sides in accordance with
+\er[II]{5} of \sr{8} we find, if $\alpha$ and $\alpha^{*}$ are both real,
+\begin{equation}
+\cc{U}\alpha^{*}=\alpha\cc{U}.
+\eqn{72}
+\end{equation}
+Equation \er{71} gives us
+\[
+\cc{U}\alpha^{*}U=\cc{U}U\alpha
+\]
+and equation \er{72} gives us
+\[
+\cc{U}\alpha^{*}U=\alpha\cc{U}U.
+\]
+Hence
+\[
+\cc{U}U\alpha=\alpha\cc{U}U.
+\]
+Thus $\cc{U}U$ commutes with any real linear operator and therefore also
+with any linear operator whatever, since any linear operator can be
+expressed as one real one plus $i$ times another. Hence $\cc{U}U$ is a
+number. It is obviously real, its conjugate complex according to \er[II]{5}
+of \sr{8} being the same as itself, and further it must be a positive
+number, since for any ket $\ket{P}$, $\me{P}{\cc{U}U}{P}$ is positive as well as
+$\braket{P}{P}$. We can suppose it to be unity without any loss of generality
+in the transformation \er{70}. We then have
+\begin{equation}
+\cc{U}U=1.
+\eqn{73}
+\end{equation}
+Equation \er{73} is equivalent to any of the following
+\begin{equation}
+U=\cc{U}^{-1},\qquad \cc{U}=U^{-1},\qquad U^{-1}\cc{U}^{-1}=1.
+\eqn{74}
+\end{equation}
+
+A matrix or linear operator $U$ that satisfies \er{73} and \er{74} is said
+to be \emph{unitary} and a transformation \er{70} with unitary $U$ is called a
+\emph{unitary transformation}. A unitary transformation transforms real
+linear operators into real linear operators and leaves invariant any
+% Source PDF 119
+\origpage{105}%
+algebraic equation between linear operators. It may be considered
+as applying also to kets and bras, in accordance with the equations
+\begin{equation}
+\ket{P^{*}}=U\ket{P},\qquad \bra{P^{*}}=\bra{P}\cc{U}=\bra{P}U^{-1},
+\eqn{75}
+\end{equation}
+and then it leaves invariant any algebraic equation between linear
+operators, kets, and bras. It transforms eigenvectors of $\alpha$ into eigenvectors
+of $\alpha^{*}$. From this one can easily deduce that it transforms an
+observable into an observable and that it leaves invariant any functional
+relation between observables based on the general definition
+of a function given in \sr{11}.
+
+The inverse of a unitary transformation is also a unitary transformation,
+since from \er{74}, if $U$ is unitary, $U^{-1}$ is also unitary.
+Further, if two unitary transformations are applied in succession,
+the result is a third unitary transformation, as may be verified in
+the following way. Let the two unitary transformations be \er{70} and
+\[
+\alpha^{\dagger}=V\alpha^{*}V^{-1}.
+\]
+The connexion between $\alpha^{\dagger}$ and $\alpha$ is then
+\begin{equation}
+\begin{split}
+\alpha^{\dagger}&=VU\alpha U^{-1}V^{-1}\\
+&=(VU)\alpha(VU)^{-1}
+\end{split}
+\eqn{76}
+\end{equation}
+from \er[II]{42} of \sr{11}. Now $VU$ is unitary since
+\[
+\cc{VU}VU=\cc{U}\,\cc{V}VU=\cc{U}U=1,
+\]
+and hence \er{76} is a unitary transformation.
+
+The transformation given in the preceding section from undisplaced
+to displaced quantities is an example of a unitary transformation, as
+is shown by equations \er{62}, \er{63}, corresponding to equations \er{73},
+\er{70}, and equations \er{59}, \er{61}, corresponding to equations \er{75}.
+
+In classical mechanics one can make a transformation from the
+canonical coordinates and momenta $q_r,p_r$ $(r=1,..,n)$ to a new set of
+variables $q_r^{*},p_r^{*}$ $(r=1,..,n)$ satisfying the same P.B.\ relations as the
+$q$'s and $p$'s, i.e.\ equations \er{8} of \sr{21} with $q^{*}$'s and $p^{*}$'s replacing the
+$q$'s and $p$'s, and can express all dynamical variables in terms of the $q^{*}$'s
+and $p^{*}$'s. The $q^{*}$'s and $p^{*}$'s are then also called canonical coordinates
+and momenta and the transformation is called a \emph{contact transformation}.
+One can easily verify that the P.B.\ of any two dynamical
+variables $u$ and $v$ is correctly given by formula \er{1} of \sr{21} with $q^{*}$'s and
+$p^{*}$'s instead of $q$'s and $p$'s, so that the P.B.\ relationship is invariant
+under a contact transformation. This results in the new canonical
+coordinates and momenta being on the same footing as the original
+ones for many purposes of general dynamical theory, even though the
+% Source PDF 120
+\origpage{106}%
+new coordinates $q_r^{*}$ may not be a set of Lagrangian coordinates but
+may be functions of the Lagrangian coordinates and velocities.
+
+It will now be shown that, for a quantum dynamical system that
+has a classical analogue, \emph{unitary transformations in the quantum theory
+are the analogue of contact transformations in the classical theory}.
+Unitary transformations are more general than contact transformations,
+since the former can be applied to systems in quantum
+mechanics that have no classical analogue, but for those systems in
+quantum mechanics which are describable in terms of canonical
+coordinates and momenta, the analogy between the two kinds of
+transformation holds. To establish it, we note that a unitary transformation
+applied to the quantum variables $q_r,p_r$ gives new variables
+$q_r^{*},p_r^{*}$ satisfying the same P.B.\ relations, since the P.B.\ relations are
+equivalent to the algebraic relations \er{9} of \sr{21} and algebraic relations
+are left invariant by a unitary transformation. Conversely, any real
+variables $q_r^{*},p_r^{*}$ satisfying the P.B.\ relations for canonical coordinates
+and momenta are connected with the $q_r,p_r$ by a unitary transformation,
+as is shown by the following argument.
+
+We use the Schr\"odinger representation, and write the basic ket
+$\ket{q_1'\dots q_n'}$ as $\ket{q'}$ for brevity. Since we are assuming that the $q_r^{*},p_r^{*}$
+satisfy the P.B.\ relations for canonical coordinates and momenta,
+we can set up a Schr\"odinger representation referring to them, with
+the $q_r^{*}$ diagonal and each $p_r^{*}$ equal to $-i\hbar\,\partial/\partial q_r^{*}$. The basic kets in
+this second Schr\"odinger representation will be $\ket{q_1^{*\prime}\dots q_n^{*\prime}}$, which we
+write $\ket{q^{*\prime}}$ for brevity. Now introduce the linear operator $U$ defined by
+\begin{equation}
+\me{q^{*\prime}}{U}{q'}=\delta(q^{*\prime}-q'),
+\eqn{77}
+\end{equation}
+where $\delta(q^{*\prime}-q')$ is short for
+\begin{equation}
+\delta(q^{*\prime}-q')=\delta(q_1^{*\prime}-q_1')\delta(q_2^{*\prime}-q_2')\dots\delta(q_n^{*\prime}-q_n').
+\eqn{78}
+\end{equation}
+The conjugate complex of \er{77} is
+\[
+\me{q'}{\cc{U}}{q^{*\prime}}=\delta(q^{*\prime}-q'),
+\]
+and hence\fn{We use the notation of a single integral sign and $dq^{*\prime}$ to denote an integral over
+all the variables $q_1^{*\prime},q_2^{*\prime},\dots,q_n^{*\prime}$. This abbreviation will be used also in future work.}
+\begin{align*}
+\me{q'}{\cc{U}U}{q''}&=\int\me{q'}{\cc{U}}{q^{*\prime}}\,dq^{*\prime}\,\me{q^{*\prime}}{U}{q''}\\
+&=\int\delta(q^{*\prime}-q')\,dq^{*\prime}\,\delta(q^{*\prime}-q'')\\
+&=\delta(q'-q''),
+\end{align*}
+so that
+\[
+\cc{U}U=1.
+\]
+% Source PDF 121
+\origpage{107}%
+Thus $U$ is a unitary operator. We have further
+\[
+\me{q^{*\prime}}{q_r^{*}U}{q'}=q_r^{*\prime}\delta(q^{*\prime}-q')
+\]
+and
+\[
+\me{q^{*\prime}}{Uq_r}{q'}=\delta(q^{*\prime}-q')q_r'.
+\]
+The right-hand sides of these two equations are equal on account of
+the property of the $\delta$ function \er[III]{11} of \sr{15}, and hence
+\[
+q_r^{*}U=Uq_r
+\]
+or
+\[
+q_r^{*}=Uq_rU^{-1}.
+\]
+Again, from \er{45} and \er{46},
+\begin{align*}
+\me{q^{*\prime}}{p_r^{*}U}{q'}&=-i\hbar\pd{}{q_r^{*\prime}}\delta(q^{*\prime}-q'),\\
+\me{q^{*\prime}}{Up_r}{q'}&=i\hbar\pd{}{q_r'}\delta(q^{*\prime}-q').
+\end{align*}
+The right-hand sides of these two equations are obviously equal, and
+hence
+\[
+p_r^{*}U=Up_r
+\]
+or
+\[
+p_r^{*}=Up_rU^{-1}.
+\]
+Thus all the conditions for a unitary transformation are verified.
+
+We get an infinitesimal unitary transformation by taking $U$ in \er{70}
+to differ by an infinitesimal from unity. Put
+\[
+U=1+i\epsilon F,
+\]
+where $\epsilon$ is infinitesimal, so that its square can be neglected. Then
+\[
+U^{-1}=1-i\epsilon F.
+\]
+The unitary condition \er{73} or \er{74} requires that $F$ shall be real. The
+transformation equation \er{70} now takes the form
+\[
+\alpha^{*}=(1+i\epsilon F)\alpha(1-i\epsilon F),
+\]
+which gives
+\begin{equation}
+\alpha^{*}-\alpha=i\epsilon(F\alpha-\alpha F).
+\eqn{79}
+\end{equation}
+It may be written in P.B.\ notation
+\begin{equation}
+\alpha^{*}-\alpha=\epsilon\hbar[\alpha,F].
+\eqn{80}
+\end{equation}
+If $\alpha$ is a canonical coordinate or momentum, this is formally the same
+as a classical infinitesimal contact transformation.

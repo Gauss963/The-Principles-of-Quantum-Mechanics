@@ -1,0 +1,150 @@
+% The Principles of Quantum Mechanics (P. A. M. Dirac, 4th ed.) cover, recreated in TikZ.
+% Compile with XeLaTeX (run twice for the page-anchored overlay).  Page size: A4.
+% Positions are in mm from the top-left corner of the page, measured from the scan.
+\documentclass{article}
+\usepackage[a4paper,margin=0pt]{geometry}
+\usepackage{fontspec}
+\usepackage{tikz}
+\usepackage{graphicx}
+\pagestyle{empty}
+
+% Loaded by file name; all of them ship with MacTeX / full TeX Live.
+\newfontfamily\bodoni{LibreBodoni-Regular.otf}
+\IfFontExistsTF{GilliusADF-Bold.otf}
+  {\newfontfamily\gill{GilliusADF-Bold.otf}[FakeBold=2.5]}
+  {\newfontfamily\gill{Cabin-Bold.otf}[FakeBold=1.5]}
+
+\newfontfamily\motto{LibreBodoni-Regular.otf}
+
+\definecolor{cream}{RGB}{246,243,226}
+\definecolor{ink}{RGB}{52,40,34}
+\definecolor{band}{RGB}{56,44,34}
+\definecolor{crest}{RGB}{205,196,182}
+
+% One crown of the crest: centred on x=0, base at y=0, y pointing up.
+\tikzset{crown/.pic={
+  % band with jewels
+  \draw[line width=.6pt] (-138,46) .. controls (-70,18) and (70,18) .. (138,46);
+  \draw[line width=.7pt] (-126,14) .. controls (-70,-8) and (70,-8) .. (126,14);
+  \draw[line width=.32pt] (-138,46) -- (-126,14) (138,46) -- (126,14);
+  \foreach \x/\y in {-96/20,-58/12,-20/9,20/9,58/12,96/20} \fill (\x,\y) circle[radius=8];
+  % outer leaves
+  \foreach \s in {-1,1} {
+    \fill (\s*138,46) -- (\s*238,222) -- (\s*176,196) -- (\s*196,176) -- (\s*158,150)
+      -- (\s*168,128) -- (\s*120,54) -- cycle;
+    % inner leaves
+    \fill (\s*88,40) .. controls (\s*112,90) and (\s*118,130) .. (\s*122,206)
+      .. controls (\s*98,160) and (\s*84,110) .. (\s*74,36) -- cycle;
+    \draw[line width=.55pt] (\s*62,36) -- (\s*66,190);
+    \fill (\s*66,206) circle[radius=17] (\s*46,182) circle[radius=10] (\s*88,184) circle[radius=10];
+    \fill (\s*42,80) ellipse[x radius=13,y radius=30];
+    \fill (\s*104,78) ellipse[x radius=9,y radius=20];
+  }
+  % centre leaf with the tall finial
+  \fill (-13,30) -- (-9,190) -- (-24,204) -- (-10,218) -- (-7,276) -- (7,276) -- (10,218)
+    -- (24,204) -- (9,190) -- (13,30) -- cycle;
+  \draw[line width=.3pt] (-34,128) .. controls (-20,150) and (20,150) .. (34,128);
+}}
+
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,
+    shift={(current page.north west)},
+    txt/.style={anchor=base west,inner sep=0pt,outer sep=0pt,text=ink}]
+
+  % background (slightly oversized, so no white hairline shows at the edges)
+  \fill[cream] (-1,-1) rectangle (211,298);
+
+  % ---------- title ----------
+  % THE PRINCIPLES OF
+  \foreach \x/\w/\c in {
+      29.55/0.965/T, 38.96/0.905/H, 49.53/0.909/E, 65.77/0.863/P, 74.84/0.826/R, 83.81/0.814/I,
+      89.14/0.829/N, 98.09/0.971/C, 107.33/0.749/I, 112.73/0.895/P, 121.57/0.881/L, 129.72/0.922/E,
+      137.88/1.002/S, 152.36/0.957/O, 162.67/0.872/F}
+    \node[txt] at (\x,30.66)
+      {\scalebox{\w}[1]{\fontsize{35.1pt}{0pt}\bodoni \c}};
+
+  % QUANTUM
+  \foreach \x/\w/\c in {
+      29.21/0.957/Q, 49.77/0.945/U, 69.93/0.867/A, 87.77/0.907/N, 107.02/0.961/T, 125.85/0.964/U,
+      145.74/0.912/M}
+    \node[txt] at (\x,67.16)
+      {\scalebox{\w}[1]{\fontsize{72.4pt}{0pt}\bodoni \c}};
+
+  % MECHANICS
+  \foreach \x/\w/\c in {
+      29.77/0.922/M, 52.80/0.956/E, 70.52/0.966/C, 89.67/0.934/H, 112.00/0.892/A, 130.12/0.908/N,
+      150.14/0.882/I, 160.62/0.966/C, 178.86/0.956/S}
+    \node[txt] at (\x,103.44)
+      {\scalebox{\w}[1]{\fontsize{72.1pt}{0pt}\bodoni \c}};
+
+  % FOURTH EDITION
+  \foreach \x/\w/\c in {
+      29.45/0.927/F, 34.79/0.964/O, 42.39/0.929/U, 49.71/0.903/R, 56.52/0.989/T, 63.37/0.890/H,
+      75.04/0.937/E, 81.56/0.922/D, 88.84/0.710/I, 92.13/0.994/T, 99.32/0.730/I, 102.55/0.969/O,
+      110.23/0.929/N}
+    \node[txt] at (\x,136.26)
+      {\scalebox{\w}[1]{\fontsize{25.5pt}{0pt}\bodoni \c}};
+
+  % ---------- dark band (runs off the right edge) ----------
+  \fill[band] (29.07,166.95) rectangle (211,212.54);
+
+  % ---------- publisher's crest (delete this scope to remove it) ----------
+  % local unit: 1/12 of a scan pixel (y pointing down; the crowns are flipped upright)
+  \begin{scope}[shift={(34.947,171.082)},x=0.026475mm,y=-0.026475mm,
+      draw=crest,fill=crest,line cap=round,line join=round]
+    % shield
+    \draw[line width=1.5pt,line join=miter] (120,110) -- (1200,110) -- (1200,500)
+      .. controls (1200,850) and (960,1150) .. (660,1305)
+      .. controls (360,1150) and (120,850) .. (120,500) -- cycle;
+    % crowns
+    \pic[yscale=-1] at (408,424) {crown};
+    \pic[yscale=-1] at (912,424) {crown};
+    \pic[yscale=-1] at (652,1190) {crown};
+    % book: cover, pages, fore-edge
+    \draw[line width=.7pt] (330,478) -- (530,478) .. controls (580,448) and (620,455) .. (655,480)
+      .. controls (690,455) and (730,448) .. (780,478) -- (1040,478)
+      .. controls (1062,478) and (1066,490) .. (1066,510) -- (1066,860)
+      .. controls (1066,878) and (1058,884) .. (1040,884) -- (330,884)
+      .. controls (290,884) and (275,870) .. (270,830);
+    \draw[line width=.7pt] (300,478) -- (330,478) (335,838) -- (560,838) (750,838) -- (1010,838);
+    \draw[line width=.3pt] (352,505) rectangle (640,812) (668,505) rectangle (940,812);
+    \draw[line width=.5pt] (654,482) -- (654,812);
+    \foreach \x in {962,980,998,1016,1034} \draw[line width=.4pt] (\x,530) -- (\x,822);
+    \draw[line width=.9pt] (965,488) -- (1025,540);
+    % clasps on the left, ornament at the foot of the spine
+    \foreach \y in {528,612,696,780} \fill (266,\y) circle[radius=22];
+    \foreach \y in {572,655,740} \fill (312,\y) circle[radius=19];
+    \fill (656,832) circle[radius=26] (598,842) circle[radius=13] (716,842) circle[radius=13];
+    % motto
+    \foreach \x/\y/\t in {496/576/DOMI,496/670/NVS,496/764/ILLV,804/576/MINA,804/670/TIO,804/764/MEA}
+      \node[anchor=base,inner sep=0pt,text=crest] at (\x,\y)
+        {\fontsize{6pt}{0pt}\motto \t};
+  \end{scope}
+
+  % ---------- series text (delete these two lines of letters to remove it) ----------
+  % INTERNATIONAL SERIES OF
+  \foreach \x/\w/\c in {
+      74.14/1.505/I, 77.35/1.233/N, 83.54/0.978/T, 88.52/1.012/E, 93.41/0.993/R, 98.40/1.321/N,
+      104.78/1.052/A, 110.50/0.990/T, 115.45/1.276/I, 118.24/1.176/O, 124.39/1.270/N, 131.07/1.011/A,
+      136.60/0.937/L, 144.59/0.915/S, 148.98/0.968/E, 153.61/1.019/R, 158.54/1.571/I, 161.94/0.939/E,
+      166.58/0.957/S, 174.12/1.166/O, 180.33/1.032/F}
+    \node[txt,text=cream] at (\x,185.19)
+      {\scalebox{\w}[1]{\fontsize{17.1pt}{0pt}\gill \c}};
+  % MONOGRAPHS ON PHYSICS
+  \foreach \x/\w/\c in {
+      74.25/1.148/M, 80.55/1.197/O, 86.94/1.282/N, 92.82/1.187/O, 99.12/1.091/G, 105.23/0.930/R,
+      110.50/1.010/A, 116.02/1.071/P, 120.58/1.261/H, 127.08/0.902/S, 134.89/1.156/O, 141.10/1.294/N,
+      150.94/1.026/P, 155.50/1.237/H, 162.45/0.846/Y, 167.19/0.902/S, 171.37/1.566/I, 174.70/1.065/C,
+      180.12/0.956/S}
+    \node[txt,text=cream] at (\x,194.08)
+      {\scalebox{\w}[1]{\fontsize{17.1pt}{0pt}\gill \c}};
+
+  % ---------- author ----------
+  % P. A. M. DIRAC
+  \foreach \x/\w/\c in {
+      29.62/0.906/P, 41.35/0.994/., 51.59/0.859/A, 63.64/0.970/., 73.38/0.903/M, 88.73/0.982/.,
+      98.50/0.905/D, 112.01/0.870/I, 119.56/0.908/R, 132.89/0.876/A, 144.91/0.955/C}
+    \node[txt] at (\x,257.62)
+      {\scalebox{\w}[1]{\fontsize{51.1pt}{0pt}\bodoni \c}};
+\end{tikzpicture}
+\end{document}
