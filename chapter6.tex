@@ -453,7 +453,7 @@ As an example let us consider a dynamical system with two angular momenta $\vect
 k_1+k_2,&k_1+k_2-\hbar,&k_1+k_2-2\hbar,&\dots,&k_1-k_2,&k_1-k_2-\hbar,&\dots\\
 1&2&3&\dots&2k_2+1&2k_2+1&\dots
 \end{array}\\[3ex]
-\hspace{6em}\begin{array}{@{}c@{\;\,}c@{\;\,}c@{\;\,}c@{\;\,}c@{}}
+\hspace{10.6em}\begin{array}{@{}c@{\;\,}c@{\;\,}c@{\;\,}c@{\;\,}c@{}}
 \dots&-k_1+k_2,&-k_1+k_2-\hbar,&\dots,&-k_1-k_2\\
 \dots&2k_2+1&2k_2&\dots&1
 \end{array}
@@ -635,7 +635,7 @@ p_r=r^{-1}(xp_x+yp_y+zp_z).
 \origpage{153}%
 Its P.B.\ with $r$ is given by
 \begin{align*}
-r[r,p_r]=[r,rp_r]&=[r,xp_x+yp_y+zp_z]\\
+r[r,p_r]&=[r,rp_r]=[r,xp_x+yp_y+zp_z]\\
 &=x[r,p_x]+y[r,p_y]+z[r,p_z]\\
 &=x\,.\,x/r+y\,.\,y/r+z\,.\,z/r=r.
 \end{align*}
@@ -741,7 +741,7 @@ H'\chi_0=\left\{\frac{\hbar^2}{2m}\left(-\od{^2}{r^2}+\frac{n(n+1)}{r^2}\right)+
 \end{equation}
 This equation may be used to determine the energy-levels $H'$ of the system. For each solution $\chi_0$ of \er{69}, arising from a given $n$, there will be $2n+1$ independent states, because there are $2n+1$ independent solutions of \er{67} corresponding to the $2n+1$ different values that a component of the angular momentum, $m_z$ say, can take on.
 
-The probability of the particle being in an element of volume $dxdydz$ is proportional to $|\psi|^2\,dxdydz$. With $\psi$ of the form \er{66} this becomes $r^{-2}|\chi|^2|S_n|^2\,dxdydz$. The probability of the particle being in a spherical shell between $r$ and $r+dr$ is then proportional to $|\chi|^2\,dr$. It now becomes clear that, in solving equation \er{68} or \er{69}, we must impose a boundary condition on the function $\chi$ at $r=0$, namely the function must be such that the integral to the origin $\int_0|\chi|^2\,dr$ is convergent. If this integral were not convergent, the wave function would represent a state for which the chances are infinitely in favour of the particle being at the origin and such a state would not be physically admissible.
+The probability of the particle being in an element of volume $dxdydz$ is proportional to $|\psi|^2\,dxdydz$. With $\psi$ of the form \er{66} this becomes $r^{-2}|\chi|^2|S_n|^2\,dxdydz$. The probability of the particle being in a spherical shell between $r$ and $r+dr$ is then proportional to $|\chi|^2\,dr$. It now becomes clear that, in solving equation \er{68} or \er{69}, we must impose a boundary condition on the function $\chi$ at $r=0$, namely the function must be such that the integral to the origin $\int\limits_0|\chi|^2\,dr$ is convergent. If this integral were not convergent, the wave function would represent a state for which the chances are infinitely in favour of the particle being at the origin and such a state would not be physically admissible.
 
 The boundary condition at $r=0$ obtained by the above consideration of probabilities is, however, not sufficiently stringent. We get a more stringent condition by verifying that the wave function obtained by solving the wave equation in polar coordinates \er{63} really satisfies the wave equation in Cartesian coordinates \er{61}. Let us take the case
 % Source PDF 170
@@ -763,7 +763,7 @@ A solution of \er{71} for $k=0$ is $\psi=r^{-1}$. This does not satisfy \er{70},
 \end{equation}
 Thus not every solution of \er{71} gives a solution of \er{70}, and more generally, not every solution of \er{63} is a solution of \er{61}. We must impose on the solution of \er{63} the condition that it shall not tend to infinity as rapidly as $r^{-1}$ when $r\to0$ in order that, when substituted into \er{61}, it shall not give a $\delta$ function on the right like the right-hand side of \er{72}. Only when equation \er{63} is supplemented with this condition does it become equivalent to equation \er{61}. We thus have the boundary condition $r\psi\to0$ or $\chi\to0$ as $r\to0$.
 
-There are also boundary conditions for the wave function at $r=\infty$. If we are interested only in `closed' states, i.e.\ states for which the particle does not go off to infinity, we must restrict the integral to infinity $\int^\infty|\chi(r)|^2\,dr$ to be convergent. These closed states, however, are not the only ones that are physically permissible, as we can also have states in which the particle arrives from infinity, is scattered by the central field of force, and goes off to infinity again. For these states the wave function may remain finite as $r\to\infty$. Such states will be dealt with in Chapter VIII under the heading of collision problems. In any case the wave function must not tend to infinity as $r\to\infty$, or it will represent a state that has no physical meaning.
+There are also boundary conditions for the wave function at $r=\infty$. If we are interested only in `closed' states, i.e.\ states for which the particle does not go off to infinity, we must restrict the integral to infinity $\int\limits^\infty|\chi(r)|^2\,dr$ to be convergent. These closed states, however, are not the only ones that are physically permissible, as we can also have states in which the particle arrives from infinity, is scattered by the central field of force, and goes off to infinity again. For these states the wave function may remain finite as $r\to\infty$. Such states will be dealt with in Chapter VIII under the heading of collision problems. In any case the wave function must not tend to infinity as $r\to\infty$, or it will represent a state that has no physical meaning.
 
 \sect{39}{Energy-levels of the hydrogen atom}
 The above analysis may be applied to the problem of the hydrogen atom with neglect of relativistic mechanics and the spin of the
@@ -833,7 +833,7 @@ and is thus a condition for the energy-level $H'$. Since $s$ may be any positive
 \origpage{159}%
 values for a component of angular momentum, which latter multiplicity occurs with any central field of force. The $n$ multiplicity occurs only with an inverse square law of force and even then is removed when one takes relativistic mechanics into account, as will be found in Chapter XI. The solution $\chi_0$ of \er{73} when $H'$ satisfies \er{80} tends to zero exponentially as $r\to\infty$ and thus represents a closed state (corresponding to an elliptic orbit in Bohr's theory).
 
-For any positive values of $H'$, $a$ given by \er{75} will be pure imaginary. The series \er{77}, which is like the series \er{79} for large $r$, will now have a sum that remains finite as $r\to\infty$. Thus $\chi_0$ given by \er{74} will now remain finite as $r\to\infty$ and will therefore be a permissible solution of \er{73}, giving a wave function $\psi$ that tends to zero according to the law $r^{-1}$ as $r\to\infty$. Hence in addition to the discrete set of negative energy-levels \er{80}, all positive energy-levels are allowed. The states of positive energy are not closed, since for them the integral to infinity $\int^\infty|\chi_0|^2\,dr$ does not converge. (These states correspond to the hyperbolic orbits of Bohr's theory.)
+For any positive values of $H'$, $a$ given by \er{75} will be pure imaginary. The series \er{77}, which is like the series \er{79} for large $r$, will now have a sum that remains finite as $r\to\infty$. Thus $\chi_0$ given by \er{74} will now remain finite as $r\to\infty$ and will therefore be a permissible solution of \er{73}, giving a wave function $\psi$ that tends to zero according to the law $r^{-1}$ as $r\to\infty$. Hence in addition to the discrete set of negative energy-levels \er{80}, all positive energy-levels are allowed. The states of positive energy are not closed, since for them the integral to infinity $\int\limits^\infty|\chi_0|^2\,dr$ does not converge. (These states correspond to the hyperbolic orbits of Bohr's theory.)
 
 \sect{40}{Selection rules}
 If a dynamical system is set up in a certain stationary state, it will remain in that stationary state so long as it is not acted upon by outside forces. Any atomic system in practice, however, frequently gets acted upon by external electromagnetic fields, under whose influence it is liable to cease to be in one stationary state and to make a transition to another. The theory of such transitions will be developed in \S\S\,44 and~45. A result of this theory is that, to a high degree of accuracy, transitions between two states cannot occur under the influence of electromagnetic radiation if, in a Heisenberg representation with these two stationary states as two of the basic states, the matrix element, referring to these two states, of the representative of the total electric displacement $\vect{D}$ of the system vanishes. Now it happens for many atomic systems that the great majority of the matrix elements of $\vect{D}$ in a Heisenberg representation do vanish, and hence there are severe limitations on the possibilities for transitions. The rules that express these limitations are called \emph{selection rules}.

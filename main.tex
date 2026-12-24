@@ -15,6 +15,7 @@
 \usepackage{array}
 \usepackage{enumitem}
 \usepackage{needspace}
+\usepackage{multicol}  % the index is in two columns
 \usepackage{titlesec}
 \usepackage{fancyhdr}
 \usepackage[perpage,symbol*]{footmisc}
@@ -69,12 +70,13 @@
 \makeatletter
 \newcommand{\tocnumdot}{\let\oldnumberline\numberline
   \def\numberline##1{\oldnumberline{##1.}}}
-\renewcommand*\l@section[2]{{\tocnumdot\@dottedtocline{1}{2.6em}{2.4em}{#1}{#2}}}
+% A chapter is not broken over two pages in the contents.
+\renewcommand*\l@section[2]{\nobreak{\tocnumdot\@dottedtocline{1}{2.9em}{2.4em}{#1}{#2}}}
 \renewcommand*\l@chapter[2]{\ifnum\c@tocdepth>\m@ne
   \addpenalty{-\@highpenalty}\vskip .8em plus 1pt
-  {\tocnumdot\setlength\@tempdima{2.6em}\parindent\z@\rightskip\@pnumwidth\parfillskip-\@pnumwidth
+  {\tocnumdot\setlength\@tempdima{2.9em}\parindent\z@\rightskip\@pnumwidth\parfillskip-\@pnumwidth
    \leavevmode\advance\leftskip\@tempdima\hskip-\leftskip
-   \MakeUppercase{#1}\nobreak\hfil\nobreak\hb@xt@\@pnumwidth{\hss #2}\par\penalty\@highpenalty}\fi}
+   \MakeUppercase{#1}\nobreak\hfil\nobreak\hb@xt@\@pnumwidth{\hss #2}\par\nobreak}\fi}
 \makeatother
 % \sect{7}{Linear operators}: section with the number of the book, labelled sec:7.
 % \sect[The action principle]{32}{The action principle\fn{...}} for a title with a footnote.
@@ -89,8 +91,12 @@
 %   \er{7}        "(7)", an equation of the same chapter
 %   \er[III]{40}  "(40)", an equation of Chapter III (the book writes "(40) of § 17")
 %   \sr{17}       "§ 17"; a link once that section has been transcribed
-\newcommand{\eqn}[1]{\tag{#1}\label{eq:\thechapter.#1}}
-\NewDocumentCommand{\er}{O{\thechapter}m}{\textup{(\hyperref[eq:#1.#2]{#2})}}
+\ExplSyntaxOn
+\NewDocumentCommand{\eqnumber}{m}{% prints 17' with a true prime
+  \tl_set:Nn \l_tmpa_tl {#1} \tl_replace_all:Nnn \l_tmpa_tl {'} {\ensuremath{{}^{\prime}}} \tl_use:N \l_tmpa_tl}
+\ExplSyntaxOff
+\newcommand{\eqn}[1]{\tag{\eqnumber{#1}}\label{eq:\thechapter.#1}}
+\NewDocumentCommand{\er}{O{\thechapter}m}{\textup{(\hyperref[eq:#1.#2]{\eqnumber{#2}})}}
 \makeatletter
 \newcommand{\sr}[1]{\@ifundefined{r@sec:#1}{\S\,#1}{\hyperref[sec:#1]{\S\,#1}}}
 \makeatother
@@ -132,6 +138,26 @@
 % Anchors at the folios of the printed edition.
 \newcommand{\origpage}[1]{\hypertarget{original.#1}{}}
 
+% ---------- Prefaces and index ----------
+% \preface{title}{running head} opens a preface on a new page.
+\newcommand{\prefacetitle}[1]{{\centering\Large #1\par}\vspace{16pt}\nopagebreak}
+\newcommand{\preface}[2]{\clearpage\thispagestyle{plain}\markboth{\MakeUppercase{#2}}{}%
+  \pdfbookmark[0]{#2}{#2}\vspace*{30pt}\prefacetitle{#1}}
+% \signed{11 \emph{May} 1957}: initials, place and date.
+\newcommand{\signed}[1]{\par\nopagebreak\vspace{.6ex}{\raggedleft P.~A.~M.~D.\hspace*{2em}\par}\nopagebreak
+  \vspace{.6ex}\noindent{\small\begin{tabular}{@{}c@{}}ST.\ JOHN'S COLLEGE, CAMBRIDGE\\ #1\end{tabular}}\par}
+% The index: hanging lines in two columns with a rule between them.
+\newenvironment{bookindex}{\clearpage\phantomsection\addcontentsline{toc}{chapter}{Index}%
+  \thispagestyle{plain}\markboth{INDEX}{}%
+  \setlength{\columnseprule}{.4pt}\setlength{\columnsep}{2.4em}%
+  {\centering\Large INDEX\par}\vspace{10pt}%
+  {\small\noindent\emph{Transcription note.} The numbers are the pages of the printed edition; in the
+   PDF each is linked to the place where that page begins.\par}%
+  \begin{multicols}{2}%
+  \small\setlength{\parindent}{0pt}\raggedright\microtypesetup{protrusion=false}
+  \def\item{\par\hangindent 1.5em }\def\indexspace{\par\vspace{.8ex plus .3ex}}}%
+  {\end{multicols}}
+
 \hypersetup{pdftitle={The Principles of Quantum Mechanics},pdfauthor={P. A. M. Dirac}}
 
 \begin{document}
@@ -150,7 +176,15 @@
   \end{tikzpicture}%
   \null\clearpage}
 \coverpage{cover/the-principles-of-quantum-mechanics-cover.pdf}
-\thispagestyle{empty}\null\clearpage
+% The series page of the book (scanned PDF p. 3) stands on the back of the cover.
+\thispagestyle{empty}
+\begin{center}
+  \vspace*{1cm}
+  THE\\[.6ex] {\Large INTERNATIONAL SERIES}\\[.6ex] OF\\[.6ex] {\Large MONOGRAPHS ON PHYSICS}\\[2ex]
+  {\footnotesize GENERAL EDITORS}\\[.6ex]
+  J.~BIRMAN, S.~F.~EDWARDS, R.~H.~FRIEND\\ C.~H.~LLEWELLYN SMITH, M.~REES, G.~VENEZIANO
+\end{center}
+\clearpage
 \hypersetup{pageanchor=true}
 \begin{titlepage}
   \centering
@@ -172,7 +206,11 @@
    the text follows the revised fourth edition, re-set on A4.\par}
 \end{titlepage}
 
+% The imprint is on the back of the title page, as in the book; the prefaces begin on p. v.
 \setcounter{page}{4}
+\input{imprint}
+\input{prefaces}
+\clearpage
 \markboth{CONTENTS}{}
 \tableofcontents
 \clearpage
@@ -185,12 +223,18 @@
 \input{chapter3}
 \input{chapter4}
 \input{chapter5}
-% \input{chapter6}
-% \input{chapter7}
-% \input{chapter8}
-% \input{chapter9}
-% \input{chapter10}
-% \input{chapter11}
-% \input{chapter12}
+\input{chapter6}
+\input{chapter7}
+\input{chapter8}
+\input{chapter9}
+\input{chapter10}
+\input{chapter11}
+\input{chapter12}
+
+% ================= Back matter =================
+\backmatter
+\pagestyle{front}
+\input{index}
+\input{backcover}
 
 \end{document}

@@ -1,0 +1,1267 @@
+% Source PDF 290
+\chapter{Quantum Electrodynamics}
+\origpage{276}%
+\shorthead{The electromagnetic field}
+\sect{74}{The electromagnetic field in the absence of matter}
+\lead{The} theory of radiation that was set up in Chapter X involved some approximations in its handling of the interaction of the radiation with matter. The object of the present chapter is to remove these approximations and get, as far as possible, an accurate theory of the electromagnetic field interacting with matter, subject to the limitation that the matter consists only of electrons and positrons. Too little is known about other forms of matter, protons, neutrons, etc., for one to attempt at the present time to get an accurate theory of their interaction with the electromagnetic field. But there exists a precise theory of electrons and positrons, as given in the preceding chapter, which one can use for building up a precise theory of the interaction of the electromagnetic field with this form of matter. The theory must bring in the interaction of the electrons and positrons with one another, through their Coulomb forces, as well as their interaction with electromagnetic radiation, and it must, of course, conform to special relativity. For brevity in this chapter we shall take $c = 1$.
+
+We must first consider the electromagnetic field without interaction with matter. Now in \sr{63} we set up first a treatment of the field of radiation without interaction of matter. Dynamical variables were there introduced to describe the field, commutation relations were established for them, and a Hamiltonian was found which made them vary correctly with the time. No approximations were made in this piece of work. The resulting theory would therefore be a satisfactory, exact theory of radiation without interaction with matter, were it not for one feature in it, namely our taking the scalar potential to be zero. This feature spoils the relativistic form of the theory and makes it unsuitable as a starting-point from which to develop a precise theory of the electromagnetic field in interaction with matter.
+
+We must therefore extend the treatment of \sr{63} by leaving $A_0$ general and bringing it into the work along with the other potentials $A_1$, $A_2$, $A_3$. Thus we shall have the four $A_\mu$ and they will satisfy, as the generalization of \er[X]{62} of \sr{63},
+\begin{gather}
+\Box A_\mu = 0, \eqn{1}\\
+\partial A_\mu/\partial x_\mu = 0. \eqn{2}
+\end{gather}
+% Source PDF 291
+\origpage{277}%
+For the present we shall ignore the second of these equations and work only from the first.
+
+Equation \er{1} shows that each $A_\mu$ can be resolved into waves travelling with the velocity of light. Thus, corresponding to equation \er[X]{63} of \sr{63},
+\begin{equation}
+A_\mu(x) = \int (A^c_{\mu\vect{k}}\,e^{ik.x}+\cc{A}^c_{\mu\vect{k}}\,e^{-ik.x})\,d^3k,
+\eqn{3}
+\end{equation}
+where $k.x$ denotes the four-dimensional scalar product
+\[
+k.x = k_0x_0-(\vect{k},\vect{x}),
+\]
+$k_\nu$ being the 4-vector whose space components are the same as the components of the three-dimensional vector $\vect{k}$ of \sr{63} and whose time component $k_0 = |\vect{k}|$, and $d^3k$ denotes $dk_1\,dk_2\,dk_3$, as in \sr{63}. The index $c$ in the coefficients $A^c_{\mu\vect{k}}$ indicates that they are constant in time. We shall later introduce some other Fourier coefficients $A_{\mu\vect{k}}$, not constant in time, which must be distinguished from the present ones.
+
+The Fourier component $A^c_{\mu\vect{k}}$ has a part $A^c_{0\vect{k}}$ coming from $A_0(x)$ and a part $A^c_{r\vect{k}}$ ($r = 1, 2, 3$) which is a three-dimensional vector. The latter can be decomposed into two parts, a longitudinal part lying in the direction of $\vect{k}$, the direction of motion of the waves, and a transverse part perpendicular to $\vect{k}$. The longitudinal part is $k_rk_s/k_0^2\,.\,A^c_{s\vect{k}}$. The transverse part is
+\begin{equation}
+(\delta_{rs}-k_rk_s/k_0^2)A^c_{s\vect{k}} = \mathcal{A}^c_{r\vect{k}},
+\eqn{4}
+\end{equation}
+say. It satisfies
+\begin{equation}
+k_r\mathcal{A}^c_{r\vect{k}} = 0.
+\eqn{5}
+\end{equation}
+
+It is known from the Maxwell theory of light that only the transverse part is effective for giving electromagnetic radiation. Chapter X dealt only with this transverse part, the $A_{r\vect{k}}$ of \sr{63} being the same as the present $\mathcal{A}^c_{r\vect{k}}$ and equation \er[X]{65} of \sr{63} corresponding to the present equation \er{5}. Nevertheless, the longitudinal part cannot be neglected in a complete theory of electrodynamics because of its connexion with the Coulomb forces, as will show up later.
+
+We can now decompose the three-dimensional vector $A_r(x)$ into two parts, a transverse part and a longitudinal part. The former is
+\[
+\mathcal{A}_r(x) = \int (\mathcal{A}^c_{r\vect{k}}\,e^{ik.x}+\cc{\mathcal{A}}^c_{r\vect{k}}\,e^{-ik.x})\,d^3k
+\]
+and satisfies
+\begin{equation}
+\partial\mathcal{A}_r(x)/\partial x_r = 0.
+\eqn{6}
+\end{equation}
+The longitudinal part may be expressed as the gradient $\partial V/\partial x_r$ of a scalar $V$ given by
+\begin{equation}
+V = i\int k_s/k_0^2\,.\,(A^c_{s\vect{k}}\,e^{ik.x}-\cc{A}^c_{s\vect{k}}\,e^{-ik.x})\,d^3k.
+\eqn{7}
+\end{equation}
+Thus
+\begin{equation}
+A_r = \mathcal{A}_r+\partial V/\partial x_r.
+\eqn{8}
+\end{equation}
+% Source PDF 292
+\origpage{278}%
+The magnetic field is determined by the transverse part of $A_r$,
+\[
+\bvec{\mathcal{H}} = \curl\vect{A} = \curl\bvec{\mathcal{A}}.
+\]
+
+It is convenient to count $A_0(x)$ as longitudinal, so that the complete potentials $A_\mu(x)$ are separated into a transverse part $\mathcal{A}_r(x)$ and a longitudinal part $A_0$, $\partial V/\partial x_r$. This separation, of course, refers to a particular Lorentz frame of reference and must not be used when one wants to keep one's equations in a relativistic form.
+
+Each Fourier coefficient $A^c_{\mu\vect{k}}$ occurs in \er{3} combined with the time factor $e^{ik_0x_0}$. The product
+\begin{equation}
+A^c_{\mu\vect{k}}\,e^{ik_0x_0} = A_{\mu\vect{k}}
+\eqn{9}
+\end{equation}
+say, forms a Hamiltonian dynamical variable in classical mechanics and a Heisenberg dynamical variable in quantum mechanics, like the the\ednote{Printed `like the the'; one `the' is superfluous.} $\vect{A}_{\vect{k}\vect{l}t}$ of \sr{63}.
+
+The work of \sr{63} gives us the P.B.\ relations for the transverse part of $A_{\mu\vect{k}}$. To connect up with it, we pass over to discrete $\vect{k}$-values in three-dimensional $\vect{k}$-space and take, for example, a particular discrete $\vect{k}$-value for which $k_1 = k_2 = 0$, $k_3 = k_0 > 0$. Then the polarization variable $\vect{l}$ can take on two values referring to the two directions 1 and 2 and equation \er[X]{73} of \sr{63} gives, with the help of the commutation relations for the $\eta$'s and $\cc{\eta}$'s, equations \er[X]{11} of \sr{60},
+\begin{equation}
+[\cc{A}_{1\vect{k}},A_{1\vect{k}}] = [\cc{A}_{2\vect{k}},A_{2\vect{k}}] = -is_{\vect{k}}/4\pi^2k_0.
+\eqn{10}
+\end{equation}
+The work of \sr{63} gives us no information about $A_{3\vect{k}}$ and $A_{0\vect{k}}$.
+
+However, we can now obtain the P.B.\ relations for $A_{3\vect{k}}$ and $A_{0\vect{k}}$ from the theory of relativity. Equations \er{10} have to be built up into a relativistic set and the only simple way of doing so is by adding to them the two further equations
+\begin{equation}
+[\cc{A}_{3\vect{k}},A_{3\vect{k}}] = -[\cc{A}_{0\vect{k}},A_{0\vect{k}}] = -is_{\vect{k}}/4\pi^2k_0,
+\eqn{11}
+\end{equation}
+so that the four equations \er{10} and \er{11}, together with the conditions that $\cc{A}_{\mu\vect{k}}$ and $A_{\nu\vect{k}}$ commute for $\mu \neq \nu$ (as they must do since they refer to different degrees of freedom), combine to form the single tensor equation
+\begin{equation}
+[\cc{A}_{\mu\vect{k}},A_{\nu\vect{k}}] = ig_{\mu\nu}s_{\vect{k}}/4\pi^2k_0.
+\eqn{12}
+\end{equation}
+We get in this way the P.B.\ relations for all the dynamical variables. Equation \er{12} can be extended to
+\begin{equation}
+[\cc{A}_{\mu\vect{k}},A_{\nu\vect{k}'}] = ig_{\mu\nu}s_{\vect{k}}\delta_{\vect{k}\vect{k}'}/4\pi^2k_0.
+\eqn{13}
+\end{equation}
+
+Let us now return to continuous $\vect{k}$-values. To convert $\delta_{\vect{k}\vect{k}'}$ to continuous
+% Source PDF 293
+\origpage{279}%
+$\vect{k}$-values we note that, for a general function $f(\vect{k})$ in three-dimensional $\vect{k}$-space,
+\begin{equation}
+\sum_{\vect{k}} f(\vect{k})\,\delta_{\vect{k}\vect{k}'} = f(\vect{k}') = \int f(\vect{k})\,\delta(\vect{k}-\vect{k}')\,d^3k,
+\eqn{14}
+\end{equation}
+where $\delta(\vect{k}-\vect{k}')$ is the three-dimensional $\delta$ function
+\[
+\delta(\vect{k}-\vect{k}') = \delta(k_1-k_1')\delta(k_2-k_2')\delta(k_3-k_3').
+\]
+In order that \er{14} may conform to the standard formula connecting sums and integrals, equation \er[X]{52} of \sr{62}, we must have
+\begin{equation}
+s_{\vect{k}}\,\delta_{\vect{k}\vect{k}'} = \delta(\vect{k}-\vect{k}').
+\eqn{15}
+\end{equation}
+Thus \er{13} goes over to
+\begin{equation}
+[\cc{A}_{\mu\vect{k}},A_{\nu\vect{k}'}] = ig_{\mu\nu}/4\pi^2k_0\,.\,\delta(\vect{k}-\vect{k}').
+\eqn{16}
+\end{equation}
+This equation, together with the equations
+\begin{equation}
+[A_{\mu\vect{k}},A_{\nu\vect{k}'}] = [\cc{A}_{\mu\vect{k}},\cc{A}_{\nu\vect{k}'}] = 0,
+\eqn{17}
+\end{equation}
+provide the P.B.\ relations in the theory with continuous $\vect{k}$-values. It should be noted that these P.B.\ relations remain valid if we replace $A_{\mu\vect{k}}$, $\cc{A}_{\nu\vect{k}}$ by $A^c_{\mu\vect{k}}$, $\cc{A}^c_{\nu\vect{k}}$. The same P.B.\ relations apply to the constant Fourier coefficients $\cc{A}^c_{\mu\vect{k}}$, $A^c_{\nu\vect{k}}$.
+
+We must now obtain a Hamiltonian which makes each dynamical variable $A_{\mu\vect{k}}$ vary with the time $t = x_0$ in the Heisenberg picture according to the law \er{9} with $A^c_{\mu\vect{k}}$ constant. Calling this Hamiltonian $H_F$, we require
+\begin{equation}
+[A_{\mu\vect{k}},H_F] = dA_{\mu\vect{k}}/dx_0 = ik_0A_{\mu\vect{k}}.
+\eqn{18}
+\end{equation}
+It is easily seen that this is satisfied by
+\begin{equation}
+H_F = -4\pi^2\int k_0^2A_{\mu\vect{k}}\cc{A}^\mu{}_{\vect{k}}\,d^3k.
+\eqn{19}
+\end{equation}
+We therefore take \er{19}, with the possible addition of an arbitrary numerical term not involving any dynamical variables, as the Hamiltonian for the electromagnetic field in the absence of matter.
+
+In \sr{63} we used our knowledge of the transverse part of the Hamiltonian to obtain the P.B.s of the transverse variables. We have now applied the reverse procedure to the longitudinal variables, using our knowledge of their P.B.s, obtained by a relativistic argument, to find the part of the Hamiltonian that refers to them so as to get agreement with \er{18}.
+
+If we write out the Hamiltonian \er{19} it appears as
+\[
+H_F = 4\pi^2\int k_0^2(A_{1\vect{k}}\cc{A}_{1\vect{k}}+A_{2\vect{k}}\cc{A}_{2\vect{k}}+A_{3\vect{k}}\cc{A}_{3\vect{k}}-A_{0\vect{k}}\cc{A}_{0\vect{k}})\,d^3k.
+\]
+% Source PDF 294
+\origpage{280}%
+The first three terms of the integrand here have a transverse part which is just equal to the transverse energy given by \er[X]{71} of \sr{63}. The last term of the integrand, which is the part of $H_F$ referring to the scalar potential $A_0$, appears with a minus sign. This minus sign is demanded by relativity and means that the dynamical system formed by the variables $A_{0\vect{k}}$, $\cc{A}_{0\vect{k}}$ is a \emph{harmonic oscillator of negative energy}. It is rather surprising that such an unphysical idea as negative energy should appear in the theory in this way. We shall see in \sr{77} that the negative energy associated with the degrees of freedom connected with $A_0$ is always compensated by the positive energy associated with the other longitudinal degrees of freedom, so that it never shows up in practice.
+
+\sect{75}{Relativistic form of the quantum conditions}
+The theory of the preceding section has relativistic field equations, namely equations \er{1}. To establish that the theory is fully relativistic we must show further that the P.B.\ relations are relativistic. This is not at all evident from the form \er{16} in which they are written in terms of Fourier components. We shall obtain a relativistic form for the P.B.s by working out $[A_\mu(x),A_\nu(x')]$ with $x$ and $x'$ any two points in space-time. We must first, however, study a certain invariant singular function that exists in space-time.
+
+The function $\delta(x_\mu x^\mu)$ is evidently Lorentz invariant. It vanishes everywhere except on the light-cone with the origin as vertex, i.e.\ the three-dimensional space $x_\mu x^\mu = 0$. This light-cone consists of two distinct parts, a \emph{future part}, for which $x_0 > 0$, and a \emph{past part}, for which $x_0 < 0$. The function which equals $\delta(x_\mu x^\mu)$ on the future part of the light-cone and $-\delta(x_\mu x^\mu)$ on the past part of the light-cone is also Lorentz invariant. This function, equal to $\delta(x_\mu x^\mu)x_0/|x_0|$, plays an important role in the dynamical theory of fields, so we introduce a special notation for it. We define
+\begin{equation}
+\Delta(x) = 2\delta(x_\mu x^\mu)x_0/|x_0|.
+\eqn{20}
+\end{equation}
+This definition gives a meaning to the function $\Delta$ applied to any 4-vector. With the help of \er[III]{9} of \sr{15}, we can express $\delta(x_\mu x^\mu)$ in the form
+\begin{equation}
+\delta(x_\mu x^\mu) = \half|\vect{x}|^{-1}\{\delta(x_0-|\vect{x}|)+\delta(x_0+|\vect{x}|)\},
+\eqn{21}
+\end{equation}
+$|\vect{x}|$ being the length of the three-dimensional part of $x_\mu$, and then $\Delta(x)$ takes the form
+\begin{equation}
+\Delta(x) = |\vect{x}|^{-1}\{\delta(x_0-|\vect{x}|)-\delta(x_0+|\vect{x}|)\}.
+\eqn{22}
+\end{equation}
+% Source PDF 295
+\origpage{281}%
+$\Delta(x)$ is defined to have the value zero at the origin, and evidently $\Delta(-x) = -\Delta(x)$.
+
+Let us make a Fourier analysis of $\Delta(x)$. Using $d^4x$ to denote $dx_0\,dx_1\,dx_2\,dx_3$ and $d^3x$ to denote $dx_1\,dx_2\,dx_3$ we have, for any 4-vector $k_\mu$,
+\begin{align*}
+\int \Delta(x)e^{ik.x}\,d^4x
+&= \int |\vect{x}|^{-1}\{\delta(x_0-|\vect{x}|)-\delta(x_0+|\vect{x}|)\}e^{i[k_0x_0-(\vect{k}\vect{x})]}\,d^4x\\
+&= \int |\vect{x}|^{-1}\{e^{ik_0|\vect{x}|}-e^{-ik_0|\vect{x}|}\}e^{-i(\vect{k}\vect{x})}\,d^3x.
+\end{align*}
+By introducing polar coordinates $|\vect{x}|$, $\theta$, $\phi$ in the three-dimensional $x_1x_2x_3$ space, with the direction of the three-dimensional part of $k_\mu$ as pole, we get
+\begin{align}
+\int \Delta(x)e^{ik.x}\,d^4x
+&= \iiint \{e^{ik_0|\vect{x}|}-e^{-ik_0|\vect{x}|}\}e^{-i|\vect{k}||\vect{x}|\cos\theta}\,|\vect{x}|\sin\theta\,d\theta\,d\phi\,d|\vect{x}| \notag\\
+&= 2\pi\int_0^\infty \{e^{ik_0|\vect{x}|}-e^{-ik_0|\vect{x}|}\}\,d|\vect{x}|\int_0^\pi e^{-i|\vect{k}||\vect{x}|\cos\theta}\,|\vect{x}|\sin\theta\,d\theta \notag\\
+&= 2\pi i|\vect{k}|^{-1}\int_0^\infty \{e^{ik_0|\vect{x}|}-e^{-ik_0|\vect{x}|}\}\,d|\vect{x}|\,\{e^{-i|\vect{k}||\vect{x}|}-e^{i|\vect{k}||\vect{x}|}\} \notag\\
+&= 2\pi i|\vect{k}|^{-1}\int_{-\infty}^\infty \{e^{i(k_0-|\vect{k}|)a}-e^{i(k_0+|\vect{k}|)a}\}\,da \notag\\
+&= 4\pi^2i|\vect{k}|^{-1}\{\delta(k_0-|\vect{k}|)-\delta(k_0+|\vect{k}|)\} \notag\\
+&= 4\pi^2i\Delta(k). \eqn{23}
+\end{align}
+Thus the Fourier analysis gives the same function again, with the coefficient $4\pi^2i$. Interchanging $k$ and $x$ in \er{23}, we get
+\begin{equation}
+\Delta(x) = -i/4\pi^2\,.\int \Delta(k)e^{ik.x}\,d^4k.
+\eqn{24}
+\end{equation}
+
+Some of the important properties of $\Delta(x)$ can easily be deduced from its Fourier resolution. In the first place equation \er{24} shows that $\Delta(x)$ can be resolved into waves all travelling with the velocity of light. To get an equation for this result we apply the operator $\Box$ to both sides of \er{24}, thus
+\[
+\Box\Delta(x) = -i/4\pi^2\,.\int \Delta(k)\Box e^{ik.x}\,d^4k = i/4\pi^2\,.\int k_\mu k^\mu\Delta(k)e^{ik.x}\,d^4k.
+\]
+Now $k_\mu k^\mu\Delta(k) = 0$, and hence
+\begin{equation}
+\Box\Delta(x) = 0.
+\eqn{25}
+\end{equation}
+This equation holds throughout space-time. We can give a meaning to $\Box\Delta(x)$ at a point where $\Delta(x)$ is singular by taking the integral
+% Source PDF 296
+\origpage{282}%
+of $\Box\Delta(x)$ over a small four-dimensional space surrounding the point and transforming it to a three-dimensional surface integral by Gauss's theorem. Equation \er{25} informs us that the three-dimensional surface integral always vanishes.
+
+The function $\Delta(x)$ vanishes all over the three-dimensional surface $x_0 = 0$. Let us determine the value of $\partial\Delta(x)/\partial x_0$ on this surface. It evidently vanishes everywhere except at the point $x_1 = x_2 = x_3 = 0$, where it has a singularity which can be evaluated as follows. Differentiating both sides of \er{24} with respect to $x_0$, we get
+\begin{align*}
+\partial\Delta(x)/\partial x_0
+&= 1/4\pi^2\,.\int k_0\Delta(k)e^{ik.x}\,d^4k\\
+&= 1/4\pi^2\,.\int k_0|\vect{k}|^{-1}\{\delta(k_0-|\vect{k}|)-\delta(k_0+|\vect{k}|)\}e^{ik.x}\,d^4k\\
+&= 1/4\pi^2\,.\int \{\delta(k_0-|\vect{k}|)+\delta(k_0+|\vect{k}|)\}e^{ik.x}\,d^4k.
+\end{align*}
+Putting $x_0 = 0$ on both sides here, we get
+\begin{align}
+[\partial\Delta(x)/\partial x_0]_{x_0=0}
+&= 1/4\pi^2\,.\int \{\delta(k_0-|\vect{k}|)+\delta(k_0+|\vect{k}|)\}e^{-i(\vect{k}\vect{x})}\,d^4k \notag\\
+&= 1/2\pi^2\,.\int e^{-i(\vect{k}\vect{x})}\,d^3k \notag\\
+&= 4\pi\,\delta(x_1)\delta(x_2)\delta(x_3) = 4\pi\,\delta(\vect{x}). \eqn{26}
+\end{align}
+Thus the ordinary $\delta$ singularity, with the coefficient $4\pi$, appears at the point $x_1 = x_2 = x_3 = 0$.
+
+Let us now evaluate $[A_\mu(x),A_\nu(x')]$. We have from \er{3}, \er{16}, and \er{17}
+\begin{align}
+[A_\mu(x),A_\nu(x')]
+&= \iint [A_{\mu\vect{k}}\,e^{ik.x}+\cc{A}_{\mu\vect{k}}\,e^{-ik.x},A_{\nu\vect{k}'}\,e^{ik'.x'}+\cc{A}_{\nu\vect{k}'}\,e^{-ik'.x'}]\,d^3k\,d^3k' \notag\\
+&= ig_{\mu\nu}/4\pi^2\,.\iint k_0^{-1}\{e^{-ik.x}e^{ik'.x'}-e^{ik.x}e^{-ik'.x'}\}\,\delta(\vect{k}-\vect{k}')\,d^3k\,d^3k' \notag\\
+&= ig_{\mu\nu}/4\pi^2\,.\int k_0^{-1}\{e^{-ik.(x-x')}-e^{ik.(x-x')}\}\,d^3k. \eqn{27}
+\end{align}
+The $k_0$ here is defined to be equal to $|\vect{k}|$ and is thus always positive. By putting $-\vect{k}$ for $\vect{k}$ in the second part of the integrand, one finds that \er{27} is equal to the four-dimensional integral
+\begin{multline*}
+ig_{\mu\nu}/4\pi^2\,.\int |\vect{k}|^{-1}\{\delta(k_0-|\vect{k}|)-\delta(k_0+|\vect{k}|)\}e^{-ik.(x-x')}\,d^4k\\
+= ig_{\mu\nu}/4\pi^2\,.\int \Delta(k)e^{-ik.(x-x')}\,d^4k,
+\end{multline*}
+in which $k_0$ takes on all values, negative as well as positive. Evaluating this with the help of \er{24}, we get finally
+\begin{equation}
+[A_\mu(x),A_\nu(x')] = g_{\mu\nu}\Delta(x-x'),
+\eqn{28}
+\end{equation}
+% Source PDF 297
+\origpage{283}%
+a result which shows that the P.B.\ relations are invariant under Lorentz transformations.
+
+The formula \er{28} means that the potentials at two points in space-time always commute unless the line joining the two points is a null line, i.e.\ the track of a light-ray. The formula is consistent with the field equations $\Box A_\mu(x) = 0$, because $\Box$ applied to the right-hand side gives zero, from \er{25}.
+
+\shorthead{The Schrödinger dynamical variables}
+\sect{76}{The dynamical variables at one time}
+As a basis for a theory with interaction we must use the dynamical variables at one time. The relationships between the dynamical variables at one time (i.e.\ their P.B.s) are not affected by the introduction of interaction. On the other hand the relationships between the dynamical variables at different times (comprising the field equations as well as the P.B.s of variables at different times) are very much affected by the interaction. The dynamical variables at one time form a non-relativistic concept, but a very important concept in Hamiltonian theory.
+
+For the case of the electromagnetic field the independent dynamical variables at one time are $A_\mu$ and $\partial A_\mu/\partial x_0$ for all values of $x_1$, $x_2$, $x_3$ for the given $x_0$. The higher time derivatives $\partial^2A_\mu/\partial x_0^2$,\ldots, are not independent. Let us put
+\begin{equation}
+B_\mu = \pd{A_\mu}{x_0}.
+\eqn{29}
+\end{equation}
+Then we have $A_{\mu\vect{x}}$, $B_{\mu\vect{x}}$, with the suffix $\vect{x}$ denoting $x_1$, $x_2$, $x_3$, as the dynamical variables at one time.
+
+The Fourier resolution of these variables is, from \er{3} and \er{9},
+\begin{equation}
+\begin{braced}
+A_{\mu\vect{x}} = \int (A_{\mu\vect{k}}+\cc{A}_{\mu-\vect{k}})e^{-i(\vect{k}\vect{x})}\,d^3k\\
+B_{\mu\vect{x}} = i\int k_0(A_{\mu\vect{k}}-\cc{A}_{\mu-\vect{k}})e^{-i(\vect{k}\vect{x})}\,d^3k
+\end{braced}.
+\eqn{30}
+\end{equation}
+We may reverse the Fourier transformation and express $A_{\mu\vect{k}}+\cc{A}_{\mu-\vect{k}}$ and $A_{\mu\vect{k}}-\cc{A}_{\mu-\vect{k}}$ in terms of $A_{\mu\vect{x}}$ and $B_{\mu\vect{x}}$ respectively. Thus $A_{\mu\vect{k}}$ and $\cc{A}_{\mu\vect{k}}$ are determined by $A_{\mu\vect{x}}$, $B_{\mu\vect{x}}$ for all $\vect{x}$ (at a given $x_0$). The equations connecting $A_{\mu\vect{k}}$, $\cc{A}_{\mu\vect{k}}$ with $A_{\mu\vect{x}}$, $B_{\mu\vect{x}}$ do not involve the time explicitly. Thus the $A_{\mu\vect{k}}$, $\cc{A}_{\mu\vect{k}}$ form an alternative set of one-time dynamical variables, on the same footing as the $A_{\mu\vect{x}}$, $B_{\mu\vect{x}}$.
+
+When we work with the variables $A_{\mu\vect{x}}$, $B_{\mu\vect{x}}$ we shall need to know
+% Source PDF 298
+\origpage{284}%
+their P.B.\ relations. These may be obtained either from the Fourier expansions \er{30} together with \er{16} and \er{17} or from the general P.B.\ relation \er{28}. The latter gives the required results more quickly. Putting $x_0' = x_0$ in \er{28}, we get
+\begin{equation}
+[A_{\mu\vect{x}},A_{\nu\vect{x}'}] = 0.
+\eqn{31}
+\end{equation}
+Differentiating \er{28} with respect to $x_0$ and then putting $x_0' = x_0$, we get, with the help of \er{26},
+\begin{equation}
+[B_{\mu\vect{x}},A_{\nu\vect{x}'}] = 4\pi g_{\mu\nu}\,\delta(\vect{x}-\vect{x}').
+\eqn{32}
+\end{equation}
+Differentiating \er{28} with respect to both $x_0$ and $x_0'$ and then putting $x_0' = x_0$, we get
+\begin{equation}
+[B_{\mu\vect{x}},B_{\nu\vect{x}'}] = 0,
+\eqn{33}
+\end{equation}
+since $\partial^2\Delta(x)/\partial x_0^2 = 0$ for $x_0 = 0$. Equations \er{31}, \er{32}, and \er{33} give all the P.B.\ relations between the $A_{\mu\vect{x}}$, $B_{\mu\vect{x}}$ variables. They show that, apart from numerical coefficients, the $A_{\mu\vect{x}}$ can be looked upon as a set of dynamical coordinates and the $B_{\mu\vect{x}}$ as their conjugate momenta, there being a $\delta$ function on the right-hand side of \er{32} instead of a two-suffix $\delta$ symbol on account of the number of degrees of freedom being a continuous infinity.
+
+We can decompose $A_{r\vect{x}}$ into a transverse and a longitudinal part, as shown by equations \er{8} and \er{6}. We can do the same with $B_{r\vect{x}}$ and get
+\begin{equation}
+B = \mathcal{B}_r+\pd{U}{x_r}
+\eqn{34}
+\end{equation}
+with\ednote{The left-hand side of \er{34} is printed $B$, without the suffix $r$; read $B_r$.}
+\begin{equation}
+\partial\mathcal{B}_r/\partial x_r = 0.
+\eqn{35}
+\end{equation}
+From \er{7} with $-\vect{k}$ substituted for $\vect{k}$ in the second term of the integrand,
+\begin{equation}
+V = i\int k_sk_0^{-2}(A_{s\vect{k}}+\cc{A}_{s-\vect{k}})e^{-i(\vect{k}\vect{x})}\,d^3k.
+\eqn{36}
+\end{equation}
+The corresponding equation for $U$ is, since $U = \partial V/\partial x_0$,
+\begin{equation}
+U = -\int k_sk_0^{-1}(A_{s\vect{k}}-\cc{A}_{s-\vect{k}})e^{-i(\vect{k}\vect{x})}\,d^3k.
+\eqn{37}
+\end{equation}
+The electric field is given by
+\begin{align}
+\mathcal{E}_r &= -B_r-\pd{A_0}{x_r} \notag\\
+&= -\mathcal{B}_r-\pd{(A_0+U)}{x_r}. \eqn{38}
+\end{align}
+Thus
+\begin{align}
+\div\bvec{\mathcal{E}} &= -\pd{B_r}{x_r}-\nabla^2A_0 \notag\\
+&= -\nabla^2(A_0+U). \eqn{39}
+\end{align}
+
+It is evident that any longitudinal variable commutes with any
+% Source PDF 299
+\origpage{285}%
+transverse variable. Some useful P.B.\ relations will now be worked out. We shall use the notation---for any field function $f_{\vect{x}}$,
+\begin{equation}
+\pd{f_{\vect{x}}}{x_r} = f_{\vect{x}}{}^{r}, \qquad \pd{f_{\vect{x}'}}{x_r'} = f_{\vect{x}'}{}^{r'}.
+\eqn{40}
+\end{equation}
+
+If in \er{32} we put $\mu = r$, $\nu = s$ and differentiate the equation with respect to $x_r$, we get
+\[
+[B_{r\vect{x}}{}^{r},A_{s\vect{x}'}] = 4\pi g_{rs}\,\delta^r(\vect{x}-\vect{x}') = -4\pi\delta^s(\vect{x}-\vect{x}'),
+\]
+or, from \er{39},
+\begin{equation}
+[\div\bvec{\mathcal{E}}_{\vect{x}},A_{s\vect{x}'}] = 4\pi\delta^s(\vect{x}-\vect{x}').
+\eqn{41}
+\end{equation}
+Now \er{39} shows that $\div\bvec{\mathcal{E}}$ is a function only of the longitudinal variables, so \er{41} gives
+\[
+[\div\bvec{\mathcal{E}}_{\vect{x}},V_{\vect{x}'}{}^{s'}] = 4\pi\delta^s(\vect{x}-\vect{x}') = -4\pi\delta^{s'}(\vect{x}-\vect{x}').
+\]
+Integrating with respect to $x_s'$, we get
+\begin{equation}
+[\div\bvec{\mathcal{E}}_{\vect{x}},V_{\vect{x}'}] = -4\pi\delta(\vect{x}-\vect{x}'),
+\eqn{42}
+\end{equation}
+there being no constant of integration since the field functions $\bvec{\mathcal{E}}_{\vect{x}}$ and $V_{\vect{x}}$ are made up of waves of non-zero wave length. From \er{42} and \er{39}
+\[
+\nabla^2[U_{\vect{x}},V_{\vect{x}'}] = 4\pi\delta(\vect{x}-\vect{x}').
+\]
+Integrating with the help of formula \er[VI]{72} of \sr{38}, we get
+\begin{equation}
+[U_{\vect{x}},V_{\vect{x}'}] = -|\vect{x}-\vect{x}'|^{-1},
+\eqn{43}
+\end{equation}
+there being no constant of integration or other terms not vanishing at infinity on the right-hand side, because $U_{\vect{x}}$ and $V_{\vect{x}}$ are made up of waves of non-zero wave length. We have from \er{38} and \er{43}
+\begin{equation}
+[\mathcal{E}_{r\vect{x}},V_{\vect{x}'}] = -[U_{\vect{x}}{}^{r},V_{\vect{x}'}] = -(x_r-x_r')|\vect{x}-\vect{x}'|^{-3}.
+\eqn{44}
+\end{equation}
+
+We shall now obtain the Hamiltonian in terms of the $A_{\mu\vect{x}}$ and $B_{\mu\vect{x}}$ variables. We have from the second of equations \er{30}
+\begin{align*}
+\int B_{\mu\vect{x}}B^\mu{}_{\vect{x}}\,d^3x
+&= -\iiint k_0k_0'(A_{\mu\vect{k}}-\cc{A}_{\mu-\vect{k}})(A^\mu{}_{\vect{k}'}-\cc{A}^\mu{}_{-\vect{k}'})e^{-i(\vect{k}\vect{x})}e^{-i(\vect{k}'\vect{x})}\,d^3k\,d^3k'\,d^3x\\
+&= -8\pi^3\iint k_0k_0'(A_{\mu\vect{k}}-\cc{A}_{\mu-\vect{k}})(A^\mu{}_{\vect{k}'}-\cc{A}^\mu{}_{-\vect{k}'})\delta(\vect{k}+\vect{k}')\,d^3k\,d^3k'\\
+&= -8\pi^3\int k_0^2(A_{\mu\vect{k}}-\cc{A}_{\mu-\vect{k}})(A^\mu{}_{-\vect{k}}-\cc{A}^\mu{}_{\vect{k}})\,d^3k.
+\end{align*}
+Similarly, from the first of equations \er{30},
+\begin{align*}
+\int A_{\mu\vect{x}}{}^{r}A^\mu{}_{\vect{x}}{}^{r}\,d^3x
+&= -\iiint k_rk_r'(A_{\mu\vect{k}}+\cc{A}_{\mu-\vect{k}})(A^\mu{}_{\vect{k}'}+\cc{A}^\mu{}_{-\vect{k}'})e^{-i(\vect{k}\vect{x})}e^{-i(\vect{k}'\vect{x})}\,d^3k\,d^3k'\,d^3x\\
+&= 8\pi^3\int k_0^2(A_{\mu\vect{k}}+\cc{A}_{\mu-\vect{k}})(A^\mu{}_{-\vect{k}}+\cc{A}^\mu{}_{\vect{k}})\,d^3k.
+\end{align*}
+% Source PDF 300
+\origpage{286}%
+Adding and dividing by $-8\pi$, we get
+\[
+-(8\pi)^{-1}\int (B_\mu B^\mu+A_\mu{}^{r}A^{\mu r})\,d^3x = -2\pi^2\int k_0^2(A_{\mu\vect{k}}\cc{A}^\mu{}_{\vect{k}}+\cc{A}_{\mu-\vect{k}}A^\mu{}_{-\vect{k}})\,d^3k.
+\]
+This is equal to $H_F$ given by \er{19}, apart from an infinite numerical term. The formula \er{19} for $H_F$ already involves an arbitrary numerical term, so we may take
+\begin{equation}
+H_F = -(8\pi)^{-1}\int (B_\mu B^\mu+A_\mu{}^{r}A^{\mu r})\,d^3x
+\eqn{45}
+\end{equation}
+with an arbitrary numerical term, different from that of \er{19}.
+
+The Hamiltonian \er{45} can, of course, be used to give the Heisenberg equations of motion, and the arbitrary numerical term in it does not have any effect. One can easily check, using \er{31}, \er{32} and \er{33}, that
+\begin{equation}
+\left.\begin{aligned}
+&&\partial A_\mu/\partial x_0 &= [A_\mu,H_F] = B_\mu,\\
+\text{and}&\qquad&\partial B_\mu/\partial x_0 &= [B_\mu,H_F] = \nabla^2A_\mu,
+\end{aligned}\;\right\}
+\eqn{46}
+\end{equation}
+agreeing with \er{29} and \er{1}. It also gives the Schrödinger equation of motion
+\[
+i\hbar\,d\ket{P}/dx_0 = H_F\ket{P}
+\]
+for a ket $\ket{P}$ representing a state in the Schrödinger picture. The arbitrary numerical term here has the effect of changing $\ket{P}$ by a phase factor, which is not of physical importance.
+
+We can decompose the expression \er{45} for $H_F$ into a transverse part $H_{FT}$ and a longitudinal part $H_{FL}$. We have from \er{34}
+\begin{align*}
+\int B_rB_r\,d^3x &= \int (\mathcal{B}_r+U^r)(\mathcal{B}_r+U^r)\,d^3x\\
+&= \int \mathcal{B}_r\mathcal{B}_r\,d^3x+\int U^rU^r\,d^3x,
+\end{align*}
+since the cross terms vanish on account of
+\[
+\int U^r\mathcal{B}_r\,d^3x = -\int U\mathcal{B}_r{}^{r}\,d^3x = 0
+\]
+from \er{35}. Similarly we have from \er{8}
+\[
+\int A_r{}^{s}A_r{}^{s}\,d^3x = \int \mathcal{A}_r{}^{s}\mathcal{A}_r{}^{s}\,d^3x+\int V^{rs}V^{rs}\,d^3x,
+\]
+with the cross terms vanishing again. Thus \er{45} becomes
+\[
+H_F = H_{FT}+H_{FL},
+\]
+with
+\begin{equation}
+H_{FT} = (8\pi)^{-1}\int (\mathcal{B}_r\mathcal{B}_r+\mathcal{A}_r{}^{s}\mathcal{A}_r{}^{s})\,d^3x
+\eqn{47}
+\end{equation}
+and
+\begin{equation}
+H_{FL} = (8\pi)^{-1}\int (U^rU^r+V^{rs}V^{rs}-B_0B_0-A_0{}^{r}A_0{}^{r})\,d^3x.
+\eqn{48}
+\end{equation}
+
+% Source PDF 301
+\origpage{287}%
+It should be noted that the term
+\[
+(8\pi)^{-1}\int \mathcal{A}_r{}^{s}\mathcal{A}_r{}^{s}\,d^3x
+\]
+in $H_{FT}$ can be transformed to
+\begin{align*}
+-(8\pi)^{-1}\int \mathcal{A}_r\mathcal{A}_r{}^{ss}\,d^3x
+&= -(8\pi)^{-1}\int \mathcal{A}_r(\mathcal{A}_r{}^{ss}-\mathcal{A}_s{}^{rs})\,d^3x\\
+&= (8\pi)^{-1}\int \mathcal{A}_r{}^{s}(\mathcal{A}_r{}^{s}-\mathcal{A}_s{}^{r})\,d^3x\\
+&= (16\pi)^{-1}\int (\mathcal{A}_r{}^{s}-\mathcal{A}_s{}^{r})(\mathcal{A}_r{}^{s}-\mathcal{A}_s{}^{r})\,d^3x\\
+&= (8\pi)^{-1}\int \bvec{\mathcal{H}}^2\,d^3x,
+\end{align*}
+so this term is just the magnetic energy. Some further partial integrations give
+\[
+\int V^{rs}V^{rs}\,d^3x = \int V^{rr}V^{ss}\,d^3x,
+\]
+so \er{48} may be written
+\begin{equation}
+H_{FL} = (8\pi)^{-1}\int \{(U-A_0)^r(U+A_0)^r+(V^{rr}-B_0)(V^{ss}+B_0)\}\,d^3x.
+\eqn{49}
+\end{equation}
+
+\sect{77}{The supplementary conditions}
+We must now go back to the Maxwell equation \er{2}, which we have ignored so far. We cannot take this equation over directly into the quantum theory without getting inconsistencies. The left-hand side of the equation does not commute with $A_\nu(\vect{x}')$, according to the quantum conditions \er{28}, so this left-hand side cannot vanish. The way out of the difficulty was shown by Fermi.\fn{Fermi, \emph{Reviews of Modern Physics}, \textbf{4} (1932), 125.} It consists in adopting a less stringent equation, namely the equation
+\begin{equation}
+(\partial A_\mu/\partial x_\mu)\ket{P} = 0,
+\eqn{50}
+\end{equation}
+and assuming it to hold for any $\ket{P}$ corresponding to a state that can actually occur in nature. There is one equation \er{50} for each point in space-time and these equations must all hold for any ket corresponding to a state that can actually occur.
+
+We shall call a condition such as \er{50}, which a ket has to satisfy to correspond to an actual state, a \emph{supplementary condition}. The existence of supplementary conditions in the theory does not mean any departure from or modification in the general principles of quantum mechanics. The principle of superposition of states and the whole of the general theory of states, dynamical variables, and observables, as given in Chapter II, apply also when there are supplementary
+% Source PDF 302
+\origpage{288}%
+conditions, provided we impose a further requirement on a linear operator in order that it may represent an observable. We define a linear operator to be \emph{physical} if it has the property that, when it operates on any ket satisfying the supplementary conditions, it produces another ket satisfying the supplementary conditions. In order that a linear operator may represent an observable it must evidently satisfy the requirement of being physical, in addition to the requirements of \sr{10}.
+
+We have already had an example of supplementary conditions in the theory of systems containing several similar particles. The condition that only symmetrical wave functions, or only antisymmetrical wave functions, represent states that can actually occur in nature, is precisely of the same type as condition \er{50} and is what we are now calling a supplementary condition. In this theory the requirement that a linear operator shall be physical is that it shall be symmetrical between the similar particles.
+
+When we introduce supplementary conditions into our theory we must verify that they are consistent, i.e.\ not too restrictive to allow any ket at all to satisfy them. If we have more than one supplementary condition, we can deduce further supplementary conditions from them by taking P.B.s of the operators in them; thus if we have
+\begin{equation}
+U\ket{P} = 0, \qquad V\ket{P} = 0,
+\eqn{51}
+\end{equation}
+we can deduce
+\begin{equation}
+[U,V]\ket{P} = 0, \qquad [U,[U,V]]\ket{P} = 0,
+\eqn{52}
+\end{equation}
+and so on. To verify that our supplementary conditions are consistent we have to look into all the further supplementary conditions obtainable by this procedure to see that they can be satisfied, which we can usually do by showing that after a certain point the further supplementary conditions are all either identically satisfied or repetitions of the previous ones.
+
+We must also verify that the supplementary conditions are in agreement with the equations of motion. In the Heisenberg picture, for which the ket $\ket{P}$ in \er{51} is fixed, we shall have different supplementary conditions referring to different times and they must all be consistent, in the way discussed above. In the Schrödinger picture, for which the ket $\ket{P}$ varies with the time in accordance with Schrödinger's equation, we require that if $\ket{P}$ satisfies the supplementary conditions initially it satisfies them always. This means that $d\ket{P}/dt$ must satisfy the
+% Source PDF 303
+\origpage{289}%
+supplementary conditions, or that $H\ket{P}$ must satisfy the supplementary conditions, or that $H$ must be physical.
+
+It is convenient when we have a supplementary condition $U\ket{P} = 0$ to write
+\begin{equation}
+U \approx 0
+\eqn{53}
+\end{equation}
+and to call \er{53} a weak equation, in distinction to an ordinary or strong equation. A weak equation gives another weak equation if it is multiplied by any factor on the left, but does not in general give a valid equation if it is multiplied by a factor on the right. Thus a weak equation must not be used in working out P.B.s. With this way of speaking, the requirement \er{52} that the supplementary conditions are consistent becomes the requirement that the P.B.s of the operators in the supplementary conditions shall vanish weakly.
+
+The condition for a dynamical variable $\xi$ to be physical is that, for each supplementary condition $U\ket{P} = 0$, we have
+\[
+U\xi\ket{P} = 0,
+\]
+and hence
+\[
+[U,\xi]\ket{P} = 0.
+\]
+Thus the condition is that the P.B.\ of the dynamical variable with each of the operators of the supplementary conditions shall vanish weakly.
+
+Let us now return to electrodynamics. We take equation \er{2} to be a weak equation, so it should be written
+\begin{equation}
+\partial A_\mu/\partial x_\mu \approx 0.
+\eqn{54}
+\end{equation}
+In the Heisenberg picture we have one of these equations for each point $x$. To check their consistency, we take two arbitrary points $x$ and $x'$ in space-time and form the P.B.
+\[
+\left[\pd{A_\mu(x)}{x_\mu},\pd{A_\nu(x')}{x_\nu'}\right] = \frac{\partial^2}{\partial x_\mu\,\partial x_\nu'}[A_\mu(x),A_\nu(x')].
+\]
+Evaluating it with the help of \er{28}, we get
+\[
+g_{\mu\nu}\frac{\partial^2\Delta(x-x')}{\partial x_\mu\,\partial x_\nu'} = -\Box\Delta(x-x') = 0
+\]
+from \er{25}, so the requirements for consistency are satisfied strongly. As we have verified that the supplementary conditions are consistent at all times in the Heisenberg picture, we have verified that they are in agreement with the equations of motion.
+
+Since equation \er{54} is only a weak equation, any of its consequences
+% Source PDF 304
+\origpage{290}%
+in the ordinary Maxwell theory will be valid in the quantum theory only as weak equations. The equations
+\[
+\div\bvec{\mathcal{H}} = 0, \qquad \partial\bvec{\mathcal{H}}/\partial t = -\curl\bvec{\mathcal{E}}
+\]
+follow simply from the definitions of $\bvec{\mathcal{E}}$ and $\bvec{\mathcal{H}}$ in terms of the potentials, so they are valid strongly in the quantum theory. The other Maxwell equations for empty space, namely
+\begin{equation}
+\div\bvec{\mathcal{E}} \approx 0, \qquad \partial\bvec{\mathcal{E}}/\partial t \approx \curl\bvec{\mathcal{H}},
+\eqn{55}
+\end{equation}
+are weak equations in the quantum theory, because one needs the help of \er{54} as well as \er{1} in deriving them.
+
+The field quantities $\bvec{\mathcal{E}}$ and $\bvec{\mathcal{H}}$ are components of the antisymmetric tensor $\partial A^\nu/\partial x_\mu-\partial A^\mu/\partial x_\nu$. The P.B.\ of the tensor with the operator of \er{54} at a general point $x'$ is
+\[
+\left[\pd{A^\nu(x)}{x_\mu}-\pd{A^\mu(x)}{x_\nu},\pd{A_\sigma(x')}{x_\sigma'}\right]
+= g^\nu_\sigma\frac{\partial^2\Delta(x-x')}{\partial x_\mu\,\partial x_\sigma'}-g^\mu_\sigma\frac{\partial^2\Delta(x-x')}{\partial x_\nu\,\partial x_\sigma'} = 0.
+\]
+It follows that $\bvec{\mathcal{E}}$ and $\bvec{\mathcal{H}}$ are physical. The potentials $A_\mu$ are not physical.
+
+The supplementary conditions affecting the dynamical variables at a particular time are
+\begin{equation}
+\pd{A_\mu}{x_\mu} \approx 0, \qquad \pd{}{x_0}\pd{A_\mu}{x_\mu} \approx 0.
+\eqn{56}
+\end{equation}
+Higher differentiations with respect to $x_0$ do not give independent equations, but equations which are consequences of these and the strong equation \er{1}. Thus in terms of the Schrödinger variables of \sr{76}, the supplementary conditions are
+\begin{equation}
+B_0+A_r{}^{r} \approx 0
+\eqn{57}
+\end{equation}
+and
+\begin{equation}
+(A_0{}^{r}+B_r)^r \approx 0.
+\eqn{58}
+\end{equation}
+Equation \er{58} is the same as the first of equations \er{55} and may also be written, from \er{39},
+\[
+\nabla^2(A_0+U) \approx 0.
+\]
+Since this holds throughout three-dimensional space, it leads to
+\begin{equation}
+A_0+U \approx 0.
+\eqn{59}
+\end{equation}
+
+Noting that $A_r{}^{r} = V^{rr}$, we can now see from \er{49} that
+\begin{equation}
+H_{FL} \approx 0.
+\eqn{60}
+\end{equation}
+Thus \emph{there is no longitudinal field energy for states that occur in nature.}
+
+% Source PDF 305
+\origpage{291}%
+To set up a convenient representation, we introduce a standard ket $\ket{0_F}$ satisfying the supplementary conditions
+\begin{equation}
+(B_0+A_r{}^{r})\ket{0_F} = 0, \qquad (A_0+U)\ket{0_F} = 0,
+\eqn{61}
+\end{equation}
+and also satisfying
+\begin{equation}
+\cc{\mathcal{A}}_{r\vect{k}}\ket{0_F} = 0.
+\eqn{62}
+\end{equation}
+These conditions are consistent, because $\cc{\mathcal{A}}_{r\vect{k}}$ commutes with the operators in \er{61}, and they are sufficient to fix $\ket{0_F}$ completely, apart from a numerical factor, because the only independent dynamical variables that we have are $A_0$, $B_0$, $U$, $A_r{}^{r}$, $\mathcal{A}_{r\vect{k}}$, $\cc{\mathcal{A}}_{r\vect{k}}$, and of these $A_0+U$, $B_0+A_r{}^{r}$, $\cc{\mathcal{A}}_{r\vect{k}}$ form a complete commuting set. With this standard ket we can express any ket as
+\begin{equation}
+\Psi(A_0,B_0,\mathcal{A}_{r\vect{k}})\ket{0_F}.
+\eqn{63}
+\end{equation}
+Our representation is just the Fock representation so far as concerns the transverse dynamical variables $\mathcal{A}_{r\vect{k}}$, $\cc{\mathcal{A}}_{r\vect{k}}$, so $\Psi$ must be a power series in the variables $\mathcal{A}_{r\vect{k}}$, with different terms in the series corresponding to the presence of different numbers of photons. The number of variables occurring in $\Psi$ is a continuous infinity, so $\Psi$ is what mathematicians call a `functional'.
+
+If the ket \er{63} satisfies the supplementary conditions, $\Psi$ must be independent of $A_0$ and $B_0$, and thus a function only of the $\mathcal{A}_{r\vect{k}}$. So physical states are represented by kets of the form
+\begin{equation}
+\Psi(\mathcal{A}_{r\vect{k}})\ket{0_F},
+\eqn{64}
+\end{equation}
+with $\Psi$ a power series in the variables $\mathcal{A}_{r\vect{k}}$. The standard ket $\ket{0_F}$ itself represents the physical state with no photons present, the perfect vacuum.
+
+Our Hamiltonian $H_F$ and its parts $H_{FL}$, $H_{FT}$ have so far contained arbitrary numerical terms. It is convenient to choose these terms so that $H_{FL}$, $H_{FT}$ are zero for the perfect vacuum. The result \er{60} shows that $H_{FL}$ given by \er{48} or \er{49} has the numerical term in it correctly chosen to make $H_{FL}$ have the value zero for the perfect vacuum, as well as for every other physical state. We must take $H_{FT}$ to be
+\begin{equation}
+H_{FT} = 4\pi^2\int k_0^2\mathcal{A}_{r\vect{k}}\cc{\mathcal{A}}_{r\vect{k}}\,d^3k,
+\eqn{65}
+\end{equation}
+the transverse part of \er{19}, in order that the numerical term in it may be correctly chosen to give no zero-point energy for the photons. \er{47} differs from \er{65} by an infinite numerical term, consisting of a half-quantum of energy for each photon state.
+
+% Source PDF 306
+\origpage{292}%
+\sect{78}{Electrons and positrons by themselves}
+We now consider electrons and positrons in the absence of electromagnetic field. The state of an electron is described, as in Chapter XI, by a wave function $\psi$ with four components $\psi_a$ ($a = 1$, 2, 3, 4), satisfying the wave equation
+\begin{equation}
+i\hbar\pd{\psi}{x_0} = -i\hbar\alpha_r\pd{\psi}{x_r}+\alpha_mm\psi.
+\eqn{66}
+\end{equation}
+To get a many-electron theory we shall apply the method of second quantization of \sr{65}, which involves changing the one-electron wave function into a set of operators satisfying certain anticommutation relations.
+
+When we are dealing with $\psi$ at various places at a given time we may write it $\psi_{\vect{x}}$, with $\vect{x}$ denoting $x_1$, $x_2$, $x_3$. Its components are then $\psi_{a\vect{x}}$. We pass to the momentum representation with the wave function $\psi_{\vect{p}}$ by a three-dimensional Fourier resolution
+\begin{equation}
+\psi_{\vect{x}} = h^{-\frac32}\int e^{i(\vect{x}\vect{p})/\hbar}\psi_{\vect{p}}\,d^3p, \qquad \psi_{\vect{p}} = h^{-\frac32}\int e^{-i(\vect{x}\vect{p})/\hbar}\psi_{\vect{x}}\,d^3x.
+\eqn{67}
+\end{equation}
+$\psi_{\vect{p}}$ has four components $\psi_{a\vect{p}}$, corresponding to the four components of $\psi_{\vect{x}}$. In this representation the energy operator is
+\[
+p_0 = \alpha_rp_r+\alpha_mm,
+\]
+in which the momentum operators $p_r$ are multiplying factors.
+
+We can separate $\psi$ into a positive-energy part $\xi$ and a negative-energy part $\zeta$,
+\[
+\psi = \xi+\zeta,
+\]
+$\xi$ and $\zeta$ each having four components like $\psi$. In the momentum representation they are given by
+\begin{equation}
+\xi_{\vect{p}} = \frac12\left\{1+\frac{\alpha_rp_r+\alpha_mm}{(\vect{p}^2+m^2)^{\half}}\right\}\psi_{\vect{p}}, \qquad \zeta_{\vect{p}} = \frac12\left\{1-\frac{\alpha_rp_r+\alpha_mm}{(\vect{p}^2+m^2)^{\half}}\right\}\psi_{\vect{p}},
+\eqn{68}
+\end{equation}
+since these equations lead to
+\begin{align*}
+p_0\xi_{\vect{p}} = (\alpha_rp_r+\alpha_mm)\xi_{\vect{p}} &= \half\{\alpha_rp_r+\alpha_mm+(\vect{p}^2+m^2)^{\half}\}\psi_{\vect{p}}\\
+&= (\vect{p}^2+m^2)^{\half}\xi_{\vect{p}},
+\end{align*}
+and similarly
+\[
+p_0\zeta_{\vect{p}} = -(\vect{p}^2+m^2)^{\half}\zeta_{\vect{p}},
+\]
+showing that $\xi_{\vect{p}}$ and $\zeta_{\vect{p}}$ are eigenfunctions of $p_0$ with the eigenvalues $(\vect{p}^2+m^2)^{\half}$ and $-(\vect{p}^2+m^2)^{\half}$ respectively. When one is working with the operators
+\[
+\frac12\left\{1+\frac{\alpha_rp_r+\alpha_mm}{(\vect{p}^2+m^2)^{\half}}\right\}, \qquad \frac12\left\{1-\frac{\alpha_rp_r+\alpha_mm}{(\vect{p}^2+m^2)^{\half}}\right\},
+\]
+% Source PDF 307
+\origpage{293}%
+one should note that their squares are equal to themselves and their product in either order is zero.
+
+The second quantization makes the $\psi$'s into operators like the $\cc{\eta}$'s of \sr{65}, satisfying anticommutation relations like \er[X]{11'} of \sr{65}. Using the notation for the anticommutator
+\begin{equation}
+MN+NM = [M,N]_+,
+\eqn{69}
+\end{equation}
+we get
+\begin{equation}
+\begin{braced}
+[\psi_{a\vect{x}},\psi_{b\vect{x}'}]_+ = 0, \qquad [\cc{\psi}_{a\vect{x}},\cc{\psi}_{b\vect{x}'}]_+ = 0,\\
+[\psi_{a\vect{x}},\cc{\psi}_{b\vect{x}'}]_+ = \delta_{ab}\,\delta(\vect{x}-\vect{x}'),
+\end{braced}
+\eqn{70}
+\end{equation}
+the function $\delta(\vect{x}-\vect{x}')$ appearing in the last equation owing to the $\vect{x}$'s taking on continuous ranges of values. On transforming to the $\vect{p}$-representation according to \er{67}, we get
+\begin{equation}
+\begin{braced}
+[\psi_{a\vect{p}},\psi_{b\vect{p}'}]_+ = 0, \qquad [\cc{\psi}_{a\vect{p}},\cc{\psi}_{b\vect{p}'}]_+ = 0,\\
+[\psi_{a\vect{p}},\cc{\psi}_{b\vect{p}'}]_+ = \delta_{ab}\,\delta(\vect{p}-\vect{p}').
+\end{braced}
+\eqn{71}
+\end{equation}
+With $\xi$ and $\zeta$ defined again by \er{68}, the last of equations \er{71} gives
+\begin{align}
+[\xi_{a\vect{p}},\cc{\xi}_{b\vect{p}'}]_+
+&= \frac12\left\{1+\frac{\alpha_rp_r+\alpha_mm}{(\vect{p}^2+m^2)^{\half}}\right\}_{ac}[\psi_{c\vect{p}},\cc{\psi}_{d\vect{p}'}]_+\,\frac12\left\{1+\frac{\alpha_sp_s'+\alpha_mm}{(\vect{p}'^2+m^2)^{\half}}\right\}_{db} \notag\\
+&= \frac12\left\{1+\frac{\alpha_rp_r+\alpha_mm}{(\vect{p}^2+m^2)^{\half}}\right\}_{ab}\delta(\vect{p}-\vect{p}'), \eqn{72}
+\end{align}
+and similarly
+\begin{equation}
+[\zeta_{a\vect{p}},\cc{\zeta}_{b\vect{p}'}]_+ = \frac12\left\{1-\frac{\alpha_rp_r+\alpha_mm}{(\vect{p}^2+m^2)^{\half}}\right\}_{ab}\delta(\vect{p}-\vect{p}')
+\eqn{73}
+\end{equation}
+and
+\[
+[\xi_{a\vect{p}},\cc{\zeta}_{b\vect{p}'}]_+ = [\cc{\xi}_{a\vect{p}},\zeta_{b\vect{p}'}]_+ = 0.
+\]
+
+According to the interpretation of \sr{65}, the operators $\psi_{a\vect{p}}$ are operators of annihilation of an electron of momentum $\vect{p}$ and the operators $\cc{\psi}_{a\vect{p}}$ are operators of creation of an electron of momentum $\vect{p}$. To avoid the unphysical notion of negative-energy electrons, we must pass over to a new interpretation based on the positron theory of \sr{73}. The annihilation of a negative-energy electron is to be understood as the creation of a hole in the sea of negative-energy electrons, or the creation of a positron. So the operators $\zeta_{a\vect{p}}$ become operators of creation of a positron. The positron has the momentum $-\vect{p}$, because an amount $\vect{p}$ of momentum gets annihilated. Similarly the $\cc{\zeta}_{a\vect{p}}$ become operators of annihilation of a positron of momentum $-\vect{p}$. The $\xi_{a\vect{p}}$ and $\cc{\xi}_{a\vect{p}}$ are operators of annihilation and creation respectively of an ordinary, positive-energy electron of momentum $\vect{p}$.
+
+% Source PDF 308
+\origpage{294}%
+It should be noted that, although $\xi_{\vect{p}}$ has four components, only two of them are independent, because the four are connected by
+\[
+\left\{1-\frac{\alpha_rp_r+\alpha_mm}{(\vect{p}^2+m^2)^{\half}}\right\}\xi_{\vect{p}} = 0,
+\]
+which involves two independent equations. The two independent components of $\xi_{\vect{p}}$ correspond to the annihilation of an electron in each of the two independent states of spin. Similarly $\zeta_{\vect{p}}$ has only two independent components, because of the equations
+\[
+\left\{1+\frac{\alpha_rp_r+\alpha_mm}{(\vect{p}^2+m^2)^{\half}}\right\}\zeta_{\vect{p}} = 0,
+\]
+and they correspond to the creation of a positron in the two independent states of spin.
+
+The vacuum state, for which there are no electrons or positrons present, is represented by the ket $\ket{0_P}$ satisfying
+\begin{equation}
+\xi_{a\vect{p}}\ket{0_P} = 0, \qquad \cc{\zeta}_{a\vect{p}}\ket{0_P} = 0.
+\eqn{74}
+\end{equation}
+We can use this ket as the standard ket of a representation. We then have any ket expressed as
+\[
+\Psi(\cc{\xi}_{a\vect{p}},\zeta_{a\vect{p}})\ket{0_P},
+\]
+in which the function, or rather functional, $\Psi$ is a power series in the variables $\cc{\xi}_{a\vect{p}}$, $\zeta_{a\vect{p}}$. Each term of $\Psi$ is like \er[X]{17'} of \sr{65}. It must not contain any of its variables to a higher power than the first. It corresponds to the existence of certain (positive-energy) electrons and certain positrons, in states specified by the labels of the variables appearing in it.
+
+From \er[X]{12'} of \sr{65}, the total number of electrons is $\int \cc{\psi}_{a\vect{p}}\psi_{a\vect{p}}\,d^3p$ summed over $a$. We may write it in the notation of equation \er[XI]{12} of \sr{67} as $\int \cc{\psi}^\dagger_{\vect{p}}\psi_{\vect{p}}\,d^3p$. Transforming it to the $\vect{x}$-representation by \er{67}, we get
+\[
+h^{-3}\iiint e^{i(\vect{x}\vect{p})/\hbar}e^{-i(\vect{x}'\vect{p})/\hbar}\,\cc{\psi}^\dagger_{\vect{x}}\psi_{\vect{x}'}\,d^3x\,d^3x'\,d^3p = \int \cc{\psi}^\dagger_{\vect{x}}\psi_{\vect{x}}\,d^3x,
+\]
+showing\ednote{In the second exponent the scan shows the remains of a prime after $\vect{p}$, apparently removed from the plate; the integration is over $\vect{p}$ only.} that the density of the electrons is $\cc{\psi}^\dagger_{\vect{x}}\psi_{\vect{x}}$. This result includes an infinite constant representing the density of the sea of negative-energy electrons.
+
+We get a quantity of more physical significance if we take the total charge $Q$, equal to the number of positive-energy electrons minus the number of holes or positrons, all multiplied by $-e$. Thus
+\begin{equation}
+Q = -e\int (\cc{\xi}^\dagger_{\vect{p}}\xi_{\vect{p}}-\zeta^\dagger_{\vect{p}}\cc{\zeta}_{\vect{p}})\,d^3p.
+\eqn{75}
+\end{equation}
+% Source PDF 309
+\origpage{295}%
+We can evaluate this with the help of \er{68}. Using the transpose of the second of these equations, namely
+\[
+\zeta^\dagger_{\vect{p}} = \half\psi^\dagger_{\vect{p}}\left\{1-\frac{\alpha^\dagger_rp_r+\alpha^\dagger_mm}{(\vect{p}^2+m^2)^{\half}}\right\},
+\]
+we get
+\[
+Q = -e\int \left\{\cc{\psi}^\dagger_{\vect{p}}\frac12\left(1+\frac{\alpha_rp_r+\alpha_mm}{(\vect{p}^2+m^2)^{\half}}\right)\psi_{\vect{p}}-\psi^\dagger_{\vect{p}}\frac12\left(1-\frac{\alpha^\dagger_rp_r+\alpha^\dagger_mm}{(\vect{p}^2+m^2)^{\half}}\right)\cc{\psi}_{\vect{p}}\right\}d^3p.
+\]
+Now for any matrix $\alpha$ whose diagonal sum is zero, the anticommutation relations \er{71} give
+\begin{equation}
+\cc{\psi}^\dagger_{\vect{p}}\alpha\psi_{\vect{p}'}+\psi^\dagger_{\vect{p}'}\alpha^\dagger\cc{\psi}_{\vect{p}} = \alpha_{ab}(\cc{\psi}_{a\vect{p}}\psi_{b\vect{p}'}+\psi_{b\vect{p}'}\cc{\psi}_{a\vect{p}}) = \alpha_{aa}\,\delta(\vect{p}-\vect{p}') = 0,
+\eqn{76}
+\end{equation}
+a result which we may assume still holds for $\vect{p}' = \vect{p}$. Then the expression for $Q$ reduces to
+\[
+Q = -e\int \half(\cc{\psi}^\dagger_{\vect{p}}\psi_{\vect{p}}-\psi^\dagger_{\vect{p}}\cc{\psi}_{\vect{p}})\,d^3p.
+\]
+Transforming it to the $\vect{x}$-representation as before, we get
+\[
+Q = -e\int \half(\cc{\psi}^\dagger_{\vect{x}}\psi_{\vect{x}}-\psi^\dagger_{\vect{x}}\cc{\psi}_{\vect{x}})\,d^3x,
+\]
+showing that the charge density is
+\begin{equation}
+j_{0\vect{x}} = -\half e(\cc{\psi}^\dagger_{\vect{x}}\psi_{\vect{x}}-\psi^\dagger_{\vect{x}}\cc{\psi}_{\vect{x}}).
+\eqn{77}
+\end{equation}
+
+The interpretation of the one-electron wave function in \sr{68} gives, besides the probability density $\cc{\psi}^\dagger\psi$, a probability current $\cc{\psi}^\dagger\alpha_r\psi$. With second quantization we shall have correspondingly a flow of electrons, given by the operator $\cc{\psi}^\dagger_{\vect{x}}\alpha_r\psi_{\vect{x}}$. The sea of negative-energy electrons produces no resultant flow of electrons, from symmetry, and so the electric current is
+\begin{equation}
+j_{r\vect{x}} = -e\cc{\psi}^\dagger_{\vect{x}}\alpha_r\psi_{\vect{x}}.
+\eqn{78}
+\end{equation}
+
+The total energy of the electrons is, from formula \er[X]{29} of \sr{60}, which is valid also for fermions,
+\begin{equation}
+H_{P'} = \int \cc{\psi}^\dagger_{\vect{p}}p_0\psi_{\vect{p}}\,d^3p = \int \cc{\psi}^\dagger_{\vect{p}}(\alpha_rp_r+\alpha_mm)\psi_{\vect{p}}\,d^3p.
+\eqn{79}
+\end{equation}
+It becomes, when transformed to the $\vect{x}$-representation,
+\begin{equation}
+H_{P'} = \int \cc{\psi}^\dagger_{\vect{x}}(-i\hbar\alpha_r\psi_{\vect{x}}{}^{r}+\alpha_mm\psi_{\vect{x}})\,d^3x.
+\eqn{80}
+\end{equation}
+This total energy contains an infinite numerical term representing the energy of the sea of negative-energy electrons.
+
+We get a quantity of more physical significance if we take the energy
+% Source PDF 310
+\origpage{296}%
+of all the electrons and positrons, reckoning the energy of the vacuum as zero. This quantity is
+\begin{align}
+H_P &= \int (\vect{p}^2+m^2)^{\half}(\cc{\xi}^\dagger_{\vect{p}}\xi_{\vect{p}}+\zeta^\dagger_{\vect{p}}\cc{\zeta}_{\vect{p}})\,d^3p \eqn{81}\\
+&= \int (\vect{p}^2+m^2)^{\half}\left\{\cc{\psi}^\dagger_{\vect{p}}\frac12\left(1+\frac{\alpha_rp_r+\alpha_mm}{(\vect{p}^2+m^2)^{\half}}\right)\psi_{\vect{p}}+\psi^\dagger_{\vect{p}}\frac12\left(1-\frac{\alpha^\dagger_rp_r+\alpha^\dagger_mm}{(\vect{p}^2+m^2)^{\half}}\right)\cc{\psi}_{\vect{p}}\right\}d^3p \notag\\
+&= \int \half\{\cc{\psi}^\dagger_{\vect{p}}(\alpha_rp_r+\alpha_mm)\psi_{\vect{p}}-\psi^\dagger_{\vect{p}}(\alpha^\dagger_rp_r+\alpha^\dagger_mm)\cc{\psi}_{\vect{p}}\}\,d^3p \notag\\
+&\qquad\qquad +\int (\vect{p}^2+m^2)^{\half}\,\half(\cc{\psi}^\dagger_{\vect{p}}\psi_{\vect{p}}+\psi^\dagger_{\vect{p}}\cc{\psi}_{\vect{p}})\,d^3p. \eqn{82}
+\end{align}
+From \er{76}, the first integral in \er{82} is the same as \er{79} and is just $H_{P'}$. The second integral is an infinite constant and is minus the energy of all the negative-energy electrons of the vacuum distribution.
+
+We may take either $H_P$ or $H_{P'}$ as the Hamiltonian. The Heisenberg equation of motion for $\psi_{a\vect{x}}$ is thus
+\[
+\partial\psi_{a\vect{x}}/\partial x_0 = [\psi_{a\vect{x}},H_P] = [\psi_{a\vect{x}},H_{P'}],
+\]
+and if we work this out we just get back to the wave equation for $\psi$, namely \er{66}.
+
+We must now look into the question of whether the theory is relativistic. It is built up from operators $\psi$ which satisfy the field equations \er{66}. These equations are the same as the wave equation for the one-electron wave function and are known to be invariant under Lorentz transformations, provided $\psi$ transforms according to the law \er[XI]{20} of Chapter XI. Our present theory goes beyond the one-electron theory in that anticommutation relations are introduced for the $\psi$'s and $\cc{\psi}$'s, and it becomes necessary to verify that these anticommutation relations are Lorentz invariant.
+
+We proceed by a method analogous to that of \sr{75}. We take two general points $x$ and $x'$ in space-time and form the anticommutator
+\begin{equation}
+K_{ab}(x,x') = \psi_a(x)\cc{\psi}_b(x')+\cc{\psi}_b(x')\psi_a(x).
+\eqn{83}
+\end{equation}
+We can evaluate it by working directly from the anticommutation relations \er{71} for the Fourier components of $\psi$ and $\cc{\psi}$. A simpler way is to note certain properties that $K_{ab}(x,x')$ must have, namely
+\begin{enumerate}[label=(\roman*)]
+\item it involves $x_\mu$ and $x_\mu'$ only through their difference $x_\mu-x_\mu'$;
+% Source PDF 311
+\origpage{297}%
+\item it satisfies the wave equation
+\begin{equation}
+\left(i\hbar\pd{}{x_0}+i\hbar\alpha_r\pd{}{x_r}-\alpha_mm\right)_{ab}K_{bc}(x,x') = 0
+\eqn{84}
+\end{equation}
+on account of $\psi(x)$ satisfying \er{66};
+\item for $x_0 = x_0'$ it has the value $\delta_{ab}\,\delta(\vect{x}-\vect{x}')$, as follows from the third of equations \er{70}.
+\end{enumerate}
+
+These properties are sufficient to fix $K_{ab}(x,x')$ completely, since (iii) fixes it for $x_0 = x_0'$, (ii) shows how it depends on $x_0$, and (i) then shows how it depends on $x_0'$. The solution is easily seen to be
+\begin{equation}
+K_{ab}(x,x') = h^{-3}\int\sum\half\{1+(\alpha_rp_r+\alpha_mm)/p_0\}_{ab}\,e^{-i(x-x').p/\hbar}\,d^3p,
+\eqn{85}
+\end{equation}
+where the $\sum$ means a summation over the two values $\pm(\vect{p}^2+m^2)^{\half}$ for $p_0$ with particular values for $p_1$, $p_2$, $p_3$. It satisfies (ii) since the operator in \er{84} produces the factor $(p_0-\alpha_rp_r-\alpha_mm)$ in the integrand of \er{85}, which factor gives zero when multiplied on the left into the factor $\{\,\}$. It satisfies (iii) since, with $x_0 = x_0'$, the summation over $p_0$ makes the second term in $\{\,\}$ cancel out.
+
+The law of transformation for $\psi$ and $\cc{\psi}$ given in \sr{68} has the effect of making the quantities $\cc{\psi}^\dagger(x')\alpha_\mu\psi(x)$ transform like the four components of a 4-vector and making $\cc{\psi}^\dagger(x')\alpha_m\psi(x)$ invariant. Thus
+\begin{equation}
+l^\mu\cc{\psi}^\dagger(x')\alpha_\mu\psi(x)+S\cc{\psi}^\dagger(x')\alpha_m\psi(x)
+\eqn{86}
+\end{equation}
+is invariant with $l^\mu$ any 4-vector and $S$ any scalar. The invariance of \er{86} must be sufficient to ensure the correct transformation law for $\psi$ and $\cc{\psi}$, since it enables one to deduce the invariance of the wave equation for $\psi$, by taking $l^\mu = i\hbar\,\partial/\partial x_\mu$, $S = -m$.
+
+The invariance of \er{86} leads to the invariance of
+\[
+(l^\mu\alpha_\mu+S\alpha_m)_{ab}\{\cc{\psi}_a(x')\psi_b(x)+\psi_b(x)\cc{\psi}_a(x')\}.
+\]
+Thus
+\begin{equation}
+(l^\mu\alpha_\mu+S\alpha_m)_{ab}K_{ba}(x,x')
+\eqn{87}
+\end{equation}
+should be invariant with $K_{ab}(x,x')$ given by \er{85}, and its invariance would be sufficient to ensure the invariance of the anticommutation relations. We get for \er{87}
+\begin{align}
+&h^{-3}\int\sum\half(l^\mu\alpha_\mu+S\alpha_m)_{ab}(p_0+\alpha_rp_r+\alpha_mm)_{ba}\,e^{-i(x-x').p/\hbar}p_0^{-1}\,d^3p \notag\\
+&\qquad = h^{-3}\int\sum\half\{(l_0-l_s\alpha_s+S\alpha_m)(p_0+\alpha_rp_r+\alpha_mm)\}_{aa}\,e^{-i(x-x').p/\hbar}p_0^{-1}\,d^3p \notag\\
+&\qquad = h^{-3}\int\sum 2(l_0p_0-l_rp_r+Sm)e^{-i(x-x').p/\hbar}p_0^{-1}\,d^3p. \eqn{88}
+\end{align}
+This is Lorentz invariant because the differential element $p_0^{-1}\,d^3p$ is
+% Source PDF 312
+\origpage{298}%
+Lorentz invariant. Thus the relativistic invariance of the theory is proved.
+
+\sect{79}{The interaction}
+The complete Hamiltonian for electrons and positrons interacting with the electromagnetic field is
+\begin{equation}
+H = H_F+H_P+H_Q,
+\eqn{89}
+\end{equation}
+where $H_F$ is the Hamiltonian for the electromagnetic field alone, given by \er{19} or \er{45}, $H_P$ is the Hamiltonian for the electrons and positrons alone, given by \er{80} or \er{81}, and $H_Q$ is the interaction energy, involving the dynamical variables of the electrons and positrons as well as those of the electromagnetic field. We take
+\begin{equation}
+H_Q = \int A^\mu j_\mu\,d^3x,
+\eqn{90}
+\end{equation}
+with $j_\mu$ given by \er{77} and \er{78}, as we shall see that this gives the correct equations of motion. Thus, with neglect of infinite numerical terms,
+\begin{multline}
+H = \int \{\cc{\psi}^\dagger\alpha_r(-i\hbar\psi^r-eA^r\psi)+\cc{\psi}^\dagger\alpha_m m\psi-\half eA^0(\cc{\psi}^\dagger\psi-\psi^\dagger\cc{\psi})\}\,d^3x \\
+-(8\pi)^{-1}\int (B_\mu B^\mu+A_\mu{}^r A^{\mu r})\,d^3x.
+\eqn{91}
+\end{multline}
+
+Let us work out the Heisenberg equations of motion that follow from the Hamiltonian \er{91}. We have
+\begin{align*}
+i\hbar\,\partial\psi_{a\vect{x}}/\partial x_0 &= \psi_{a\vect{x}}H-H\psi_{a\vect{x}} = \psi_{a\vect{x}}(H_P+H_Q)-(H_P+H_Q)\psi_{a\vect{x}} \\
+&= \int [\psi_{a\vect{x}},\cc{\psi}_{b\vect{x}'}]_+\{\alpha_r(-i\hbar\psi_{\vect{x}'}{}^{r'}-eA^r{}_{\vect{x}'}\psi_{\vect{x}'})+\alpha_m m\psi_{\vect{x}'}-eA^0{}_{\vect{x}'}\psi_{\vect{x}'}\}_b\,d^3x' \\
+&= \{\alpha_r(-i\hbar\psi_{\vect{x}}{}^{r}-eA^r{}_{\vect{x}}\psi_{\vect{x}})+\alpha_m m\psi_{\vect{x}}-eA^0{}_{\vect{x}}\psi_{\vect{x}}\}_a.
+\end{align*}
+Thus
+\begin{equation}
+\left\{\alpha_\mu\left(i\hbar\pd{}{x_\mu}+eA^\mu\right)-\alpha_m m\right\}\psi = 0.
+\eqn{92}
+\end{equation}
+This agrees with the one-electron wave equation \er[XI]{11} of Chapter XI. Since $H$ is real, the equation of motion for $\cc{\psi}$ will be the conjugate of the equation of motion for $\psi$ and so will agree with \er[XI]{12} of Chapter XI. Thus the interaction \er{90} gives correctly the action of the field on the electrons and positrons. Further we have, making use of the P.B.\ relations in \er{46},
+\begin{align}
+\partial A_\mu/\partial x_0 &= [A_\mu,H] = [A_\mu,H_F] \notag\\
+&= B_\mu
+\eqn{93}
+\end{align}
+% Source PDF 313
+\origpage{299}%
+and
+\begin{align}
+\partial B_{\mu\vect{x}}/\partial x_0 &= [B_{\mu\vect{x}},H] = [B_{\mu\vect{x}},H_F]+[B_{\mu\vect{x}},H_Q] \notag\\
+&= \nabla^2A_{\mu\vect{x}}+\int [B_{\mu\vect{x}},A^\nu{}_{\vect{x}'}]j_{\nu\vect{x}'}\,d^3x' \notag\\
+&= \nabla^2A_{\mu\vect{x}}+4\pi j_{\mu\vect{x}}.
+\eqn{94}
+\end{align}
+\er{93} and \er{94} lead to
+\begin{equation}
+\Box A_\mu = 4\pi j_\mu,
+\eqn{95}
+\end{equation}
+which agrees with the Maxwell theory and shows that the interaction \er{90} gives correctly the action of the electrons and positrons on the field.
+
+To complete the theory we must bring in the supplementary conditions \er{54}. We must verify that they are in agreement with the equations of motion. The method used in \sr{77}, which consisted in showing that the supplementary conditions at different times in the Heisenberg picture are consistent with one another, is no longer applicable, because the quantum conditions connecting dynamical variables at different times get altered by the interaction in a way that is too complicated to be worked out. So we shall obtain all the supplementary conditions affecting the dynamical variables at one instant of time and check whether they are consistent.
+
+We have again equations \er{56}. A further differentiation with respect to $x_0$ gives
+\begin{equation}
+\Box\partial A_\mu/\partial x_\mu \approx 0.
+\eqn{96}
+\end{equation}
+Now the equation of motion for $\psi$, namely \er{92}, leads, as in \sr{68}, to
+\[
+\partial(\cc{\psi}^\dagger\alpha_\mu\psi)/\partial x_\mu = 0,
+\]
+This is the same as
+\begin{equation}
+\partial j_\mu/\partial x_\mu = 0,
+\eqn{97}
+\end{equation}
+because the difference between $-e\cc{\psi}^\dagger\psi$ and $j_0$ is constant in time, even though it is infinite. From \er{95} we now see that \er{96} holds as a strong equation. Thus equations \er{56} are the only independent supplementary conditions affecting the dynamical variables at one instant of time. The first of them gives \er{57}, as before, and the second now gives, with the help of \er{95} for $\mu = 0$,
+\begin{equation}
+(A_0{}^r+B_r)^r+4\pi j_0 \approx 0.
+\eqn{98}
+\end{equation}
+This may be written
+\begin{equation}
+(A_0+U)^{rr}+4\pi j_0 \approx 0
+\eqn{99}
+\end{equation}
+or, from \er{39},
+\begin{equation}
+\div\bvec{\mathcal{E}}-4\pi j_0 \approx 0,
+\eqn{100}
+\end{equation}
+and is just one of the Maxwell equations.
+
+% Source PDF 314
+\origpage{300}%
+One can see without detailed calculation that, for any two points $x$ and $x'$ at the same time,
+\[
+[j_{0\vect{x}},j_{0\vect{x}'}] = 0,
+\]
+since, from the form of \er{70}, the P.B.\ must be a multiple of $\delta(\vect{x}-\vect{x}')$ and cannot contain derivatives of $\delta(\vect{x}-\vect{x}')$, while also it has to be antisymmetrical between $\vect{x}$ and $\vect{x}'$. Thus the extra terms $4\pi j_{0\vect{x}}$ in equations \er{98} for various values of $\vect{x}$, as compared with the corresponding equations \er{58}, commute with one another as well as with all the other dynamical variables occurring in \er{58} and \er{57}. It follows that these extra terms will not disturb the consistency of \er{58} and \er{57}, and hence \er{98} and \er{57} are consistent.
+
+Our method of introducing interaction into the theory was not relativistic, since the interaction energy \er{90} involves the dynamical variables at an instant of time in some Lorentz frame. It therefore becomes questionable whether the theory with interaction is a relativistic one. Our field equations, namely \er{92} and \er{95}, are evidently relativistic and so are the supplementary conditions \er{54}. It remains uncertain whether the quantum conditions are Lorentz invariant.
+
+We know the quantum conditions connecting all our dynamical variables $A_{\mu\vect{x}}$, $B_{\mu\vect{x}}$, $\psi_{a\vect{x}}$, $\cc{\psi}_{a\vect{x}}$ at a given time $x_0$. We cannot, as mentioned above, work out the general quantum conditions connecting dynamical variables at any two points in space-time, because the interaction makes it too complicated. We shall therefore make an infinitesimal Lorentz transformation and work out the quantum conditions at a given time in the new frame of reference. If we can establish that the quantum conditions are invariant under infinitesimal Lorentz transformations, their invariance under finite Lorentz transformations will follow.
+
+Let $x_0^{*}$ be the time coordinate in the new frame of reference. It is connected with the original coordinates by
+\begin{equation}
+x_0^{*} = x_0+\epsilon v_r x_r,
+\eqn{101}
+\end{equation}
+where $\epsilon$ is an infinitesimal number and $v_r$ is a three-dimensional vector, $\epsilon v_r$ being the relative velocity of the two frames. We shall neglect terms of order $\epsilon^2$.
+
+A field quantity $\kappa$ at the place $\vect{x}$ at the time $x_0^{*}$ in the new frame has the value
+\begin{equation}
+\kappa(\vect{x},x_0^{*}) = \kappa(\vect{x},x_0)+(x_0^{*}-x_0)\,\partial\kappa_{\vect{x}}/\partial x_0 = \kappa(\vect{x},x_0)+\epsilon v_r x_r[\kappa_{\vect{x}},H].
+\eqn{102}
+\end{equation}
+% Source PDF 315
+\origpage{301}%
+Its P.B.\ with another such field quantity $\lambda(\vect{x}',x_0^{*})$ is
+\begin{align}
+[\kappa(\vect{x},x_0^{*}),\lambda(\vect{x}',x_0^{*})] &= [\kappa(\vect{x},x_0)+\epsilon v_r x_r[\kappa_{\vect{x}},H],\lambda(\vect{x}',x_0)+\epsilon v_s x_s'[\lambda_{\vect{x}'},H]] \notag\\
+&= [\kappa(\vect{x},x_0),\lambda(\vect{x}',x_0)]+\epsilon v_s x_s'[\kappa_{\vect{x}},[\lambda_{\vect{x}'},H]]+\epsilon v_r x_r[[\kappa_{\vect{x}},H],\lambda_{\vect{x}'}] \notag\\
+&= [\kappa(\vect{x},x_0),\lambda(\vect{x}',x_0)]+\epsilon v_r(x_r'-x_r)[\kappa_{\vect{x}},[\lambda_{\vect{x}'},H]] \notag\\
+&\qquad\qquad +\epsilon v_r x_r[[\kappa_{\vect{x}},\lambda_{\vect{x}'}],H].
+\eqn{103}
+\end{align}
+If $\kappa$ and $\lambda$ are $\psi$ or $\cc{\psi}$ variables, we should be interested in their anticommutator instead of their P.B. Using the notation \er{69} for the anticommutator, we have
+\begin{align}
+&[\kappa(\vect{x},x_0^{*}),\lambda(\vect{x}',x_0^{*})]_+ \notag\\
+&\quad = [\kappa(\vect{x},x_0),\lambda(\vect{x}',x_0)]_+ +\epsilon v_r x_r'[\kappa_{\vect{x}},[\lambda_{\vect{x}'},H]]_+ +\epsilon v_r x_r[[\kappa_{\vect{x}},H],\lambda_{\vect{x}'}]_+ \notag\\
+&\quad = [\kappa(\vect{x},x_0),\lambda(\vect{x}',x_0)]_+ +\epsilon v_r(x_r'-x_r)[\kappa_{\vect{x}},[\lambda_{\vect{x}'},H]]_+ +\epsilon v_r x_r[[\kappa_{\vect{x}},\lambda_{\vect{x}'}]_+,H].
+\eqn{104}
+\end{align}
+With $\kappa$ and $\lambda$ any two of the basic variables $A_\mu$, $B_\mu$, $\psi_a$, $\cc{\psi}_a$, the P.B.\ $[\kappa_{\vect{x}},\lambda_{\vect{x}'}]$ or anticommutator $[\kappa_{\vect{x}},\lambda_{\vect{x}'}]_+$, as the case may be, is a number, and so the last term in \er{103} or \er{104} vanishes. We are left with
+\begin{multline}
+[\kappa(\vect{x},x_0^{*}),\lambda(\vect{x}',x_0^{*})]_\pm = [\kappa(\vect{x},x_0),\lambda(\vect{x}',x_0)]_\pm \\
++\epsilon v_r(x_r'-x_r)[\kappa_{\vect{x}},[\lambda_{\vect{x}'},H_P+H_F]]_\pm +\epsilon v_r(x_r'-x_r)[\kappa_{\vect{x}},[\lambda_{\vect{x}'},H_Q]]_\pm,
+\eqn{105}
+\end{multline}
+where $[\kappa,\lambda]_\pm$ denotes the P.B.\ or the anticommutator, as the case may be. From the form \er{90} for $H_Q$ we see that $[\lambda_{\vect{x}'},H_Q]$ can involve only the dynamical variables $A_{\mu\vect{x}'}$, $\psi_{a\vect{x}'}$, $\cc{\psi}_{a\vect{x}'}$ and cannot involve any derivatives of these variables. It follows that $[\kappa_{\vect{x}},[\lambda_{\vect{x}'},H_Q]]_\pm$, if it does not vanish, will be a multiple of $\delta(\vect{x}-\vect{x}')$ and will not contain terms with derivatives of $\delta(\vect{x}-\vect{x}')$. Hence the last term of \er{105} vanishes. We can conclude that $[\kappa(\vect{x},x_0^{*}),\lambda(\vect{x}',x_0^{*})]_\pm$ has the same value as when there is no interaction, and is thus Lorentz invariant from our earlier work.
+
+A possible criticism of the above proof should be noted. At several places we worked out expressions in powers of $\epsilon$ and neglected $\epsilon^2$. Such a procedure cannot be valid for calculating $[\kappa(x),\lambda(x')]_\pm$ with $x$ and $x'$ two general points in space-time lying close together, so that $x_\mu-x_\mu'$ is of order $\epsilon$, because the result of the calculation should be a function of the $(x_\mu-x_\mu')$'s having a singularity when the 4-vector $x-x'$ lies on the light-cone and such a function, of course, cannot be expanded as a power series in the $(x_\mu-x_\mu')$'s.
+
+% Source PDF 316
+\origpage{302}%
+To validate the argument we should reformulate it so as to avoid the use of the $\delta$ function. Instead of evaluating $[\kappa(\vect{x},x_0^{*}),\lambda(\vect{x}',x_0^{*})]_\pm$, we should evaluate
+\begin{equation}
+\left[\int a_{\vect{x}}\kappa(\vect{x},x_0^{*})\,d^3x,\int b_{\vect{x}'}\lambda(\vect{x}',x_0^{*})\,d^3x'\right]_\pm,
+\eqn{106}
+\end{equation}
+where $a_{\vect{x}}$ and $b_{\vect{x}}$ are two arbitrary continuous functions of $x_1$, $x_2$, $x_3$. Then the quantities that we need to expand in powers of $\epsilon$ all vary continuously with a continuous change in the direction of the time-axis, and the expansions are justifiable. The equations that we now get are those of the previous argument multiplied by $a_{\vect{x}}b_{\vect{x}'}\,d^3x\,d^3x'$ and integrated. We are led to the same conclusion---that the P.B.\ or anticommutator has the same value as when there is no interaction.
+
+It will be seen that the reason why the interaction does not disturb the quantum conditions is because it is so simple, involving only the basic dynamical variables and not their derivatives. The P.B.s and anticommutators have the same values as with no interaction provided they refer to variables at two points in space-time that are at the same time with respect to some observer. This means the two points must be outside each other's light-cones and may approach coincidence only along a path lying outside the light-cone.
+
+\sect{80}{The physical variables}
+A ket $\ket{P}$ that represents a physical state must satisfy the supplementary conditions
+\begin{equation}
+(B_0+A_r{}^r)\ket{P} = 0, \qquad (\div\bvec{\mathcal{E}}-4\pi j_0)\ket{P} = 0.
+\eqn{107}
+\end{equation}
+A dynamical variable is physical if, when multiplied into any ket satisfying these conditions, it gives another ket satisfying these conditions. This requires that it shall commute with the quantities
+\begin{equation}
+B_0+A_r{}^r, \qquad \div\bvec{\mathcal{E}}-4\pi j_0.
+\eqn{108}
+\end{equation}
+Let us see what simple dynamical variables have this property.
+
+The transverse field variables $\mathcal{A}_r$, $\mathcal{B}_r$ evidently commute with the quantities \er{108} and are physical. The variable $\psi_a$ commutes with the first of the quantities \er{108} but not the second and is thus not physical. We have
+\begin{align*}
+i\hbar[\psi_{a\vect{x}},\cc{\psi}_{b\vect{x}'}\,.\,\psi_{b\vect{x}'}] &= (\psi_{a\vect{x}}\cc{\psi}_{b\vect{x}'}+\cc{\psi}_{b\vect{x}'}\psi_{a\vect{x}})\psi_{b\vect{x}'} \\
+&= \delta_{ab}\,\delta(\vect{x}-\vect{x}')\psi_{b\vect{x}'} = \psi_{a\vect{x}}\,\delta(\vect{x}-\vect{x}').
+\end{align*}
+Thus
+\begin{equation}
+[\psi_{a\vect{x}},j_{0\vect{x}'}] = ie/\hbar\,.\,\psi_{a\vect{x}}\,\delta(\vect{x}-\vect{x}').
+\eqn{109}
+\end{equation}
+% Source PDF 317
+\origpage{303}%
+From \er{42}
+\[
+[e^{ieV_{\vect{x}}/\hbar},\div\bvec{\mathcal{E}}_{\vect{x}'}] = 4\pi ie/\hbar\,.\,e^{ieV_{\vect{x}}/\hbar}\delta(\vect{x}-\vect{x}').
+\]
+Hence
+\begin{align*}
+[e^{ieV_{\vect{x}}/\hbar}\psi_{a\vect{x}},\div\bvec{\mathcal{E}}_{\vect{x}'}-4\pi j_{0\vect{x}'}] &= [e^{ieV_{\vect{x}}/\hbar},\div\bvec{\mathcal{E}}_{\vect{x}'}]\psi_{a\vect{x}}-4\pi e^{ieV_{\vect{x}}/\hbar}[\psi_{a\vect{x}},j_{0\vect{x}'}] \\
+&= 0.
+\end{align*}
+Thus if we put
+\begin{equation}
+\psi^{*}_{a\vect{x}} = e^{ieV_{\vect{x}}/\hbar}\psi_{a\vect{x}},
+\eqn{110}
+\end{equation}
+$\psi^{*}_{a\vect{x}}$ commutes with both expressions \er{108} and is physical. Similarly $\cc{\psi}^{*}_{a\vect{x}}$ is physical. The variables $\mathcal{A}_r$, $\mathcal{B}_r$, $\psi^{*}_a$, $\cc{\psi}^{*}_a$ are the only independent physical variables, apart from the quantities \er{108} themselves.
+
+We have
+\begin{equation}
+j_0 = -\half e(\cc{\psi}^{*\dagger}\psi^{*}-\psi^{*\dagger}\cc{\psi}^{*}), \qquad j_r = -e\cc{\psi}^{*\dagger}\alpha_r\psi^{*}.
+\eqn{111}
+\end{equation}
+Thus the charge density and current are physical. Also it is easily seen that $\bvec{\mathcal{E}}$ and $\bvec{\mathcal{H}}$ are physical, just as in the case when there are no electrons and positrons present. All those variables are physical that are unaffected by the arbitrariness that exists in the electromagnetic potentials in the Maxwell theory.
+
+The operator $\psi_{a\vect{x}}$ represents the creation of a positron or the annihilation of an electron at the place $\vect{x}$. Let us see what is the physical significance of the operator $\psi^{*}_{a\vect{x}}$. From \er{44}
+\[
+i\hbar[e^{ieV_{\vect{x}}/\hbar},\mathcal{E}_{r\vect{x}'}] = ee^{ieV_{\vect{x}}/\hbar}(x_r-x_r')|\vect{x}-\vect{x}'|^{-3},
+\]
+and hence
+\[
+i\hbar[\psi^{*}_{a\vect{x}},\mathcal{E}_{r\vect{x}'}] = e\psi^{*}_{a\vect{x}}(x_r-x_r')|\vect{x}-\vect{x}'|^{-3}
+\]
+or
+\begin{equation}
+\mathcal{E}_{r\vect{x}'}\psi^{*}_{a\vect{x}} = \psi^{*}_{a\vect{x}}\{\mathcal{E}_{r\vect{x}'}+e(x_r'-x_r)|\vect{x}'-\vect{x}|^{-3}\}.
+\eqn{112}
+\end{equation}
+Take a state $\ket{P}$ for which $\mathcal{E}_r$ at a certain point $\vect{x}'$ certainly has the numerical value $c_r$, so that
+\[
+\mathcal{E}_{r\vect{x}'}\ket{P} = c_r\ket{P}.
+\]
+Then from \er{112}
+\[
+\mathcal{E}_{r\vect{x}'}\psi^{*}_{a\vect{x}}\ket{P} = \{c_r+e(x_r'-x_r)|\vect{x}'-\vect{x}|^{-3}\}\psi^{*}_{a\vect{x}}\ket{P},
+\]
+so for the state $\psi^{*}_{a\vect{x}}\ket{P}$, $\mathcal{E}_r$ at the point $\vect{x}'$ certainly has the value
+\[
+c_r+e(x_r'-x_r)|\vect{x}'-\vect{x}|^{-3}.
+\]
+This means that the operator $\psi^{*}_{a\vect{x}}$, besides creating a positron or annihilating an electron at the point $\vect{x}$, increases the electric field at the point $\vect{x}'$ by $e(x_r'-x_r)|\vect{x}'-\vect{x}|^{-3}$, which is just the classical Coulomb field at $\vect{x}'$ of a positron with charge $e$ at the point $\vect{x}$. Thus the operator $\psi^{*}_{a\vect{x}}$ creates a positron at the point $\vect{x}$ \emph{together with its Coulomb field}, or else annihilates an electron at $\vect{x}$ \emph{together with its Coulomb field}.
+
+For electrons and positrons interacting with the electromagnetic
+% Source PDF 318
+\origpage{304}%
+field it is the variables $\psi^{*}$, $\cc{\psi}^{*}$, rather than the variables $\psi$, $\cc{\psi}$, that correspond to the physical processes of creation and annihilation of electrons and positrons, since these processes must always be accompanied by the appropriate Coulomb change in the electric field around the point where the particle is created or annihilated. It is easily seen that the variables $\psi^{*}_{a\vect{x}}$, $\cc{\psi}^{*}_{a\vect{x}}$ satisfy the same anticommutation relations \er{70} as the unstarred variables. When we pass to the momentum representation the important quantities will be, not the unphysical variables $\psi_{\vect{p}}$ defined by \er{67}, but the physical variables $\psi^{*}_{\vect{p}}$ defined by
+\begin{equation}
+\psi^{*}_{\vect{x}} = h^{-\frac32}\int e^{i(\vect{x}\vect{p})/\hbar}\psi^{*}_{\vect{p}}\,d^3p, \qquad \psi^{*}_{\vect{p}} = h^{-\frac32}\int e^{-i(\vect{x}\vect{p})/\hbar}\psi^{*}_{\vect{x}}\,d^3x.
+\eqn{113}
+\end{equation}
+We must now replace \er{68} by
+\[
+\xi^{*}_{\vect{p}} = \frac12\left\{1+\frac{\alpha_r p_r+\alpha_m m}{(\vect{p}^2+m^2)^{\half}}\right\}\psi^{*}_{\vect{p}}, \qquad \zeta^{*}_{\vect{p}} = \frac12\left\{1-\frac{\alpha_r p_r+\alpha_m m}{(\vect{p}^2+m^2)^{\half}}\right\}\psi^{*}_{\vect{p}},
+\]
+and take $\xi^{*}_{\vect{p}}$ to represent the annihilation of an electron of momentum $\vect{p}$, $\cc{\xi}^{*}_{\vect{p}}$ the creation of an electron of momentum $\vect{p}$, $\zeta^{*}_{\vect{p}}$ the creation of a positron of momentum $-\vect{p}$ and $\cc{\zeta}^{*}_{\vect{p}}$ the annihilation of a positron of momentum $-\vect{p}$. The variables $\psi^{*}_{\vect{p}}$, $\cc{\psi}^{*}_{\vect{p}}$, $\xi^{*}_{\vect{p}}$, $\cc{\xi}^{*}_{\vect{p}}$, $\zeta^{*}_{\vect{p}}$, $\cc{\zeta}^{*}_{\vect{p}}$ will all satisfy the same anticommutation relations as the corresponding unstarred variables.
+
+We can express the Hamiltonian entirely in terms of physical variables. We have
+\[
+\psi^{*r} = e^{ieV/\hbar}(\psi^r+ie/\hbar\,.\,V^r\psi).
+\]
+Thus
+\begin{align*}
+H_P+H_Q &= \int \{\cc{\psi}^\dagger\alpha_r[-i\hbar\psi^r-e(\mathcal{A}^r-V^r)\psi]+\cc{\psi}^\dagger\alpha_m m\psi+A^0j_0\}\,d^3x \\
+&= \int \{\cc{\psi}^{*\dagger}\alpha_r(-i\hbar\psi^{*r}-e\mathcal{A}^r\psi^{*})+\cc{\psi}^{*\dagger}\alpha_m m\psi^{*}+A^0j_0\}\,d^3x.
+\end{align*}
+The last term in the integrand here should be combined with $H_{FL}$. From \er{49} and \er{57}
+\begin{align*}
+H_{FL} &\approx -(8\pi)^{-1}\int (U-A_0)(U+A_0)^{rr}\,d^3x \\
+&\approx \half\int (U-A_0)j_0\,d^3x
+\end{align*}
+with the help of \er{99}. Thus
+\[
+H_{FL}+\int A^0j_0\,d^3x \approx \half\int (U+A_0)j_0\,d^3x.
+\]
+Integrating \er{99} with the help of formula \er[VI]{72} of \sr{38}, we get
+\[
+A_{0\vect{x}}+U_{\vect{x}} \approx \int \frac{j_{0\vect{x}'}}{|\vect{x}-\vect{x}'|}\,d^3x',
+\]
+% Source PDF 319
+\origpage{305}%
+and hence
+\[
+H_{FL}+\int A^0j_0\,d^3x \approx \frac12\iint \frac{j_{0\vect{x}}j_{0\vect{x}'}}{|\vect{x}-\vect{x}'|}\,d^3x\,d^3x'.
+\]
+Thus we get
+\[
+H \approx H^{*}
+\]
+with
+\begin{multline}
+H^{*} = \int \{\cc{\psi}^{*\dagger}\alpha_r(-i\hbar\psi^{*r}-e\mathcal{A}^r\psi^{*})+\cc{\psi}^{*\dagger}\alpha_m m\psi^{*}\}\,d^3x \\
++H_{FT}+\frac12\iint \frac{j_{0\vect{x}}j_{0\vect{x}'}}{|\vect{x}-\vect{x}'|}\,d^3x\,d^3x'.
+\eqn{114}
+\end{multline}
+
+We may use $H^{*}$ instead of $H$ as our Hamiltonian. It leads to the same Schrödinger equation for a physical ket, since if $\ket{P}$ is physical
+\[
+H^{*}\ket{P} = H\ket{P}.
+\]
+Also it leads to the same Heisenberg equations of motion for physical variables, since if $\xi$ is a physical variable
+\[
+[\xi,H^{*}] \approx [\xi,H].
+\]
+Thus $H^{*}$ and $H$ are equivalent Hamiltonians for the physical quantities, and the others do not matter.
+
+$H^{*}$ involves only physical variables. The longitudinal field variables do not appear in it. Instead of them we have the last term of \er{114}, which is just the Coulomb interaction energy of any charges that are present. The appearance of such a term in a relativistic theory is rather strange, as it is an energy associated with the instantaneous propagation of forces. It appears as a result of our having transformed the theory a long way from the Heisenberg form in which the relativistic invariance of the theory is manifest.
+
+We could set up a representation by taking as standard ket the product of the standard ket $\ket{0_F}$ for the electromagnetic field alone, given by \er{61} and \er{62}, with the standard ket $\ket{0_P}$ for the electrons and positrons alone, given by \er{74}. This representation would not be a convenient one, however, because its standard ket does not satisfy the second of the supplementary conditions \er{107}.
+
+We get a more convenient representation if we take another standard ket $\ket{Q}$ satisfying
+\begin{gather}
+(B_0+A_r{}^r)\ket{Q} = 0, \qquad (\div\bvec{\mathcal{E}}-4\pi j_0)\ket{Q} = 0,
+\eqn{115}\\
+\cc{\mathcal{A}}_{r\vect{k}}\ket{Q} = 0, \qquad \xi^{*}_{a\vect{p}}\ket{Q} = 0, \qquad \cc{\zeta}^{*}_{a\vect{p}}\ket{Q} = 0.
+\eqn{116}
+\end{gather}
+These conditions are consistent, because the operators on $\ket{Q}$ in them all commute or anticommute with each other, and there are enough of them to fix $\ket{Q}$ completely, apart from a numerical factor,
+% Source PDF 320
+\origpage{306}%
+because there are as many of them as of the conditions for $\ket{0_F}\ket{0_P}$. The conditions \er{115} show that $\ket{Q}$ satisfies the supplementary conditions and so represents a physical state. The conditions \er{116} show that $\ket{Q}$ represents a state for which there are no photons, electrons, or positrons present.
+
+Any ket $\ket{P}$ that satisfies the supplementary conditions \er{107} and so represents a physical state can be expressed as some physical variable multiplied into $\ket{Q}$. The only independent physical variables that give non-vanishing results when applied to $\ket{Q}$ are $\mathcal{A}_{r\vect{k}}$, $\cc{\xi}^{*}_{a\vect{p}}$, $\zeta^{*}_{a\vect{p}}$. Hence
+\begin{equation}
+\ket{P} = \Psi(\mathcal{A}_{r\vect{k}},\cc{\xi}^{*}_{a\vect{p}},\zeta^{*}_{a\vect{p}})\ket{Q}.
+\eqn{117}
+\end{equation}
+Thus $\ket{P}$ is represented by a wave functional $\Psi$ involving the variables $\mathcal{A}_{r\vect{k}}$, $\cc{\xi}^{*}_{a\vect{p}}$, $\zeta^{*}_{a\vect{p}}$. It is a power series in these variables, the various terms in it corresponding to the existence of various numbers of photons, electrons, and positrons, with the Coulomb fields around the electrons and positrons.
+
+In using the representation \er{117} together with the Hamiltonian $H^{*}$, we have a form of the theory in which we can ignore the conditions \er{115}, as they have no effect on the kets \er{117}. We must retain the conditions \er{116}. The longitudinal variables then no longer appear in the theory.
+
+\sect{81}{Interpretation}
+The foregoing work establishes the basic equations of quantum electrodynamics. There are two forms of the theory, involving the Hamiltonians $H$ and $H^{*}$ respectively. We must now consider the interpretation and application of the theory. We shall take the $H^{*}$ form for definiteness. The argument would be essentially the same with the $H$ form.
+
+The ket $\ket{Q}$ represents a state for which there are no photons, electrons, or positrons present. One would be inclined to suppose this state to be the perfect vacuum, but it cannot be, because it is not stationary. For it to be stationary we should need to have
+\[
+H^{*}\ket{Q} = C\ket{Q}
+\]
+with $C$ a number. Now $H^{*}$ contains the terms
+\begin{equation}
+-e\int \cc{\psi}^{*\dagger}\alpha_r\mathcal{A}^r\psi^{*}\,d^3x+\frac12\iint \frac{j_{0\vect{x}}j_{0\vect{x}'}}{|\vect{x}-\vect{x}'|}\,d^3x\,d^3x',
+\eqn{118}
+\end{equation}
+which do not give numerical factors when applied to $\ket{Q}$ and which therefore spoil the stationary character of $\ket{Q}$.
+
+% Source PDF 321
+\origpage{307}%
+Let us call the state $Q$ represented by $\ket{Q}$ the no-particle state at a certain time. If we start with the no-particle state it does not remain the no-particle state. Particles get created where none previously existed, their energy coming from the interaction part of the Hamiltonian.
+
+To study this spontaneous creation of particles, we take the ket $\ket{Q}$ as initial ket in the Schrödinger picture and treat the terms \er{118} as a perturbation giving rise to a probability of the state $Q$ jumping into another state, in accordance with the theory of \sr{44}. The first of them, resolved into its Fourier components, contains a part
+\begin{equation}
+-e(\alpha_r)_{ab}\iint \mathcal{A}^r{}_{\vect{k}}\,\cc{\xi}^{*}_{a\vect{p}}\,\zeta^{*}_{b\,\vect{p}+\vect{k}\hbar}\,d^3k\,d^3p,
+\eqn{119}
+\end{equation}
+which causes transitions in which a photon is emitted and simultaneously an electron-positron pair is created. After a short time the transition probability is proportional to the squared length of the ket formed by multiplying \er{119} into the initial ket $\ket{Q}$, which is
+\begin{align*}
+&e^2(\cc{\alpha}_r)_{ab}(\alpha_s)_{cd}\iiiint \bra{Q}\cc{\zeta}^{*}_{a\,\vect{p}+\vect{k}\hbar}\,\xi^{*}_{b\vect{p}}\,\cc{\mathcal{A}^r}{}_{\vect{k}}\,\mathcal{A}^s{}_{\vect{k}'}\,\cc{\xi}^{*}_{c\vect{p}'}\,\zeta^{*}_{d\,\vect{p}'+\vect{k}'\hbar}\ket{Q}\,d^3k\,d^3p\,d^3k'\,d^3p' \\
+&\quad = e^2(\cc{\alpha}_r)_{ab}(\alpha_s)_{cd}\iiiint \bra{Q}i\hbar[\cc{\mathcal{A}^r}{}_{\vect{k}},\mathcal{A}^s{}_{\vect{k}'}] \\
+&\qquad\qquad\qquad\times[\xi^{*}_{b\vect{p}},\cc{\xi}^{*}_{c\vect{p}'}]_+[\cc{\zeta}^{*}_{a\,\vect{p}+\vect{k}\hbar},\zeta^{*}_{d\,\vect{p}'+\vect{k}'\hbar}]_+\ket{Q}\,d^3k\,d^3p\,d^3k'\,d^3p'.
+\end{align*}
+Using the values of the P.B.\ and anticommutators given by \er{4}, \er{16}, \er{72}, \er{73}, we get an integrand which depends on the $\vect{k}$, $\vect{k}'$ variables according to the law $|\vect{k}|^{-1}\delta(\vect{k}-\vect{k}')$ for large values of $\vect{k}$ and $\vect{k}'$. This gives an integral that diverges, so the transition probability is infinite.
+
+The second term of \er{118}, resolved into its Fourier components, contains terms like $\cc{\xi}^{*}_{\vect{p}}\,\cc{\xi}^{*}_{\vect{p}'}\,\zeta^{*}_{\vect{p}''}\,\zeta^{*}_{\vect{p}+\vect{p}'-\vect{p}''}$, which cause transitions in which two electron-positron pairs are created simultaneously. One can calculate the transition probability as before, and one finds again that it is infinite. From these calculations one can conclude that the state $Q$ is not even approximately stationary.
+
+A theory which gives rise to infinite transition probabilities of course cannot be correct. We can infer that there is something wrong with quantum electrodynamics. This result need not surprise us, because quantum electrodynamics does not provide a complete description of nature. We know from experiment that there exist other kinds of particles, which can get created when large amounts of energy are available. All that we can expect from a theory of quantum
+% Source PDF 322
+\origpage{308}%
+electrodynamics is that it shall be valid for processes in which there is not enough energy available for these other particles to be created to an appreciable extent, say for energies up to a few hundred MeV. Thus the high-energy part of the interaction energy \er{118} is quite unreliable, and it is this high-energy part that is responsible for the infinities.
+
+It appears that we must modify the high-energy part of the interaction. At present there does not exist any detailed theory of the other particles and so it is not possible to say how it ought to be modified. The best we can do is to cut it out from the theory altogether, and so remove the infinities. The precise form of the cut-off and the energy where it is applied will be left unspecified. Of course, the cut-off spoils the relativistic invariance of the theory. This is a blemish which cannot be avoided in our present state of ignorance of high-energy processes.
+
+Even with a cut-off the no-particle state $Q$ is not approximately stationary. It therefore differs very much from the vacuum state. The vacuum state must contain many particles, which may be pictured as in a state of transient existence with violent fluctuations.
+
+Let us introduce the ket $\ket{V}$ to represent the vacuum state. It is the eigenket of $H^{*}$ belonging to the lowest eigenvalue. Here and subsequently $H^{*}$ denotes the expression \er{114} modified by the cut-off. One might try to calculate $\ket{V}$ as a perturbation of the ket $\ket{Q}$, but such a method would be of doubtful validity, because the difference between $\ket{V}$ and $\ket{Q}$ is not small. No satisfactory way of calculating $\ket{V}$ is known. In any case the result would depend strongly on the cut-off, and since the cut-off is unspecified the result would not be a definite one.
+
+It follows that we must develop the theory without knowing $\ket{V}$. This is not a great hardship, because we are not mainly interested in the vacuum state. We are mainly interested in states which differ from the vacuum through having a few particles present in addition to those associated with the vacuum fluctuations, and we want to know how these extra particles behave. For this purpose we focus our attention on an operator $K$ representing the creation of the extra particles, so that the state we are interested in appears as $K\ket{V}$.
+
+We do not know how the ket $\ket{V}$ varies with the time in the Schrödinger picture, since we do not know the lowest eigenvalue of $H^{*}$. To
+% Source PDF 323
+\origpage{309}%
+avoid this difficulty we work in the Heisenberg picture in which $\ket{V}$ is constant. We then require $K\ket{V}$ to represent another state in the Heisenberg picture and thus to be another constant ket. This leads to
+\begin{equation}
+dK/dt = 0.
+\eqn{120}
+\end{equation}
+Usually $K$ will involve the time explicitly as well as Heisenberg dynamical variables, so \er{120} gives
+\begin{equation}
+i\hbar\partial K/\partial t+KH^{*}-H^{*}K = 0.
+\eqn{121}
+\end{equation}
+
+We now have each physical state determined by a solution $K$ of \er{120} or \er{121}. We obtained this result without knowing the vacuum ket $\ket{V}$, and we can proceed to study $K$ without knowing $\ket{V}$. The only further information about $K$ that we would have if we did know $\ket{V}$ would be that two $K$'s, say $K_1$ and $K_2$, would correspond to the same state if we had $(K_1-K_2)\ket{V} = 0$. But we can get on without this further information and count all different $K$'s satisfying \er{121} as corresponding to different states.
+
+We are thus led to a drastic alteration of one of the basic ideas of quantum mechanics, namely \emph{to represent a state by a linear operator and not a ket vector}. This alteration is brought about by the complexities of applying quantum mechanics to a field and by our ignorance of high-energy processes.
+
+A trivial solution of \er{120} or \er{121} is $K = 1$. This evidently corresponds to the vacuum state.
+
+A general solution may be put in the form of an explicit function of $t$ and of the dynamical variables at time $t$. Let us use the symbol $\eta_t$ to denote collectively the emission operators at time $t$. Thus $\eta_t$ equals one of the variables $\mathcal{A}_{r\vect{k}}$, $\cc{\xi}^{*}_{a\vect{p}}$, $\zeta^{*}_{a\vect{p}}$ at the time $t$ in the Heisenberg picture. The absorption operators are then $\cc{\eta}_t$. A solution of \er{121} then appears as
+\begin{equation}
+K = f(t,\eta_t,\cc{\eta}_t).
+\eqn{122}
+\end{equation}
+We require some physical interpretation for the state represented by this $K$, as the usual physical interpretation of quantum mechanics, requiring a state to be represented by a ket, is no longer applicable. We shall need to make some new assumptions.
+
+Keeping to the Heisenberg picture, we introduce at each time $t$ the ket $\ket{Q_t}$ satisfying the conditions \er{116} with respect to the Heisenberg dynamical variables at time $t$. These conditions may now be written
+\[
+\cc{\eta}_t\ket{Q_t} = 0.
+\]
+The ket $\ket{Q_t}$ corresponds to no particles existing at the time $t$ and it provides a reference ket for the discussion of general states at time $t$.
+
+% Source PDF 324
+\origpage{310}%
+For any state fixed by a solution $K$ of \er{121} we form $K\ket{Q_t}$ and assume that \emph{this ket determines what can be observed at the time $t$ and is to be interpreted according to the standard rules}. We obtain $K$ in the form \er{122} and then arrange it so that in each term all the absorption operators $\cc{\eta}_t$ are to the right of all the emission operators $\eta_t$. It is then said to be in the normal order. Any term in $K$ containing an absorption operator then contributes nothing to $K\ket{Q_t}$. The surviving terms in $K\ket{Q_t}$ will contain only emission operators, like \er{117}. Each surviving term is associated with certain particles in particular states, and the square of the modulus of its coefficient (with the appropriate factors $n!$ when there is more than one boson in the same state) is assumed to be, after normalization, the probability of these particles existing in these particular states at the time $t$.
+
+We now have a general method of physical interpretation which is rather similar to the usual one, but there are important differences. A term in $K$ with an absorption operator on the right will not contribute to $K\ket{Q_t}$ and so will not contribute anything observable at time $t$. We may call it a latent term at the time $t$. Such a term cannot be discarded as non-existent, because it will contribute observable effects at other times. These latent terms are a new feature of the theory and are to be understood as an incompleteness in the description of a state in terms merely of the particles which can be observed to be present at a certain time.
+
+As a consequence of the occurrence of latent terms, if $K\ket{Q_t}$ is normalized at one time, it will usually not be normalized at other times. We thus have to carry out a separate normalization for each time in order to derive the probabilities.
+
+\sect{82}{Applications}
+There are two important applications of the foregoing theory in which effects are calculated that cannot be obtained from a more primitive theory. These applications are concerned with a single electron in a static electric or magnetic field. As a consequence of the interaction of the electron with electromagnetic waves, the energy levels are shifted somewhat from their values given by the elementary theory. The important cases are:
+\begin{enumerate}[label=(\roman*),nosep,leftmargin=3.6em]
+\item An electron in the Coulomb field of a proton. The theory here leads to a shift in the energy levels of the hydrogen atom. It is named the \emph{Lamb shift}, after its discoverer.
+\item An electron in a uniform magnetic field. The extra energy is
+% Source PDF 325
+\origpage{311}%
+here interpreted as arising from an extra magnetic moment of the electron, called the anomalous magnetic moment.
+\end{enumerate}
+
+To take a static field into account one merely has to introduce potentials to describe it and add them on to the potentials in the Hamiltonian. The potentials of the static field are functions of $x_1$, $x_2$, $x_3$ only, and are numbers for each $x_1$, $x_2$, $x_3$, not dynamical variables, so their introduction does not increase the number of degrees of freedom.
+
+The calculations of the Lamb shift and anomalous magnetic moment are rather complicated. They are given in detail, working from the Hamiltonian $H$, in the author's book \emph{Lectures on Quantum Field Theory} (Academic Press, 1966). The results are in good agreement with experiment and provide a confirmation of the theory.
+
+These calculations were made in terms of the Heisenberg picture throughout. One may tackle quantum electrodynamics on the Schrödinger picture, looking for a solution of the Schrödinger equation by taking the no-particle ket, or a ket corresponding to just a few particles present, as the initial ket of a perturbation procedure and applying the standard perturbation technique. One finds that the later terms are large and depend strongly on the cut-off, or are infinite if there is no cut-off. The perturbation procedure is not logically valid under these conditions.
+
+Nevertheless people have developed this method a long way and have devised working rules for discarding infinities (in a theory without cut-off) in a systematic manner, so that finite residual effects remain. The procedure is described in many books, e.g.\ Heitler's \emph{Quantum Theory of Radiation} (Clarendon Press, 1954). The original calculations of the Lamb shift and anomalous magnetic moment were carried out on these lines, long before the corresponding calculations in the Heisenberg picture. The results are the same by both methods.
+
+I do not see how these calculations based on the Schrödinger picture, supplemented by some working rules, can be presented as a logical development of the standard principles of quantum mechanics. The Schrödinger picture is unsuited for dealing with quantum electrodynamics, because the vacuum fluctuations play such a dominant role in it. These fluctuations present great mathematical difficulties, and also they are not of physical importance. They get bypassed when one uses the Heisenberg picture, and one is then able to concentrate on quantities that are of physical importance.
+
+% Source PDF 326
+\origpage{312}%
+Quantum mechanics may be defined as the application of equations of motion to atomic particles. It was first shown that atomic particles are subject to equations of motion when Bohr set up his theory of the hydrogen atom. The big development was made when Heisenberg discovered the need for non-commutative multiplication. The domain of applicability of the theory is mainly the treatment of electrons and other charged particles interacting with the electromagnetic field---a domain which includes most of low-energy physics and chemistry.
+
+Now there are other kinds of interactions, which are revealed in high-energy physics and are important for the description of atomic nuclei. These interactions are not at present sufficiently well understood to be incorporated into a system of equations of motion. Theories of them have been set up and much developed and useful results obtained from them. But in the absence of equations of motion these theories cannot be presented as a logical development of the principles set up in this book. We are effectively in the \emph{pre-Bohr era} with regard to these other interactions.
+
+It is to be hoped that with increasing knowledge a way will eventually be found for adapting the high-energy theories into a scheme based on equations of motion, and so unifying them with those of low-energy physics.

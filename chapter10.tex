@@ -454,8 +454,8 @@ H_T=\sum_a H_a=\sum_a\hbar\omega_a\eta_a\cc{\eta}_a=\sum_a\hbar\omega_an_a
 \end{equation}
 % Source PDF 247
 \origpage{233}%
-with the help of \er{12}. This is of the same form as \er{10}, with $h\omega_a$\ednote{So printed; $\hbar\omega_a$ is evidently meant, as in \er{39}.} for
-$H^a$. Thus \emph{a set of harmonic oscillators is equivalent to an assembly of
+with the help of \er{12}. This is of the same form as \er{10}, with $h\omega_a$ for
+$H^a$.\ednote{The book prints $h\omega_a$; $\hbar\omega_a$ is evidently meant, as in \er{39}.} Thus \emph{a set of harmonic oscillators is equivalent to an assembly of
 bosons in stationary states with no interaction between them. If an
 oscillator of the set is in its $n'$th quantum state, there are $n'$ bosons in
 the associated boson state.}
@@ -631,13 +631,13 @@ sum over the dust of points, in accordance with the formula
 \end{equation}
 which formula provides the basis of the passage from continuous $\vect{p}'$
 values to discrete ones and vice versa. Any problem can be worked
-out in terms of the discrete $\vect{p}'$ values, for which the theory of \S\S\,59--61
+out in terms of the discrete $\vect{p}'$ values, for which the theory of \S\S\,\mbox{59--61}
 can be used, and the results can be transformed back to refer to continuous
 $\vect{p}'$ values. The arbitrary density $s_{\vect{p}'}$ should then disappear
 from the results.
 
 The second formalism consists in modifying the equations of the
-theory of \S\S\,59--61 so as to make them apply to the case of a continuous
+theory of \S\S\,\mbox{59--61} so as to make them apply to the case of a continuous
 range of basic kets $\ket{\alpha'}$, by replacing sums by integrals and
 replacing the $\delta$ symbol in the commutation relations \er{11} by $\delta$ functions,
 so far as concerns the variables with continuous eigenvalues.
@@ -1049,3 +1049,431 @@ elements will be used in the next section. The matrix elements
 referring to the simultaneous absorption or emission of two photons
 may be written down in the same way, but they lead to physical
 effects too small to be of practical importance.
+
+\sect{64}{Emission, absorption, and scattering of radiation}
+We can now determine directly the coefficients of emission, absorption,
+and scattering of radiation by substituting in the formulas of
+% Source PDF 259
+\origpage{245}%
+Chapter VIII the values for the matrix elements given by \er{75}, \er{76},
+and \er{77}.
+
+For determining the emission probability we can use formula
+\er[VIII]{56} of \sr{53}. This shows that for an atom in a state $\alpha^0$ the probability
+per unit time per unit solid angle of its spontaneously emitting
+a photon and dropping to a state $\alpha'$ of lower energy is
+\begin{equation}
+\frac{4\pi^2}{h}\frac{WP}{c^2}\left|\frac eh\frac1{(2\pi\nu)^{\half}}\me{\alpha'}{\dot x_{\vect{l}}}{\alpha^0}\right|^2.
+\eqn{78}
+\end{equation}
+Now the energy and momentum of a photon of frequency $\nu$ are
+\[
+W=h\nu,\qquad P=h\nu/c.
+\]
+Again, from the Heisenberg law \er[V]{20} of \sr{29},
+\[
+\me{\alpha'}{\dot x_{\vect{l}}}{\alpha^0}=-2\pi i\nu(\alpha^0\alpha')\me{\alpha'}{x_{\vect{l}}}{\alpha^0},
+\]
+$\nu(\alpha^0\alpha')$ being the frequency connected with transitions from state $\alpha^0$
+to state $\alpha'$, which in the present case is just the frequency $\nu$ of the
+emitted radiation. These results substituted in \er{78} make the emission
+coefficient reduce to
+\begin{equation}
+\frac{(2\pi\nu)^3}{hc^3}|\me{\alpha'}{ex_{\vect{l}}}{\alpha^0}|^2.
+\eqn{79}
+\end{equation}
+To obtain the rate of emission of energy per unit solid angle for a
+specified polarization, we must multiply this by $h\nu$. This gives for
+the total rate of emission of energy in all directions
+\begin{equation}
+\frac43\frac{(2\pi\nu)^4}{c^3}|\me{\alpha'}{e\vect{x}}{\alpha^0}|^2,
+\eqn{80}
+\end{equation}
+which is in agreement with expression \er[VII]{34} of \sr{45} and justifies Heisenberg's
+assumption for the interpretation of his matrix elements.
+
+In the same way the absorption coefficient, given by formula
+\er[VIII]{59} of \sr{53}, becomes for photons
+\[
+\frac{4\pi^2h^2W}{c^2P}\left|\frac eh\frac1{(2\pi\nu)^{\half}}\me{\alpha'}{\dot x_{\vect{l}}}{\alpha^0}\right|^2=\frac{8\pi^3\nu}{c}|\me{\alpha'}{ex_{\vect{l}}}{\alpha^0}|^2.
+\]
+This absorption coefficient refers to an incident beam of one photon
+crossing unit area per unit time per unit energy range. If we take
+one per unit frequency range instead of energy range, as is usual
+when dealing with radiation, the absorption coefficient becomes
+\[
+\frac{8\pi^3\nu}{hc}|\me{\alpha'}{ex_{\vect{l}}}{\alpha^0}|^2.
+\]
+This result is the same as \er[VII]{32} of \sr{45}, if we substitute for the $E_\nu$
+there the energy $h\nu$ of a single photon. Thus \emph{the elementary theory
+% Source PDF 260
+\origpage{246}%
+of \textup{\sr{45}}, in which the radiation field is treated as an external perturbation,
+gives the correct value for the absorption coefficient.}
+
+This agreement between the elementary theory and the present
+theory could be inferred from general arguments. The two theories
+differ only in that the field quantities all commute with one another
+in the elementary theory and satisfy definite commutation relations
+in the present theory, and this difference becomes unimportant for
+strong fields. Thus the two theories must give the same absorption
+and emission when strong fields are concerned. Since both theories
+give the rate of absorption proportional to the intensity of the incident
+beam, the agreement must hold also for weak fields in the case of
+absorption. In the same way the stimulated part of the emission in the
+present theory must agree with the emission in the elementary theory.
+
+Let us now consider scattering. The direct scattering coefficient is
+given by formula \er[VIII]{38} of \sr{50}. Such scattering of photons will not be
+accompanied by any change of state of the atom on account of the
+factor $\delta_{\alpha'\alpha^0}$ in the expression for the matrix element \er{77}. Thus the
+final energy $W'$ of the photon will equal its initial energy $W^0$. The
+scattering coefficient now reduces to
+\[
+e^4/m^2c^4\,.\,(\vect{l}'\vect{l}^0)^2.
+\]
+This is the same as that given by classical mechanics for the scattering
+of radiation by a free electron. We thus see that the direct scattering
+of radiation by an electron in an atom is independent of the atom
+and is correctly given by the classical theory. This result, it should
+be remembered, holds only provided the wavelength of the radiation
+is large compared with the dimensions of the atom.
+
+The direct scattering is a mathematical concept and cannot be
+separated out experimentally from the total scattering, given by
+formula \er[VIII]{44} of \sr{51}. Let us see what this total scattering is in the
+case of photons. We must be careful in our application of formula
+\er[VIII]{44} of \sr{51}. The summation $\sum\limits_k$ in this formula may be considered as
+representing the contribution to the scattering of double transitions
+consisting of transitions firstly from the initial state to state $k$ and
+secondly from state $k$ to the final state. The first transition may be
+an absorption of the incident photon and the second an emission of
+the required scattered photon, but it is also possible for the first
+transition to be the emission and the second the absorption. It is
+clear from the general nature of the method used for deriving formula
+% Source PDF 261
+\origpage{247}%
+\er[VIII]{44} of \sr{51} that both these kinds of double transitions must be included
+in the summation $\sum\limits_k$ when this formula is applied to photons,
+although only the first of them appears in the actual derivation given
+in \sr{51}, as the possibility of the particle being created or annihilated
+was not taken into account there.
+
+We use zero, single prime, and double prime to refer to the initial,
+final, and intermediate states of the atom respectively, and zero and
+single prime to refer to the absorbed and emitted photons respectively.
+Then, for the double transition of absorption followed by
+emission, we must take for the matrix elements
+\[
+\me{k}{V}{\vect{p}^0\alpha^0},\qquad\me{\vect{p}'\alpha'}{V}{k}
+\]
+of the formula \er[VIII]{44} of \sr{51}
+\[
+\me{k}{V}{\vect{p}^0\alpha^0}=\me{\alpha''}{H_Q}{\vect{p}^0\vect{l}^0\alpha^0},\qquad\me{\vect{p}'\alpha'}{V}{k}=\me{\vect{p}'\vect{l}'\alpha'}{H_Q}{\alpha''}.
+\]
+Also
+\[
+E'-E_k=h\nu^0+H_P(\alpha^0)-H_P(\alpha'')=h[\nu^0-\nu(\alpha''\alpha^0)],
+\]
+where
+\[
+h\nu(\alpha''\alpha^0)=H_P(\alpha'')-H_P(\alpha^0).
+\]
+Similarly, for the double transition of emission followed by absorption
+we must take
+\[
+\me{k}{V}{\vect{p}^0\alpha^0}=\me{\vect{p}'\vect{l}'\alpha''}{H_Q}{\alpha^0},\qquad\me{\vect{p}'\alpha'}{V}{k}=\me{\alpha'}{H_Q}{\vect{p}^0\vect{l}^0\alpha''}
+\]
+and
+\[
+E'-E_k=h\nu^0+H_P(\alpha^0)-H_P(\alpha'')-h\nu^0-h\nu'=-h[\nu'+\nu(\alpha''\alpha^0)],
+\]
+there being now two photons, of frequencies $\nu^0$ and $\nu'$, in existence
+for the intermediate state. Substituting in \er[VIII]{44} of \sr{51} the values of
+the matrix elements given by \er{75}, \er{76}, and \er{77}, we get for the
+scattering coefficient
+\begin{equation}
+\frac{e^4}{h^2c^4}\frac{\nu'}{\nu^0}\left|\frac hm(\vect{l}'\vect{l}^0)\,\delta_{\alpha'\alpha^0}+\sum_{\alpha''}\left\{\frac{\me{\alpha'}{\dot x_{\vect{l}'}}{\alpha''}\me{\alpha''}{\dot x_{\vect{l}^0}}{\alpha^0}}{\nu^0-\nu(\alpha''\alpha^0)}-\frac{\me{\alpha'}{\dot x_{\vect{l}^0}}{\alpha''}\me{\alpha''}{\dot x_{\vect{l}'}}{\alpha^0}}{\nu'+\nu(\alpha''\alpha^0)}\right\}\right|^2.
+\eqn{81}
+\end{equation}
+If we write \er{81} in terms of $x$ instead of $\dot x$, we get
+\begin{multline}
+\frac{(2\pi e)^4}{h^2c^4}\frac{\nu'}{\nu^0}\left|\frac{\hbar}{2\pi m}(\vect{l}'\vect{l}^0)\,\delta_{\alpha'\alpha^0}-\sum_{\alpha''}\nu(\alpha'\alpha'')\nu(\alpha''\alpha^0)\left\{\frac{\me{\alpha'}{x_{\vect{l}'}}{\alpha''}\me{\alpha''}{x_{\vect{l}^0}}{\alpha^0}}{\nu^0-\nu(\alpha''\alpha^0)}\right.\right.\\
+\left.\left.{}-\frac{\me{\alpha'}{x_{\vect{l}^0}}{\alpha''}\me{\alpha''}{x_{\vect{l}'}}{\alpha^0}}{\nu'+\nu(\alpha''\alpha^0)}\right\}\right|^2.
+\eqn{82}
+\end{multline}
+
+We can simplify \er{82} with the help of the quantum conditions.
+We have
+\[
+x_{\vect{l}'}x_{\vect{l}^0}-x_{\vect{l}^0}x_{\vect{l}'}=0,
+\]
+% Source PDF 262
+\origpage{248}%
+which gives
+\begin{equation}
+\sum_{\alpha''}\{\me{\alpha'}{x_{\vect{l}'}}{\alpha''}\me{\alpha''}{x_{\vect{l}^0}}{\alpha^0}-\me{\alpha'}{x_{\vect{l}^0}}{\alpha''}\me{\alpha''}{x_{\vect{l}'}}{\alpha^0}\}=0,
+\eqn{83}
+\end{equation}
+and also
+\[
+x_{\vect{l}'}\dot x_{\vect{l}^0}-\dot x_{\vect{l}^0}x_{\vect{l}'}=1/m\,.\,(x_{\vect{l}'}p_{\vect{l}^0}-p_{\vect{l}^0}x_{\vect{l}'})=i\hbar/m\,.\,(\vect{l}'\vect{l}^0),
+\]
+which gives
+\begin{multline}
+\sum_{\alpha''}\{\me{\alpha'}{x_{\vect{l}'}}{\alpha''}\,.\,\nu(\alpha''\alpha^0)\me{\alpha''}{x_{\vect{l}^0}}{\alpha^0}-\nu(\alpha'\alpha'')\me{\alpha'}{x_{\vect{l}^0}}{\alpha''}\,.\,\me{\alpha''}{x_{\vect{l}'}}{\alpha^0}\}\\
+=\frac1{2\pi i}\frac{i\hbar}{m}(\vect{l}'\vect{l}^0)\,\delta_{\alpha'\alpha^0}=\frac{\hbar}{2\pi m}(\vect{l}'\vect{l}^0)\,\delta_{\alpha'\alpha^0}.
+\eqn{84}
+\end{multline}
+Multiplying \er{83} by $\nu'$ and adding to \er{84}, we obtain
+\begin{multline*}
+\sum_{\alpha''}\{\me{\alpha'}{x_{\vect{l}'}}{\alpha''}\me{\alpha''}{x_{\vect{l}^0}}{\alpha^0}[\nu'+\nu(\alpha''\alpha^0)]-\me{\alpha'}{x_{\vect{l}^0}}{\alpha''}\me{\alpha''}{x_{\vect{l}'}}{\alpha^0}[\nu'+\nu(\alpha'\alpha'')]\}\\
+=\hbar/2\pi m\,.\,(\vect{l}'\vect{l}^0)\,\delta_{\alpha'\alpha^0}.
+\end{multline*}
+If we substitute this expression for $\hbar/2\pi m\,.\,(\vect{l}'\vect{l}^0)\,\delta_{\alpha'\alpha^0}$ in \er{82}, we
+obtain, after a straightforward reduction making use of identical
+relations between the $\nu$'s,
+\begin{equation}
+\frac{(2\pi e)^4}{h^2c^4}\nu^0\nu'^3\left|\sum_{\alpha''}\left\{\frac{\me{\alpha'}{x_{\vect{l}'}}{\alpha''}\me{\alpha''}{x_{\vect{l}^0}}{\alpha^0}}{\nu^0-\nu(\alpha''\alpha^0)}-\frac{\me{\alpha'}{x_{\vect{l}^0}}{\alpha''}\me{\alpha''}{x_{\vect{l}'}}{\alpha^0}}{\nu'+\nu(\alpha''\alpha^0)}\right\}\right|^2.
+\eqn{85}
+\end{equation}
+This gives the scattering coefficient in the form of the effective
+area that a photon has to hit per unit solid angle of scattering. It is
+known as the \emph{Kramers-Heisenberg dispersion formula}, having been first
+obtained by these authors from analogies with the classical theory
+of dispersion.
+
+The fact that the various terms in \er{82} can be combined to give
+the result \er{85} justifies the assumption made in deriving formula \er[VIII]{44}
+of \sr{51}, that the matrix elements $\me{\vect{p}'\alpha'}{V}{\vect{p}''\alpha''}$ of the interaction
+energy are of the second order of smallness compared with the
+$\me{\vect{p}'\alpha'}{V}{k}$ ones, at any rate when the scattered particles are photons.
+
+\sect{65}{An assembly of fermions}
+An assembly of fermions can be treated by a method similar to
+that used in \S\S\,59 and~60 for bosons. With the kets \er{1} we may use
+the \emph{antisymmetrizing operator $A$} defined by
+\begin{equation}
+A=u'!^{\,-\half}\sum\pm P,
+\eqn{2'}
+\end{equation}
+summed over all permutations $P$, the $+$ or $-$ sign being taken
+according to whether $P$ is even or odd. Applied to the ket \er{1} it gives
+\begin{equation}
+u'!^{\,-\half}\sum\pm P\ket{\alpha_1^a\alpha_2^b\alpha_3^c\dots\alpha_{u'}^g}=A\ket{\alpha^a\alpha^b\alpha^c\dots\alpha^g},
+\eqn{3'}
+\end{equation}
+a ket corresponding to a state for an assembly of $u'$ fermions. The
+% Source PDF 263
+\origpage{249}%
+ket \er{3'} is normalized provided the individual fermion kets $\ket{\alpha^a},\ket{\alpha^b},\dots$
+are all different, otherwise it is zero. In this respect the ket \er{3'} is
+simpler than the ket \er{3}. However, \er{3'} is more complicated than \er{3}
+in that \er{3'} depends on the order in which $\alpha^a,\alpha^b,\alpha^c,\dots$ occur in it,
+being subject to a change of sign if an odd permutation is applied
+to this order.
+
+We can, as before, introduce the numbers $n_1,n_2,n_3,\dots$ of fermions
+in the states $\alpha^{(1)},\alpha^{(2)},\alpha^{(3)},\dots$ and treat them as dynamical variables or
+observables. They each have as eigenvalues only $0$ and $1$. They form
+a complete set of commuting observables for the assembly of fermions.
+The basic kets of a representation with the $n$'s diagonal may be taken
+to be connected with the kets \er{3'} by the equation
+\begin{equation}
+A\ket{\alpha^a\alpha^b\alpha^c\dots\alpha^g}=\pm\ket{n_1'n_2'n_3'\dots}
+\eqn{6'}
+\end{equation}
+corresponding to \er{6}, the $n'$'s being connected with the variables
+$\alpha^a,\alpha^b,\alpha^c\dots$ by equation \er{4}. The $\pm$ sign is needed in \er{6'} since, for
+given $n'$'s, the occupied states $\alpha^a,\alpha^b,\alpha^c,\dots$ are fixed but not their
+order, so that the sign of the left-hand side of \er{6'} is not fixed. To
+set up a rule which determines the sign in \er{6'}, we must arrange all
+the states $\alpha$ for a fermion arbitrarily in some standard order. The
+$\alpha$'s occurring in the left-hand side of \er{6'} form a certain selection from
+all the $\alpha$'s and the standard order for all the $\alpha$'s will give a standard
+order for this selection. We now make the rule that the $+$ sign should
+occur in \er{6'} if the $\alpha$'s on the left-hand side can be brought into their
+standard order by an even permutation and the $-$ sign if an odd
+permutation is required. Owing to the complexity of this rule,
+the representation with the basic kets $\ket{n_1'n_2'n_3'\dots}$ is not a very
+useful one.
+
+If the number of fermions in the assembly is variable, we can set
+up the complete set of kets
+\begin{equation}
+\ket{},\quad\ket{\alpha^a},\quad A\ket{\alpha^a\alpha^b},\quad A\ket{\alpha^a\alpha^b\alpha^c},\quad\dots,
+\eqn{9'}
+\end{equation}
+corresponding to \er{9}. A general ket is now expressible as a sum of
+the various kets \er{9'}.
+
+To continue with the development we introduce a set of linear
+operators $\eta,\cc{\eta}$, one pair $\eta_a,\cc{\eta}_a$ corresponding to each fermion state $\alpha^a$,
+satisfying the commutation relations
+\begin{equation}
+\begin{braced}
+\eta_a\eta_b+\eta_b\eta_a=0,\\
+\cc{\eta}_a\cc{\eta}_b+\cc{\eta}_b\cc{\eta}_a=0,\\
+\cc{\eta}_a\eta_b+\eta_b\cc{\eta}_a=\delta_{ab}.
+\end{braced}
+\eqn{11'}
+\end{equation}
+% Source PDF 264
+\origpage{250}%
+These relations are like \er{11} with a $+$ sign instead of a $-$ on the left-hand
+side. They show that, for $a\ne b$, $\eta_a$ and $\cc{\eta}_a$ anticommute with
+$\eta_b$ and $\cc{\eta}_b$, while, putting $b=a$, they give
+\begin{equation}
+\eta_a^2=0,\qquad\cc{\eta}_a^2=0,\qquad\cc{\eta}_a\eta_a+\eta_a\cc{\eta}_a=1.
+\eqn{11''}
+\end{equation}
+To verify that the relations \er{11'} are consistent, we note that linear
+operators $\eta,\cc{\eta}$ satisfying the conditions \er{11'} can be constructed in
+the following way. For each state $\alpha^a$ we take a set of linear operators
+$\sigma_{xa},\sigma_{ya},\sigma_{za}$ like the $\sigma_x,\sigma_y,\sigma_z$ introduced in \sr{37} to describe the spin
+of an electron and such that $\sigma_{xa},\sigma_{ya},\sigma_{za}$ commute with $\sigma_{xb},\sigma_{yb},\sigma_{zb}$
+for $b\ne a$. We also take an independent set of linear operators $\zeta_a$,
+one for each state $\alpha^a$, which all anticommute with one another and
+have their squares unity, and commute with all the $\sigma$ variables.
+Then, putting
+\[
+\eta_a=\half\zeta_a(\sigma_{xa}-i\sigma_{ya}),\qquad\cc{\eta}_a=\half\zeta_a(\sigma_{xa}+i\sigma_{ya}),
+\]
+we have all the conditions \er{11'} satisfied.
+
+From \er{11''}
+\[
+(\eta_a\cc{\eta}_a)^2=\eta_a\cc{\eta}_a\eta_a\cc{\eta}_a=\eta_a(1-\eta_a\cc{\eta}_a)\cc{\eta}_a=\eta_a\cc{\eta}_a.
+\]
+This is an algebraic equation for $\eta_a\cc{\eta}_a$, showing that $\eta_a\cc{\eta}_a$ is an
+observable with the eigenvalues $0$ and $1$. Also $\eta_a\cc{\eta}_a$ commutes with
+$\eta_b\cc{\eta}_b$ for $b\ne a$. These results allow us to put
+\begin{equation}
+\eta_a\cc{\eta}_a=n_a,
+\eqn{12'}
+\end{equation}
+the same as \er{12}. From \er{11''} we get now
+\begin{equation}
+\cc{\eta}_a\eta_a=1-n_a,
+\eqn{13'}
+\end{equation}
+the equation corresponding to \er{13}.
+
+Let us write the normalized ket which is an eigenket of all the $n$'s
+belonging to the eigenvalues zero as $\ket{0}$. Then
+\[
+n_a\ket{0}=0,
+\]
+so from \er{12'}
+\[
+\me{0}{\eta_a\cc{\eta}_a}{0}=0.
+\]
+Hence
+\begin{equation}
+\cc{\eta}_a\ket{0}=0,
+\eqn{15'}
+\end{equation}
+like \er{15}. Again
+\[
+\me{0}{\cc{\eta}_a\eta_a}{0}=\me{0}{(1-n_a)}{0}=\braket{0}{0}=1,
+\]
+showing that $\eta_a\ket{0}$ is normalized, and
+\[
+n_a\eta_a\ket{0}=\eta_a\cc{\eta}_a\eta_a\ket{0}=\eta_a(1-n_a)\ket{0}=\eta_a\ket{0},
+\]
+showing that $\eta_a\ket{0}$ is an eigenket of $n_a$ belonging to the eigenvalue
+unity. It is an eigenket of the other $n$'s belonging to the eigenvalues
+zero, since the other $n$'s commute with $\eta_a$. By generalizing the
+% Source PDF 265
+\origpage{251}%
+argument we see that $\eta_a\eta_b\eta_c\dots\eta_g\ket{0}$ is normalized and is a simultaneous
+eigenket of all the $n$'s, belonging to the eigenvalues unity
+for $n_a,n_b,n_c,\dots,n_g$ and zero for the other $n$'s. This enables us to put
+\begin{equation}
+A\ket{\alpha^a\alpha^b\alpha^c\dots\alpha^g}=\eta_a\eta_b\eta_c\dots\eta_g\ket{0},
+\eqn{17'}
+\end{equation}
+both sides being antisymmetrical in the labels $a,b,c,\dots,g$. We have
+here the analogue of \er{17}. The $\eta$'s appear as creation operators for
+a fermion and the $\cc{\eta}$'s as annihilation operators.
+
+If we pass over to a different set of basic kets $\ket{\beta^A}$ for a fermion,
+we can introduce a new set of linear operators $\eta_A$ corresponding to
+them. We then find, by the same argument as in the case of bosons,
+that the new $\eta$'s are connected with the original ones by \er{21}. This
+shows that there is a procedure of second quantization for fermions,
+similar to that for bosons, with the only difference that the commutation
+relations \er{11'} must be employed for fermions to replace the
+commutation relations \er{11} for bosons.
+
+A symmetrical linear operator $U_T$ of the form \er{22} can be expressed
+in terms of the $\eta,\cc{\eta}$ variables by a method similar to that used for
+bosons. Equation \er{24} still holds, and so does \er{25} with $S$ replaced
+by $A$. Instead of \er{26} we now have
+\begin{align}
+U_T\eta_{x_1}\eta_{x_2}\dots\ket{0}&=\sum_a\sum_r(-)^{r-1}\eta_a\eta_{x_r}^{-1}\eta_{x_1}\eta_{x_2}\dots\ket{0}\me{a}{U}{x_r}\notag\\
+&=\sum_{ab}\eta_a\sum_r(-)^{r-1}\eta_{x_r}^{-1}\eta_{x_1}\eta_{x_2}\dots\ket{0}\delta_{bx_r}\me{a}{U}{b},
+\eqn{26'}
+\end{align}
+$\eta_{x_r}^{-1}$ meaning that the factor $\eta_{x_r}$ must be cancelled out, without its
+position among the other $\eta_x$'s being changed before the cancellation.
+Instead of \er{27} we have
+\begin{equation}
+\cc{\eta}_b\eta_{x_1}\eta_{x_2}\dots\ket{0}=\sum_r(-)^{r-1}\eta_{x_r}^{-1}\eta_{x_1}\eta_{x_2}\dots\ket{0}\delta_{bx_r},
+\eqn{27'}
+\end{equation}
+so \er{28} holds unchanged and thus \er{29} holds unchanged. We have
+the same final form \er{29} for $U_T$ in the fermion case as in the boson
+case. Similarly, a symmetrical linear operator $V_T$ of the form \er{30} can
+be expressed as
+\begin{equation}
+V_T=\sum_{abcd}\eta_a\eta_b\me{ab}{V}{cd}\cc{\eta}_d\cc{\eta}_c,
+\eqn{35'}
+\end{equation}
+the same as one of the ways of writing \er{35}.
+
+The foregoing work shows that there is a deep-seated analogy
+between the theory of fermions and that of bosons, only slight
+changes having to be made in the general equations of the formalism
+when one passes from one to the other.
+
+% Source PDF 266
+\origpage{252}%
+There is, however, a development of the theory of fermions that
+has no analogue for bosons. For fermions there are only the two
+alternatives of a state being occupied or unoccupied and \emph{there is
+symmetry between these two alternatives.} One can demonstrate the
+symmetry mathematically by making a transformation which interchanges
+the concepts of `occupied' and `unoccupied', namely
+\begin{gather*}
+\eta_a^{*}=\cc{\eta}_a,\qquad\cc{\eta}_a^{*}=\eta_a,\\
+n_a^{*}=\eta_a^{*}\cc{\eta}_a^{*}=1-n_a.
+\end{gather*}
+The creation operators of the unstarred variables are the annihilation
+operators of the starred variables, and vice versa. The starred variables
+are now seen to satisfy the same quantum conditions and to have all
+the same properties as the unstarred ones.
+
+If there are only a few unoccupied states, a convenient standard
+ket to work with would be the one for which every state is occupied,
+namely $\ket{0^{*}}$ satisfying
+\[
+n_a\ket{0^{*}}=\ket{0^{*}}.
+\]
+It thus satisfies
+\[
+n_a^{*}\ket{0^{*}}=0,
+\]
+or
+\[
+\cc{\eta}_a^{*}\ket{0^{*}}=0.
+\]
+Other states for the assembly will now be represented by
+\[
+\eta_a^{*}\eta_b^{*}\eta_c^{*}\dots\ket{0^{*}},
+\]
+in which variables appear referring to the unoccupied fermion states
+$a,b,c\dots$. We may look upon these unoccupied fermion states as holes
+among the occupied ones and the $\eta^{*}$ variables as the operators of
+creation of such holes. The holes are just as much physical things
+as the original particles and are also fermions.
